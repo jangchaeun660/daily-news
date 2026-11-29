@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28",
-  "windowStart": "2026-11-26T22:00:00.000Z",
-  "windowEnd": "2026-11-27T22:00:00.000Z",
+  "updatedAt": "2026-11-29",
+  "windowStart": "2026-11-27T22:00:00.000Z",
+  "windowEnd": "2026-11-28T22:00:00.000Z",
   "articles": [
     {
       "category": "society",
@@ -14,21 +14,12 @@
     },
     {
       "category": "society",
-      "title": "서울 대학로 한복판서 백골 28구…18년째 풀리지 않는 미스터리 [뉴스속오늘]",
-      "summary": "뉴스를 통해 우리를 웃고 울렸던 어제의 오늘을 다시 만나봅니다. 2008년 11월 28일, 서울 종로구 연건동의 옛 한국국제협력단 본관 철거 현장에서 사람의 것으로 추정되는 백골 수십구가 발견됐다. 해당 부지는 과거 서울대학교 의과대학병원이 자리했던 곳으로, 발견된 유해 중에는 1~2세로 추정되는 유아 3구와 여성 및 중장년층으로 추정되는 11구 등이 포함 ...",
-      "source": "머니투데이 on MSN",
-      "publishedAt": "2026-11-27",
-      "url": "https://www.msn.com/ko-kr/news/national/%EC%84%9C%EC%9A%B8-%EB%8C%80%ED%95%99%EB%A1%9C-%ED%95%9C%EB%B3%B5%ED%8C%90%EC%84%9C-%EB%B0%B1%EA%B3%A8-28%EA%B5%AC-18%EB%85%84%EC%A7%B8-%ED%92%80%EB%A6%AC%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC-%EB%89%B4%EC%8A%A4%EC%86%8D%EC%98%A4%EB%8A%98/ar-AA2iolf1",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.-Ebzkd2-J0z7NcuNue6IbQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "[이슈&스토리] 꿈을 짓는 LH 경기남부본부, 사회공헌 브랜드 하늬바람",
-      "summary": "동네에 떠오를 미소도, 바람에게 부탁해 작년 론칭, 일회성 보다 ‘선순환 구조’ 지향 올해 아동돌봄 초점… 안성서 ‘교육·문화’ 활동 대학생 봉사자 고려, 진로 탐색·취업 경험 공유 공기업 ‘주택 공급 확대’ 주요 과제 머물지 ...",
-      "source": "경인일보 on MSN",
-      "publishedAt": "2026-11-26",
-      "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%9D%B4%EC%8A%88-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%BF%88%EC%9D%84-%EC%A7%93%EB%8A%94-lh-%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EB%B3%B8%EB%B6%80-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%95%98%EB%8A%AC%EB%B0%94%EB%9E%8C/ar-AA2ihcfI",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.YE41Ck3K2ej7H4SVvlSgSw&pid=News&w=1200&h=675&c=14"
+      "title": "'올공 시위' 건드린 이수지·최시원… 연예인 사회이슈 발언 '득'인가 '독'인가",
+      "summary": "해당 영상에서 이수지는 1년 차 공무원 '김지영'으로 악성 민원에 시달리는 연기를 했다. 제작진은 \"많은 분께서 지적해주신 장면은 특정 사안이나 정치적 입장을 전달하려는 의도로 사용된 것이 아니었다\"며 \"그러나 사회적으로 민감한 사안에 대해 충분히 신중하게 고려하지 못한 채 장면을 사용한 것은 제작진의 판단이 부족했다\"고 해명했다.",
+      "source": "머니투데이",
+      "publishedAt": "2026-08-03",
+      "url": "https://www.mt.co.kr/entertainment/2026/08/03/2026073014275782016",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.WfqPgTVci7Ia8YlvJKm8xg&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
@@ -41,57 +32,57 @@
     },
     {
       "category": "society",
-      "title": "[대전 24시] 대덕특구본부, AIㆍ딥테크 활용 사회 이슈 해결",
-      "summary": "이날 초청강연에서는 김승겸 KAIST 교수가 ‘기후적응의 역설: AI, 도시 불평등과 거버넌스’를 주제로 기후변화가 도시와 사회에 미치는 영향을 살펴보고 AI 기술을 활용한 지속가능한 미래 도시의 방향을 제시했다.",
-      "source": "시사저널",
-      "publishedAt": "2026-11-18",
-      "url": "https://www.sisajournal.com/news/articleView.html?idxno=394380",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.FMsvcOcTSe5tPnQDLweusA&pid=News&w=1200&h=675&c=14"
+      "title": "[재계핫이슈] 대한상의 졸업 최태원 회장, 더 많은 ‘사회적 발언’ 예고",
+      "summary": "SK 최태원 회장이 대한상공회의소(대한상의) 회장직을 내려놓을 예정이다. 최 회장의 두 번째 대한상의 회장 임기가 내년 3월에 만료되기 때문이다. 최태원 회장은 문재인 정부 때인 2021년 2월 4대그룹 총수 중에서는 처음으로 제24대 대한상의 회장으로 추대됐다. 2024년까지 3년 ...",
+      "source": "펜앤드마이크",
+      "publishedAt": "2026-11-22",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=132449",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.LXyH5ij0_bsoyDPJHRvF2w&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[이슈/주한 인도 대사, 영남대 특강] 영남대, 인도와 교육교류 확대 모색…국제 콘퍼런스 제안",
+      "summary": "[코리아포스트 한글판 이갑수 기자] 영남대학교가 고랑랄 다스 (Gourangalal Das) 주한 인도대사의 방문을 계기로 인도 정부 및 주요 대학·기관과의 교육·연구 협력 확대를 모색한다. 최외출 영남대 총장은 11월 18일 다스 대사를 만나 양국의 발전 경험을 공유하는 국제 콘퍼런스를 내년 영남대에서 공동 개최하자고 제안했다.",
+      "source": "코리아포스트",
+      "publishedAt": "2026-11-23",
+      "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90289",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.F6lLeiKmDuQv7Yfr-ZzYmQ&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "‘아시아 최대’ 동해 AI데이터센터 첫 삽…李대통령 “강원, AI 산업 핵심 거점으로 도약”",
-      "summary": "이재명 대통령은 28일 강원 동해 GS 인공지능(AI) 데이터센터 착공식에서 “전례 없는 국가 단위 속도전에서는 한 걸음만 늦어져도 영원한 추격자 신세가 될 수 있다”면서 한국이 AI 경쟁에서 세계의 기준을 세우고 방향을 제시하는 선도국이 되도록 정부 역량을 총동원하겠다고 밝혔다. 특히 총 2.4기가와트(GW) 규모의 동해 데이터센터가 글로벌 기업의 투자를 ...",
-      "source": "이투데이 on MSN",
+      "title": "동해에 亞 최대 AI 데이터센터 착공…강원도, 인공지능 산업 거점 추진",
+      "summary": "강원도는 28일 동해시 북평제2일반산업단지 내 사업 부지에서 아시아 최대 규모인 ‘동해 GS AI데이터센터 착공식’을 개최하고 도를 대한민국 인공지능(AI) 산업의 핵심 거점으로 도약시키기 위한 본격적인 행보에 나선다고 밝혔다. 이번 착공식은 지난 6월 29일 정부가 발표한 ‘3대 메가프로젝트 국민보고회’에서 GS가 밝힌 총 2.4GW 구축 계획 중 1단계 ...",
+      "source": "세계일보 on MSN",
       "publishedAt": "2026-11-28",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%95%84%EC%8B%9C%EC%95%84-%EC%B5%9C%EB%8C%80-%EB%8F%99%ED%95%B4-ai%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%B2%AB-%EC%82%BD-%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9-%EA%B0%95%EC%9B%90-ai-%EC%82%B0%EC%97%85-%ED%95%B5%EC%8B%AC-%EA%B1%B0%EC%A0%90%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%95%BD/ar-AA2iouYq",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.GYWVyN8Q_wJlDDSOgIHqfg&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EB%8F%99%ED%95%B4%EC%97%90-%E4%BA%9E-%EC%B5%9C%EB%8C%80-ai-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%B0%A9%EA%B3%B5-%EA%B0%95%EC%9B%90%EB%8F%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%82%B0%EC%97%85-%EA%B1%B0%EC%A0%90-%EC%B6%94%EC%A7%84/ar-AA2ipZt7",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.sioA3_vabluZyj5ABDCokg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "SK하이닉스 ADR·마이크론 7% 급등…한미반도체부터 HPSP까지 K반도체 '잭팟' 터지나",
+      "summary": "뉴욕증시에서 반도체와 인공지능(AI) 데이터센터 관련주가 동반 상승하면서 국내 증시에서도 관련 밸류체인에 대한 관심이 커지고 있다.SK하이닉스 ADR과 마이크론 테크놀로지가 7% 넘게 급등한 가운데 샌디스크와 코히런트까지 두 자릿수 상승률을 기록하면서 HBM, 낸드플래시, 광통신, 전력 인프라로 투자 범위가 확대되는 모습이다.이번 상승의 핵심은 AI 산업의 ...",
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-11-28",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509173",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.3F-mOeOKf-g1pYHFFoDS2Q&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
       "title": "“메모리 중심으로 AI 인프라 재설계”…파네시아, 한국형 데이터센터 수출 제안",
       "summary": "[이데일리 김현아 기자] 인공지능(AI) 데이터센터 경쟁이 개별 반도체의 성능에서 시스템 전체의 효율성으로 옮겨가는 가운데 국내 AI 연결 기술 기업 파네시아가 한국의 강점인 메모리를 중심으로 차세대 AI 데이터센터를 설계하자고 제안했다. 엔비디아 등 특정 기업의 기술에 종속되지 않고 국산 메모리와 AI 가속기, 개방형 연결 기술을 결합한 한국형 데이터센터 ...",
       "source": "이데일리 on MSN",
-      "publishedAt": "2026-11-27",
+      "publishedAt": "2026-11-28",
       "url": "https://www.msn.com/ko-kr/news/other/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-ai-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%9E%AC%EC%84%A4%EA%B3%84-%ED%8C%8C%EB%84%A4%EC%8B%9C%EC%95%84-%ED%95%9C%EA%B5%AD%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%88%98%EC%B6%9C-%EC%A0%9C%EC%95%88/ar-AA2iogwb",
       "imageUrl": "https://www.bing.com/th?id=ONUT.3J6SlQ8p0Gs8Wy_Vl3j2YA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "최태원 'AI 인프라' 청사진 현실로…SK, 데이터센터 사업 가속",
-      "summary": "SK그룹의 미래 성장축이 메모리 반도체에서 인공지능 (AI) 인프라로 확장되고 있다. 최태원 SK그룹 회장이 1년 전 천명한 'AI 인프라 기업' 전환 구상이 울산 AI 데이터센터 건설과 글로벌 빅테크 협력 등으로 구체화하면서다. 반도체 경쟁력을 기반으로 데이터센터와 에너지까지 아우르는 AI 산업 생태계 구축에 본격 나선 모습이다.",
-      "source": "EBN",
-      "publishedAt": "2026-11-27",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733049",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.rnVpk6awH5r9UgnBmbo5YQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "'3대 메가프로젝트' GW급 AI DC 동해서 첫 삽…정부도 법령정비 나서",
-      "summary": "강원 동해에 GW(기가와트)급 AI DC(인공지능 데이터센터) 건설이 시작된다. 정부가 올해 6월 발표한 '3대(반도체·AI DC·피지컬AI) 메가프로젝트'에 따른 첫번째 GW급 데이터센터 구축이다. 정부는 본격적인 프로젝트 시작에 발맞춰 관련 제도·법령 정비 등을 통해 AI DC 산업을 지원할 방침이다. 과학기술정보통신부는 28일 오전 강원 동해 북평제2 ...",
-      "source": "머니투데이 on MSN",
-      "publishedAt": "2026-11-28",
-      "url": "https://www.msn.com/ko-kr/news/techandscience/3%EB%8C%80-%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-gw%EA%B8%89-ai-dc-%EB%8F%99%ED%95%B4%EC%84%9C-%EC%B2%AB-%EC%82%BD-%EC%A0%95%EB%B6%80%EB%8F%84-%EB%B2%95%EB%A0%B9%EC%A0%95%EB%B9%84-%EB%82%98%EC%84%9C/ar-AA2iozKb",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.nQtC8MHEL_8Whx7noa4rQQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "아시아 최대 규모 ‘동해 GS AI 데이터센터’ 첫 삽",
-      "summary": "과학기술정보통신부는 28일 강원도 동해시 북평제2산단 GS AI 데이터센터 부지에서 대한민국 메가프로젝트의 핵심인 기가와트(GW)급 인공지능(AI) 데이터 센터의 첫 번째 착공식인 ‘동해 GS AI 데이터센터 착공식’을 개최했다고 밝혔다.",
-      "source": "헤럴드경제 on MSN",
-      "publishedAt": "2026-11-28",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%95%84%EC%8B%9C%EC%95%84-%EC%B5%9C%EB%8C%80-%EA%B7%9C%EB%AA%A8-%EB%8F%99%ED%95%B4-gs-ai-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%B2%AB-%EC%82%BD/ar-AA2ioBZD",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.UffFosX690nI3FRTtBtzhQ&pid=News&w=1200&h=675&c=14"
+      "title": "“5년 뒤에도 AI 연산 공급난”…AIDC가 한국의 새 성장동력 될까",
+      "summary": "세계적으로 인공지능(AI) 인프라에 대한 대규모 투자가 이어지고 있지만, 5년 뒤에도 AI 연산 수요가 공급을 15%가량 웃돌 것이라는 전망이 나왔다. 전력 확보와 ...",
+      "source": "스포츠조선 on MSN",
+      "publishedAt": "2026-11-29",
+      "url": "https://www.msn.com/ko-kr/news/other/5%EB%85%84-%EB%92%A4%EC%97%90%EB%8F%84-ai-%EC%97%B0%EC%82%B0-%EA%B3%B5%EA%B8%89%EB%82%9C-aidc%EA%B0%80-%ED%95%9C%EA%B5%AD%EC%9D%98-%EC%83%88-%EC%84%B1%EC%9E%A5%EB%8F%99%EB%A0%A5-%EB%90%A0%EA%B9%8C/ar-AA2irj4u",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.7HjpAeIFpZ0E_PbwmbwmhQ&pid=News&w=1200&h=675&c=14"
     }
   ]
 }

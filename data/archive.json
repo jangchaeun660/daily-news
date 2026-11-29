@@ -1,5 +1,93 @@
 [
   {
+    "updatedAt": "2026-11-29",
+    "windowStart": "2026-11-27T22:00:00.000Z",
+    "windowEnd": "2026-11-28T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "기아대책, ‘2026 기후변화 이슈리포트’ 4호 발간",
+        "summary": "지역사회 자립·회복력 향상 방안 기후위기 인식 개선과 실천 주목 친환경 농업, 청소년 환경교육 등 국내 최초 국제구호개발 NGO 희망친구 기아대책(회장 최창남)은 기후변화에 따른 빈곤·식량 위기 현황과 기후 취약지역의 대응 사례를 담은 ‘2026 기후변화 이슈리포트’ 4호를 최근 발간했다. 기아대책은 2023년부터 매년 ‘기후변화와 빈곤, 식량 위기’를 주 ...",
+        "source": "크리스천투데이",
+        "publishedAt": "2026-11-27",
+        "url": "https://www.christiantoday.co.kr/news/378930",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.87GzOrDyzkSh5zj--s2UeA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "'올공 시위' 건드린 이수지·최시원… 연예인 사회이슈 발언 '득'인가 '독'인가",
+        "summary": "해당 영상에서 이수지는 1년 차 공무원 '김지영'으로 악성 민원에 시달리는 연기를 했다. 제작진은 \"많은 분께서 지적해주신 장면은 특정 사안이나 정치적 입장을 전달하려는 의도로 사용된 것이 아니었다\"며 \"그러나 사회적으로 민감한 사안에 대해 충분히 신중하게 고려하지 못한 채 장면을 사용한 것은 제작진의 판단이 부족했다\"고 해명했다.",
+        "source": "머니투데이",
+        "publishedAt": "2026-08-03",
+        "url": "https://www.mt.co.kr/entertainment/2026/08/03/2026073014275782016",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.WfqPgTVci7Ia8YlvJKm8xg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[이슈프리즘] 반칙 부추기는 사회",
+        "summary": "국가시험은 ‘대한민국에서 반칙이 통하지 않는 몇 안 되는 성역’이라고 다들 믿었다. 제아무리 돈 많고 힘센 집 자식이라도 공부를 못하면 명문대 졸업장이나 폼 나는 자격증을 손에 쥘 수 없다고 생각했다. 오직 수험생의 실력으로 당락을 가르는 국가시험은 “누구든 노력하면 성공할 수 있다”는 희망을 줬고, 그 힘으로 대한민국은 ‘한강의 기적’을 일궈냈다. 비록 ...",
+        "source": "한국경제",
+        "publishedAt": "2026-11-24",
+        "url": "https://www.hankyung.com/article/2026112477481",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.GhuzgBx4_N351nI_eVyZbA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[재계핫이슈] 대한상의 졸업 최태원 회장, 더 많은 ‘사회적 발언’ 예고",
+        "summary": "SK 최태원 회장이 대한상공회의소(대한상의) 회장직을 내려놓을 예정이다. 최 회장의 두 번째 대한상의 회장 임기가 내년 3월에 만료되기 때문이다. 최태원 회장은 문재인 정부 때인 2021년 2월 4대그룹 총수 중에서는 처음으로 제24대 대한상의 회장으로 추대됐다. 2024년까지 3년 ...",
+        "source": "펜앤드마이크",
+        "publishedAt": "2026-11-22",
+        "url": "https://www.pennmike.com/news/articleView.html?idxno=132449",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.LXyH5ij0_bsoyDPJHRvF2w&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[이슈/주한 인도 대사, 영남대 특강] 영남대, 인도와 교육교류 확대 모색…국제 콘퍼런스 제안",
+        "summary": "[코리아포스트 한글판 이갑수 기자] 영남대학교가 고랑랄 다스 (Gourangalal Das) 주한 인도대사의 방문을 계기로 인도 정부 및 주요 대학·기관과의 교육·연구 협력 확대를 모색한다. 최외출 영남대 총장은 11월 18일 다스 대사를 만나 양국의 발전 경험을 공유하는 국제 콘퍼런스를 내년 영남대에서 공동 개최하자고 제안했다.",
+        "source": "코리아포스트",
+        "publishedAt": "2026-11-23",
+        "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90289",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.F6lLeiKmDuQv7Yfr-ZzYmQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "동해에 亞 최대 AI 데이터센터 착공…강원도, 인공지능 산업 거점 추진",
+        "summary": "강원도는 28일 동해시 북평제2일반산업단지 내 사업 부지에서 아시아 최대 규모인 ‘동해 GS AI데이터센터 착공식’을 개최하고 도를 대한민국 인공지능(AI) 산업의 핵심 거점으로 도약시키기 위한 본격적인 행보에 나선다고 밝혔다. 이번 착공식은 지난 6월 29일 정부가 발표한 ‘3대 메가프로젝트 국민보고회’에서 GS가 밝힌 총 2.4GW 구축 계획 중 1단계 ...",
+        "source": "세계일보 on MSN",
+        "publishedAt": "2026-11-28",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EB%8F%99%ED%95%B4%EC%97%90-%E4%BA%9E-%EC%B5%9C%EB%8C%80-ai-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%B0%A9%EA%B3%B5-%EA%B0%95%EC%9B%90%EB%8F%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%82%B0%EC%97%85-%EA%B1%B0%EC%A0%90-%EC%B6%94%EC%A7%84/ar-AA2ipZt7",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.sioA3_vabluZyj5ABDCokg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "SK하이닉스 ADR·마이크론 7% 급등…한미반도체부터 HPSP까지 K반도체 '잭팟' 터지나",
+        "summary": "뉴욕증시에서 반도체와 인공지능(AI) 데이터센터 관련주가 동반 상승하면서 국내 증시에서도 관련 밸류체인에 대한 관심이 커지고 있다.SK하이닉스 ADR과 마이크론 테크놀로지가 7% 넘게 급등한 가운데 샌디스크와 코히런트까지 두 자릿수 상승률을 기록하면서 HBM, 낸드플래시, 광통신, 전력 인프라로 투자 범위가 확대되는 모습이다.이번 상승의 핵심은 AI 산업의 ...",
+        "source": "핀포인트뉴스",
+        "publishedAt": "2026-11-28",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509173",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.3F-mOeOKf-g1pYHFFoDS2Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "“메모리 중심으로 AI 인프라 재설계”…파네시아, 한국형 데이터센터 수출 제안",
+        "summary": "[이데일리 김현아 기자] 인공지능(AI) 데이터센터 경쟁이 개별 반도체의 성능에서 시스템 전체의 효율성으로 옮겨가는 가운데 국내 AI 연결 기술 기업 파네시아가 한국의 강점인 메모리를 중심으로 차세대 AI 데이터센터를 설계하자고 제안했다. 엔비디아 등 특정 기업의 기술에 종속되지 않고 국산 메모리와 AI 가속기, 개방형 연결 기술을 결합한 한국형 데이터센터 ...",
+        "source": "이데일리 on MSN",
+        "publishedAt": "2026-11-28",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-ai-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%9E%AC%EC%84%A4%EA%B3%84-%ED%8C%8C%EB%84%A4%EC%8B%9C%EC%95%84-%ED%95%9C%EA%B5%AD%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%88%98%EC%B6%9C-%EC%A0%9C%EC%95%88/ar-AA2iogwb",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.3J6SlQ8p0Gs8Wy_Vl3j2YA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "“5년 뒤에도 AI 연산 공급난”…AIDC가 한국의 새 성장동력 될까",
+        "summary": "세계적으로 인공지능(AI) 인프라에 대한 대규모 투자가 이어지고 있지만, 5년 뒤에도 AI 연산 수요가 공급을 15%가량 웃돌 것이라는 전망이 나왔다. 전력 확보와 ...",
+        "source": "스포츠조선 on MSN",
+        "publishedAt": "2026-11-29",
+        "url": "https://www.msn.com/ko-kr/news/other/5%EB%85%84-%EB%92%A4%EC%97%90%EB%8F%84-ai-%EC%97%B0%EC%82%B0-%EA%B3%B5%EA%B8%89%EB%82%9C-aidc%EA%B0%80-%ED%95%9C%EA%B5%AD%EC%9D%98-%EC%83%88-%EC%84%B1%EC%9E%A5%EB%8F%99%EB%A0%A5-%EB%90%A0%EA%B9%8C/ar-AA2irj4u",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.7HjpAeIFpZ0E_PbwmbwmhQ&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-11-28",
     "windowStart": "2026-11-26T22:00:00.000Z",
     "windowEnd": "2026-11-27T22:00:00.000Z",
@@ -560,85 +648,6 @@
         "publishedAt": "2026-11-22",
         "url": "https://www.etoday.co.kr/news/view/2650524",
         "imageUrl": "https://www.bing.com/th?id=ONUT.azw0O-FQD7NUojZEdOulbw&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-11-22",
-    "windowStart": "2026-11-20T22:00:00.000Z",
-    "windowEnd": "2026-11-21T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "'올공 시위' 건드린 이수지·최시원… 연예인 사회이슈 발언 '득'인가 '독'인가",
-        "summary": "해당 영상에서 이수지는 1년 차 공무원 '김지영'으로 악성 민원에 시달리는 연기를 했다. 제작진은 \"많은 분께서 지적해주신 장면은 특정 사안이나 정치적 입장을 전달하려는 의도로 사용된 것이 아니었다\"며 \"그러나 사회적으로 민감한 사안에 대해 충분히 신중하게 고려하지 못한 채 장면을 사용한 것은 제작진의 판단이 부족했다\"고 해명했다.",
-        "source": "머니투데이",
-        "publishedAt": "2026-08-03",
-        "url": "https://www.mt.co.kr/entertainment/2026/08/03/2026073014275782016",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.WfqPgTVci7Ia8YlvJKm8xg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "녹지 사회인프라",
-        "summary": "환경과 관련해 제기되는 이슈 중 하나는 도시 녹지 공간 조성이다. 도시에 있는 녹지는 여러 방면에서 주민들에게 긍정적 영향을 준다. 녹지가 건강과 사회적 연결 그리고 환경 정화 기능을 갖는 데서 오는 편익이다. 생활권 주변에 녹지가 많은 경우 신체 활동이 늘어나게 마련이고 이는 곧 건강 증진으로 연결된다. 또 자연을 닮은 공원은 주민들의 대면 활동을 활발하 ...",
-        "source": "전라일보",
-        "publishedAt": "2026-11-18",
-        "url": "https://www.jeollailbo.com/news/articleView.html?idxno=817100",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.AuynuVV-ElxXQ2ZQoinvNQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "\"새벽 샤워·엘리베이터 자제해달라\"…선 넘은 배려 요구인가[이슈N]",
-        "summary": "[서울=뉴시스]장인혜 인턴 기자 = 아파트에서 밤늦게 샤워하는 것을 두고 이웃 간 생활 소음 논쟁이 이어지고 있다. 지난 6일 사회관계망서비스(SNS)에 늦은 시간 샤워와 세탁기 사용을 자제해 달라는 아파트 주민의 글이 올라오자, 개인의 일상생활을 어디까지 이웃..",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-11-10",
-        "url": "https://www.fnnews.com/news/202611100701407155",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.Ih8HqaReMAUKZhQWTLAAzQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈&경제] 이윤을 넘어 가치로, 넷플릭스와 삼성화재가 보여준 ESG",
-        "summary": "넷플릭스는 오늘날 ESG(환경·사회·지배구조) 경영을 콘텐츠 산업에서 가장 성공적으로 구현한 기업으로 평가받는다. 이 플랫폼은 기술과 창작의 자율성을 토대로 다양하고 의미 있는 스토리를 발굴해 전 세계 시청자에게 즐거움과 사회적 가치를 전달하는 글로벌 엔터테인먼트로 자 ...",
-        "source": "경기일보",
-        "publishedAt": "2026-11-08",
-        "url": "https://www.kyeonggi.com/article/20261108580101",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.BMXlZfXLlC8tFzgCiQHJUw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "“당진외국인노동자쉼터, 임시 거처 넘어 주거복지·재취업 지원 거점으로 발전해야”",
-        "summary": "제9회 실직 외국인 근로자 실태조사 분석 발표 및 정책토론회가 지난 11일 당진시청 중회의실에서 열렸다.당진시외국인근로자지원센터(센터장 김승숙)가 주최·주관하고 충남광역 외국인노동자쉼터가 협력한 이번 토론회는 실직 외국인노동자의 주거 실태와 당진에 위치한 충남광역 외국인노동자쉼터의 운영 현황을 점검하고, 이주노동자의 기본권과 주거권 보장을 위한 정책 대안을 ...",
-        "source": "당진시대",
-        "publishedAt": "2026-11-11",
-        "url": "http://www.djtimes.co.kr/news/articleView.html?idxno=114214",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.qqbFLizOakwl_-YU9HZ7_A&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "토론도 수행평가도 AI로 인공지능 경연장 된 학교",
-        "summary": "최근 교내에서 비교과 활동의 하나로 치러진 아이들의 찬반 토론을 참관한 적이 있다. 한 달 전쯤 게시판에 토론 참여자를 모집한다는 공고가 붙었고, 마음이 맞는 친구와 팀을 꾸리려는 아이들의 발걸음이 분주했다. 토론 프로그램은 생활기록부에 ...",
-        "source": "오마이뉴스 on MSN",
-        "publishedAt": "2026-11-21",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%86%A0%EB%A1%A0%EB%8F%84-%EC%88%98%ED%96%89%ED%8F%89%EA%B0%80%EB%8F%84-ai%EB%A1%9C-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B2%BD%EC%97%B0%EC%9E%A5-%EB%90%9C-%ED%95%99%EA%B5%90/ar-AA2hV38O",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.VPRZiM_f-dw35WZAW2fbdw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "울주군, 경로당 노인 대상 '찾아가는 인공지능' 교육",
-        "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주군은 울주 인공지능 (AI) 교육센터가 지역 노인 대상으로 '찾아가는 인공지능 교육'을 진행한다고 21일 밝혔다. 교육은 교육센터를 방문하기 어려운 노인들이 생활 속 인공지능을 친숙히 느끼고 일상에서 편리하게 활용할 수 있도록 돕기 위해 마련됐다.",
-        "source": "연합뉴스",
-        "publishedAt": "2026-11-21",
-        "url": "https://www.yna.co.kr/view/AKR20261120106700057",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.0_c7cc0AIEpM88xlMXR5BQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "로봇산업진흥원-2작전사, 국방 첨단로봇·피지컬 AI 확대 맞손",
-        "summary": "(서울=연합뉴스) 장보인 기자 = 한국로봇산업진흥원은 지난 19일 육군 제2작전사령부와 '국방분야 첨단로봇 및 피지컬 인공지능(AI) 도입 확대 등을 위한 업무협약'을 했다고 22일 밝혔다. 양 기관은 ▲ 국방분야 첨단로봇·피지컬 AI 활용 수요발굴과 협력사업 추진 ▲ 첨단로봇·피지컬 AI 기술의 현장 적용과 실증 확대 ...",
-        "source": "연합뉴스 on MSN",
-        "publishedAt": "2026-11-22",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EB%A1%9C%EB%B4%87%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90-2%EC%9E%91%EC%A0%84%EC%82%AC-%EA%B5%AD%EB%B0%A9-%EC%B2%A8%EB%8B%A8%EB%A1%9C%EB%B4%87-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-%ED%99%95%EB%8C%80-%EB%A7%9E%EC%86%90/ar-AA2hVVnI",
-        "imageUrl": "https://www.bing.com/th?id=ONUT._jmB0gKTR1Uf-aonl2Tvnw&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
