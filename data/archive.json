@@ -1,5 +1,93 @@
 [
   {
+    "updatedAt": "2026-12-02",
+    "windowStart": "2026-11-30T22:00:00.000Z",
+    "windowEnd": "2026-12-01T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "한국지능정보사회진흥원, AI 핵심용어 120개 한 권에 담았다",
+        "summary": "복잡해진 AI 기술과 제도를 쉽게 이해하도록 한국지능정보사회진흥원이 핵심용어 120개를 한 권에 묶었다.한국지능정보사회진흥원이 AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026을 발간했다고 1일 밝혔다.이번 용어집은 지난해 시작한 연례 시리즈의 두 번째 자료다.",
+        "source": "경북일보",
+        "publishedAt": "2026-12-01",
+        "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092807",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.ipvjZKJIpnP1NQWa-3UUbg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국전력, '지역사회공헌 인정제' 4년 연속 인정기관 선정",
+        "summary": "본사·15개 지역본부 4년 연속, 4개 건설본부 최초 인정…지역사회 맞춤형 상생 노력 한국전력이 2일 보건복지부와 한국사회복지협의회가 공동 주관하는 '지역사회공헌 인정제'에서 본사와 15개 지역본부가 4년 연속 선정됐다고 밝혔다. 올해는 4개 건설본부가 새롭게 이름을 올리며, 본사를 비롯한 19개 지역본부가 인정받는 성과를 거뒀다. '지역사회공헌 인정제'는 ...",
+        "source": "머니투데이 on MSN",
+        "publishedAt": "2026-12-02",
+        "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%98%81%EC%A7%84-%EB%A6%AC%EB%8D%94%EC%8B%AD-%EB%B0%8F-%EA%B4%80%EB%A6%AC/%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5-%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EC%9D%B8%EC%A0%95%EC%A0%9C-4%EB%85%84-%EC%97%B0%EC%86%8D-%EC%9D%B8%EC%A0%95%EA%B8%B0%EA%B4%80-%EC%84%A0%EC%A0%95/ar-AA2iFsEN",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.N4KTfSPnATqjTiO1z-oIFg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "세무 전문성 활용한 사회공헌, 지역사회 상생 나선 세무사들",
+        "summary": "잠실지역세무사회는 찾아가는 마을세무사 활동과 전통시장 활성화, 취약계층 지원 등 사회공헌 활동을 이어오고 있다. 지난 6월에는 한국세무사회 정기총회에서 우수지역세무사회로 선정됐다. 지난 10월에는 송파지역세무사회와 함께 송파구와 지방세정 발전 및 고향사랑기부제 활성화를 위한 업무협약을 체결하는 등 민관 협력도 확대하고 있다.",
+        "source": "매일경제",
+        "publishedAt": "2026-12-02",
+        "url": "https://www.mk.co.kr/news/business/12224328",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.63aUNXmr8N9IKn2wqXQRAA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "제주개발공사, 지역사회공헌 인정제 6년 연속 최고등급",
+        "summary": "[제주도민일보 김선화 기자]제주개발공사 (사장 김도영)는 보건복지부와 한국사회복지협의회가 공동 주최·주관하는 ‘2026년 지역사회공헌 인정제’에서 6년 연속 최고등급 (S등급)을 유지하며 ‘지역사회공헌 인정기업’으로 최종 선정됐다고 1일 밝혔다.",
+        "source": "제주도민일보",
+        "publishedAt": "2026-12-01",
+        "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402941",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.e8p4gxjTB9kP-Xdb8W4Zqw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "‘막차가 끊긴 뒤 귀갓길의 불편’⋯“인공지능으로 풀어보면 어떨까?”",
+        "summary": "경북연구원이 2일 오후 2시 안동 스탠포드호텔 그랜드볼룸에서 ‘2026 경상북도 미래예측포럼’을 연다. 경북도가 주최하고 경북연구원이 주관하는 이번 포럼은 ‘주민체감형 인공지능 전환’을 주제로 도민이 일상에서 체감하는 인공지능 전환(AX)의 방향을 모색한다. 포럼이 열리는 2일은 유네스코가 정한 ‘세계 미래의 날’이다. 이번 포럼은 그동안 산업과 기술 중심 ...",
+        "source": "국민일보 on MSN",
+        "publishedAt": "2026-12-01",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%A7%89%EC%B0%A8%EA%B0%80-%EB%81%8A%EA%B8%B4-%EB%92%A4-%EA%B7%80%EA%B0%93%EA%B8%B8%EC%9D%98-%EB%B6%88%ED%8E%B8-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9C%BC%EB%A1%9C-%ED%92%80%EC%96%B4%EB%B3%B4%EB%A9%B4-%EC%96%B4%EB%96%A8%EA%B9%8C/ar-AA2izf6A",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.lFIfRf-OcO1Ac1XNuBcYSQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "고양시, ‘글로벌 인공지능 허브’ 유치위 발족…민·관 손 잡아",
+        "summary": "국제기구의 인공지능(AI) 전문가들이 상주하는 국제협력 거점을 경기 고양시에 유치하기 위해 지역사회가 힘을 모으고 있다. 시민운동으로 시작된 유치 활동이 시의회와 대학·의료계·경제계 등이 참여하는 민관 공동 유치위원회 출범으로 이어졌다. 고양시는 시의회와 시민사회, 대 ...",
+        "source": "한겨레",
+        "publishedAt": "2026-12-01",
+        "url": "https://www.hani.co.kr/arti/area/capital/1289907.html",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.KjLcro9j63SDfzZw7jvpTQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "구루이엔티·아이노스에이아이, 산업현장 피지컬 AI·산림복원 협력",
+        "summary": "강원 원주 소재 산림환경 기술 기업 구루이엔티(대표 심재용)가 미국 인공지능(AI) 기업 아이노스에이아이(AiNOS AI, 대표 제임스 강)와 산업 현장 피지컬 AI 솔루션 공동 개발 및 산림복원 분야 해외 사업화를 위한 업무협약(MOU)을 체결했다고 2일 밝혔다.",
+        "source": "머니투데이",
+        "publishedAt": "2026-12-02",
+        "url": "https://www.mt.co.kr/industry/2026/12/02/2026120212043975725",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.M0iIDi37BduENgo2fqmqlg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "충남도, AI 입혀 산업지도 바꾼다…제조강국 넘어 인공지능 수도 도약",
+        "summary": "충남도가 기존 제조업 경쟁력에 인공지능(AI)을 더해 산업구조 대전환에 나선다. 반도체·디스플레이 등 첨단산업의 글로벌 경쟁력을 높이는 동시에 철강·석유화학 등 전통 제조업의 체질 개선과 중소기업 AI전환(AX)을 이끌어 새로운 산업 성장동력을 확보한다는 구상이다. 충남도는 1일 도청 대회의실에서 박수현 지사를 비롯해 AI 및 첨단산업 분야 기업·대학·연구 ...",
+        "source": "전자신문 on MSN",
+        "publishedAt": "2026-12-01",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%B6%A9%EB%82%A8%EB%8F%84-ai-%EC%9E%85%ED%98%80-%EC%82%B0%EC%97%85%EC%A7%80%EB%8F%84-%EB%B0%94%EA%BE%BC%EB%8B%A4-%EC%A0%9C%EC%A1%B0%EA%B0%95%EA%B5%AD-%EB%84%98%EC%96%B4-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%88%98%EB%8F%84-%EB%8F%84%EC%95%BD/ar-AA2iBwpN",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.uBaVCEGER_owV2Qg8KAUSQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[AI for Good | 산업경영공학] 소규모 공장에 보급되는 지능화 기술",
+        "summary": "1. 제조업의 디지털 양극화최근 제조업계의 화두는 피지컬 AI다. 물리적 환경을 인식하고 판단하는 데 그치지 않고 직접 행동하는 인공지능을 일컫는다. 인공지능과 사물인터넷, 로봇 기술이 발전하면서 공장의 모습도 달라지고 있다. 생산설비의 이상을 사전에 감지하고 제품이 만들어지는 과정에서 불량을 판별한다. 작업 조건까지 스스로 조절하는 공장이 점차 현실로 다 ...",
+        "source": "투데이신문",
+        "publishedAt": "2026-12-01",
+        "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131214",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Ds2HZvDEyHoQwtLmfEw3LQ&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-01",
     "windowStart": "2026-11-29T22:00:00.000Z",
     "windowEnd": "2026-11-30T22:00:00.000Z",
@@ -542,103 +630,6 @@
         "publishedAt": "2026-11-26",
         "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9A%B0%EC%A3%BC-%ED%83%90%EC%82%AC/%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x-%EC%9A%B0%EC%A3%BC-ai-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%9C%84%EC%84%B1-100%EB%A7%8C%EA%B8%B0-%EC%8A%B9%EC%9D%B8-%EB%AF%B8%EB%9E%98%EC%97%90%EC%85%8B%EB%B2%A4%EC%B2%98%ED%88%AC%EC%9E%90-%EA%B8%89%EB%93%B1/ar-AA2ifzZk",
         "imageUrl": "https://www.bing.com/th?id=ONUT.SUYW4KsYuv6sFoOqWSMhcw&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-11-25",
-    "windowStart": "2026-11-23T22:00:00.000Z",
-    "windowEnd": "2026-11-24T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "사회연대경제 전담 인력 5.7배 격차",
-        "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 한국지역정보개발원, 지방정부 AI 대응 전략 제시 사회연대경제기본법 제정에 따른 지방정부 대응 전략 AI 이슈리포트. 사회연대경제기본법 제정에 따른 지방정부의 정책 대응 역량이 지역별로 큰 차이를 보이는 것으로 나타났다. 2029년 경영공시 의무화를 앞두고 인공지능(AI)을 활용한 행정 기반을 ...",
-        "source": "한국경제",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.hankyung.com/article/202611259290h",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.LgntFI9QYOWrvSUc6_ipQg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "지역정보개발원, 지방정부 사회연대경제기본법 대응 전략서 발간",
-        "summary": "한국지역정보개발원은 25일 ‘AI 이슈 리포트 - 사회연대경제기본법 제정에 따른 지방정부 대응 전략’를 발간했다. ⓒ한국지역정보개발원 제공[데일리한국 정백현 기자] 지난 9월 제정된 ‘사회연대경제기본법’에 따라 오는 2029년 경영공시 의무화와 통합플랫폼 운행이 전면 시행되는 가운데 지자체 간 준비 격차를 해소하고 인공지능(AI) 기반의 행정 체계를 조속히 ...",
-        "source": "데일리한국 on MSN",
-        "publishedAt": "2026-11-25",
-        "url": "https://www.msn.com/ko-kr/money/%EA%B8%B0%EC%88%A0/%EC%A7%80%EC%97%AD%EC%A0%95%EB%B3%B4%EA%B0%9C%EB%B0%9C%EC%9B%90-%EC%A7%80%EB%B0%A9%EC%A0%95%EB%B6%80-%EC%82%AC%ED%9A%8C%EC%97%B0%EB%8C%80%EA%B2%BD%EC%A0%9C%EA%B8%B0%EB%B3%B8%EB%B2%95-%EB%8C%80%EC%9D%91-%EC%A0%84%EB%9E%B5%EC%84%9C-%EB%B0%9C%EA%B0%84/ar-AA2i9z4r",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.816HCsgknN-Qtc0oGYgPYg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈프리즘] 반칙 부추기는 사회",
-        "summary": "국가시험은 ‘대한민국에서 반칙이 통하지 않는 몇 안 되는 성역’이라고 다들 믿었다. 제아무리 돈 많고 힘센 집 자식이라도 공부를 못하면 명문대 졸업장이나 폼 나는 자격증을 손에 쥘 수 없다고 생각했다. 오직 수험생의 실력으로 당락을 가르는 국가시험은 “누구든 노력하면 성공할 수 있다”는 희망을 줬고, 그 힘으로 대한민국은 ‘한강의 기적’을 일궈냈다. 비록 ...",
-        "source": "한국경제",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.hankyung.com/article/2026112477481",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.GhuzgBx4_N351nI_eVyZbA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "정부, 내년 일자리·주거·금융 3대 민생 프로젝트 추진",
-        "summary": "정부가 내년 경제정책의 핵심 과제로 일자리와 주거, 서민금융을 내세운다. 계층별 일자리 확대와 공적주택 119만호 공급, 저리자금 지원 등을 주요 과제로 검토한다. 반도체 호황에 힘입어 경제 성장세가 확대되고 있지만 고물가와 ...",
-        "source": "디지털타임스 on MSN",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%A0%95%EB%B6%80-%EB%82%B4%EB%85%84-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%A3%BC%EA%B1%B0-%EA%B8%88%EC%9C%B5-3%EB%8C%80-%EB%AF%BC%EC%83%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B6%94%EC%A7%84/ar-AA2i5o4E",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.s2ofE3gsySxJjR2STuecmQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "내년 경제정책 '모두의 성장' 초점…일자리·주거·서민금융 3대 민생 프로젝트",
-        "summary": "정부는 올해 우리 경제가 글로벌 반도체 호황에 힘입어 수출·투자 중심으로 성장세가 확대됐다고 평가했다. 지난 7월 하반기 경제성장전략에서 제시한 잠재성장률 3%, 수출 4강, 1인당 국민소득 5만 달러의 '3·4·5 비전'도 가시화되고 있다고 진단했다.",
-        "source": "스포탈코리아",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553726727",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.JDtGHULUmOjCTDkg5THbig&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "안양시, 세계가 주목하는 ‘인공지능(AI) 선도 도시’로 우뚝",
-        "summary": "경기 안양시가 안전·교통·재난 등을 하나로 연결하는 ‘스마트도시통합센터’를 구심점으로, 세계 도시들의 벤치마킹 대상으로 주목받고 있다.지난 3일부터 5일까지 스페인 바르셀로나에서 열린 세계 최대 규모의 스마트도시 박람회 ‘스마트시티 엑스포 월드 콩그레스(SCEWC) ...",
-        "source": "서울신문 on MSN",
-        "publishedAt": "2026-11-25",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%95%88%EC%96%91%EC%8B%9C-%EC%84%B8%EA%B3%84%EA%B0%80-%EC%A3%BC%EB%AA%A9%ED%95%98%EB%8A%94-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-ai-%EC%84%A0%EB%8F%84-%EB%8F%84%EC%8B%9C-%EB%A1%9C-%EC%9A%B0%EB%9A%9D/ar-AA2ia6bD",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.j8e7w0fZ_clee8mVfllgtQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "포천시, 인공지능 업무비서 '포비' 도입…행정업무 혁신",
-        "summary": "'포비'는 생성형 인공지능 통합 플랫폼 '웍스인공지능(AI)'를 기반으로 구축한 포천시 맞춤형 업무지원 서비스다. 챗지피티(ChatGPT), 제미나이(Gemini), 클로드(Claude) 등 다양한 생성형 인공지능 모델을 하나의 플랫폼에서 이용할 수 있는 것이 특징이다. 직원들은 업무 목적과 특성에 따라 적합한 인공지능 ...",
-        "source": "연합뉴스 on MSN",
-        "publishedAt": "2026-11-25",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%8F%AC%EC%B2%9C%EC%8B%9C-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%97%85%EB%AC%B4%EB%B9%84%EC%84%9C-%ED%8F%AC%EB%B9%84-%EB%8F%84%EC%9E%85-%ED%96%89%EC%A0%95%EC%97%85%EB%AC%B4-%ED%98%81%EC%8B%A0/ar-AA2iaKhi",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.v8xRV7P_0IaqbCfCvenS4A&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "금천구, 인공지능(AI) 영상 '다시 한걸음'으로 청년 취업정책 알렸다",
-        "summary": "금천구(구청장 최기찬)는 지난 23일 국회의사당 의원회관 대회의실에서 열린 '제3회 대한민국지자체홍보대상' 시상식에서 인공지능(AI)영상 사회복지부문 대상을 ...",
-        "source": "스포츠조선 on MSN",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.msn.com/ko-kr/news/other/%EA%B8%88%EC%B2%9C%EA%B5%AC-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5ai-%EC%98%81%EC%83%81-%EB%8B%A4%EC%8B%9C-%ED%95%9C%EA%B1%B8%EC%9D%8C%EC%9C%BC%EB%A1%9C-%EC%B2%AD%EB%85%84-%EC%B7%A8%EC%97%85%EC%A0%95%EC%B1%85-%EC%95%8C%EB%A0%B8%EB%8B%A4/ar-AA2i5BJv",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.Aq-oPWvi8XiK_wVvhhSaMw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "안양시, 인공지능 종합 계획 용역 보고회 가져",
-        "summary": "[이뉴스투데이 경기2취재본부 안상철 기자] 안양시가 20일 스마트도시통합센터에서 AI 기본 및 종합계획 수립 용역보고회를 가졌다.보고회에는 안양시 인공지능위원회와 민관협치위원회 위원, 시 의원 및 관계자 등 17명이 참석해 용역의 추진 방향과 과업 범위를 공유하고 의견을 나눴다.이번 ...",
-        "source": "이뉴스투데이",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2496166",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.1y-MQhdNdK9THX7JHSDYCQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "울산경자청, 일본서 관광 복합개발·제조 인공지능 분야 투자유치 나서",
-        "summary": "울산경제자유구역청(울산경자청)이 일본을 찾아 관광 복합개발·제조 인공지능 분야에 대한 투자유치 활동에 나선다. 울산경자청은 오는 27일까지 일본 도쿄와 나고야에서 열리는 ‘케이페즈 데이 인 재팬(KFEZ Day in Japan)’에 참가해 일본기업을 대상으로 산업별 맞춤형 투자유치활동을 펼친다고 밝혔다. 이번 행사는 산업통상부와 대한무역투자진흥공사(KOTR ...",
-        "source": "국민일보 on MSN",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%9A%B8%EC%82%B0%EA%B2%BD%EC%9E%90%EC%B2%AD-%EC%9D%BC%EB%B3%B8%EC%84%9C-%EA%B4%80%EA%B4%91-%EB%B3%B5%ED%95%A9%EA%B0%9C%EB%B0%9C-%EC%A0%9C%EC%A1%B0-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%B6%84%EC%95%BC-%ED%88%AC%EC%9E%90%EC%9C%A0%EC%B9%98-%EB%82%98%EC%84%9C/ar-AA2i5kIf",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.mBE4dQl7F3yBweFlML1wBw&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
