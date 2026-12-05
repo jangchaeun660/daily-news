@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-05",
+    "windowStart": "2026-12-03T22:00:00.000Z",
+    "windowEnd": "2026-12-04T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "홍준표, 윤 전 대통령·한동훈 비판…\"한국사회 3년 농단\"",
+        "summary": "김종민 기자 = 홍준표 전 대구시장은 12·3 비상계엄 2주년인 3일 저녁 자신의 페이스북을 통해 윤석열 전 대통령과 김건희 여사, 그리고 한동훈 의원을 강하게 비판하며 보수 정권 실패의 책임을 물었다.",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-04",
+        "url": "https://www.fnnews.com/news/202612040728595909",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.nqGaxeaD1cX7HL9-4aeZzw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "“후드티 안 돼, 성수동도 오지 마” 도 넘은 영포티 조롱…‘40대 금지 목록’까지 등장 [이슈, 풀어주리]",
+        "summary": "목록에는 후드티와 미니스커트, 크록스, 어그 부츠 등 패션 아이템부터 아이폰과 유니클로, 에코백 등이 포함됐다. 젊은 층이 즐겨 찾는 서울 성수동과 더현대 서울도 금지 대상으로 거론됐다.",
+        "source": "서울경제",
+        "publishedAt": "2026-11-29",
+        "url": "https://www.sedaily.com/article/20120384",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.2vfuF3yc8b1jNGsyPQoDEQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[이슈&스토리] 꿈을 짓는 LH 경기남부본부, 사회공헌 브랜드 하늬바람",
+        "summary": "동네에 떠오를 미소도, 바람에게 부탁해 작년 론칭, 일회성 보다 ‘선순환 구조’ 지향 올해 아동돌봄 초점… 안성서 ‘교육·문화’ 활동 대학생 봉사자 고려, 진로 탐색·취업 경험 공유 공기업 ‘주택 공급 확대’ 주요 과제 머물지 ...",
+        "source": "경인일보 on MSN",
+        "publishedAt": "2026-11-26",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EC%8A%88-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%BF%88%EC%9D%84-%EC%A7%93%EB%8A%94-lh-%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EB%B3%B8%EB%B6%80-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%95%98%EB%8A%AC%EB%B0%94%EB%9E%8C/ar-AA2ihcfI",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.YE41Ck3K2ej7H4SVvlSgSw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[이슈프리즘] 반칙 부추기는 사회",
+        "summary": "국가시험은 ‘대한민국에서 반칙이 통하지 않는 몇 안 되는 성역’이라고 다들 믿었다. 제아무리 돈 많고 힘센 집 자식이라도 공부를 못하면 명문대 졸업장이나 폼 나는 자격증을 손에 쥘 수 없다고 생각했다. 오직 수험생의 실력으로 당락을 가르는 국가시험은 “누구든 노력하면 성공할 수 있다”는 희망을 줬고, 그 힘으로 대한민국은 ‘한강의 기적’을 일궈냈다. 비록 ...",
+        "source": "한국경제",
+        "publishedAt": "2026-11-24",
+        "url": "https://www.hankyung.com/article/2026112477481",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.GhuzgBx4_N351nI_eVyZbA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[재계핫이슈] 대한상의 졸업 최태원 회장, 더 많은 ‘사회적 발언’ 예고",
+        "summary": "SK 최태원 회장이 대한상공회의소(대한상의) 회장직을 내려놓을 예정이다. 최 회장의 두 번째 대한상의 회장 임기가 내년 3월에 만료되기 때문이다. 최태원 회장은 문재인 정부 때인 2021년 2월 4대그룹 총수 중에서는 처음으로 제24대 대한상의 회장으로 추대됐다. 2024년까지 3년 ...",
+        "source": "펜앤드마이크",
+        "publishedAt": "2026-11-22",
+        "url": "https://www.pennmike.com/news/articleView.html?idxno=132449",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.TaQOgcvF1Lc26Q8OIsnxsA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "중국 해커들, 인공지능 해킹도구 사용 미 CIA·FBI 침입",
+        "summary": "중국이 배후인 해커들이 인공지능 해킹 도구를 사용해 미 중앙정보국(CIA)과 연방수사국(FBI) 등 미 정부의 각종 컴퓨터 시스템에 침입했을 가능성이 큰 것으로 미 당국자들이 보고 있다고 미 뉴욕타임스(NYT)가 4일(현지시각) 보도했다. 미국 당국자들, 서방 보안 기업들 및 법원 문서에 따르면 적어도 중국 정보기관들은 지난 15년 동안 국가 안보 기밀, ...",
+        "source": "뉴시스 on MSN",
+        "publishedAt": "2026-12-04",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%A4%91%EA%B5%AD-%ED%95%B4%EC%BB%A4%EB%93%A4-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%95%B4%ED%82%B9%EB%8F%84%EA%B5%AC-%EC%82%AC%EC%9A%A9-%EB%AF%B8-cia-fbi-%EC%B9%A8%EC%9E%85/ar-AA2iT9r9",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.TVkr7Kf4A3rkhfk48ZI03Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "공짜 지능의 시대, 새로운 격차 만드는 힘은",
+        "summary": "결국 지적 능력을 바탕으로 일하던 인간에게 미래는 더 이상 당연한 약속이 아니다. 저자는 이러한 변화의 본질을 ‘지능의 가격 붕괴’라는 말로 규정한다. 오랜 교육과 경험, 막대한 비용을 통해서만 확보할 수 있었던 지적 역량을 이제 누구나 AI를 통해 활용할 수 있게 되면서 새로운 도전에 직면한 것이다.",
+        "source": "서울경제",
+        "publishedAt": "2026-12-04",
+        "url": "https://www.sedaily.com/article/20122973",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.sGg3EOBu2KSkzMHyQKsaZA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[프리뷰] AI 데이터센터의 미래, 지구를 넘어 우주로 향하다",
+        "summary": "[CEONEWS=김병조 기자] 인공지능(AI) 산업의 미래를 결정할 새로운 경쟁이 시작되고 있다. 지금까지 AI 패권 경쟁이 누가 더 뛰어난 반도체를 확보하고 더 많은 데이터센터를 건설하느냐에 집중됐다면, 이제는 데이터센터를 어디에 구축할 것인가라는 근본적인 질문이 등장했다.",
+        "source": "씨이오뉴스",
+        "publishedAt": "2026-12-04",
+        "url": "https://www.ceomagazine.co.kr/ko-kr/articles/35370",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.2xiUDJ362h75QcC7yFtVbQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "한국 증시 덮친 AI 충격, 뉴욕까지 강타…글로벌 반도체주 동반 급락",
+        "summary": "(PPSS 정건희 기자)한국 증시를 강타한 인공지능(AI) 산업의 성장 둔화 우려가 뉴욕증시에서도 거센 매도세로 이어졌다. 오픈AI의 매출 성장 정체 우려에 글로벌 AI 반도체 시장을 주도하는 엔비디아의 분기보고서 제출 지연 문제까지 겹치면서 그동안 글로벌 증시의 상승을 견인해 온 반도체와 AI 인프라 관련 기업들의 주가가 일제히 급락했다. 본지가 지난 4 ...",
+        "source": "ppss",
+        "publishedAt": "2026-12-05",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=325032",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.OCvP14l2lIW2oi5gd1Dtkg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[4th 리포트] AI 사용자는 넘쳐나는데…생산성 혁명은 왜 더딘가",
+        "summary": "AI(인공지능)가 산업과 일상생활 전반으로 빠르게 확산하고 있지만 기술의 보급 속도에 비해 경제 전반의 생산성 향상 효과는 아직 뚜렷하게 확인되지 않고 있다.AI 도입으로 개별 업무의 처리 속도와 효율은 높아지고 있지만 기업들이 기존 조직과 업무 체계를 유지하면서 이러한 효과가 기업 전체의 생산성 향상으로 충분히 이어지지 못하고 있다는 분석이다.AI가 지속 ...",
+        "source": "포쓰저널",
+        "publishedAt": "2026-12-04",
+        "url": "https://www.4th.kr/news/articleView.html?idxno=2123495",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.cvm17k6Z1zAwK5bplo1wqQ&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-04",
     "windowStart": "2026-12-02T22:00:00.000Z",
     "windowEnd": "2026-12-03T22:00:00.000Z",
@@ -524,103 +621,6 @@
         "publishedAt": "2026-11-29",
         "url": "https://www.msn.com/ko-kr/news/other/5%EB%85%84-%EB%92%A4%EC%97%90%EB%8F%84-ai-%EC%97%B0%EC%82%B0-%EA%B3%B5%EA%B8%89%EB%82%9C-aidc%EA%B0%80-%ED%95%9C%EA%B5%AD%EC%9D%98-%EC%83%88-%EC%84%B1%EC%9E%A5%EB%8F%99%EB%A0%A5-%EB%90%A0%EA%B9%8C/ar-AA2irj4u",
         "imageUrl": "https://www.bing.com/th?id=ONUT.7HjpAeIFpZ0E_PbwmbwmhQ&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-11-28",
-    "windowStart": "2026-11-26T22:00:00.000Z",
-    "windowEnd": "2026-11-27T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "기아대책, ‘2026 기후변화 이슈리포트’ 4호 발간",
-        "summary": "지역사회 자립·회복력 향상 방안 기후위기 인식 개선과 실천 주목 친환경 농업, 청소년 환경교육 등 국내 최초 국제구호개발 NGO 희망친구 기아대책(회장 최창남)은 기후변화에 따른 빈곤·식량 위기 현황과 기후 취약지역의 대응 사례를 담은 ‘2026 기후변화 이슈리포트’ 4호를 최근 발간했다. 기아대책은 2023년부터 매년 ‘기후변화와 빈곤, 식량 위기’를 주 ...",
-        "source": "크리스천투데이",
-        "publishedAt": "2026-11-27",
-        "url": "https://www.christiantoday.co.kr/news/378930",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.87GzOrDyzkSh5zj--s2UeA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "서울 대학로 한복판서 백골 28구…18년째 풀리지 않는 미스터리 [뉴스속오늘]",
-        "summary": "뉴스를 통해 우리를 웃고 울렸던 어제의 오늘을 다시 만나봅니다. 2008년 11월 28일, 서울 종로구 연건동의 옛 한국국제협력단 본관 철거 현장에서 사람의 것으로 추정되는 백골 수십구가 발견됐다. 해당 부지는 과거 서울대학교 의과대학병원이 자리했던 곳으로, 발견된 유해 중에는 1~2세로 추정되는 유아 3구와 여성 및 중장년층으로 추정되는 11구 등이 포함 ...",
-        "source": "머니투데이 on MSN",
-        "publishedAt": "2026-11-27",
-        "url": "https://www.msn.com/ko-kr/news/national/%EC%84%9C%EC%9A%B8-%EB%8C%80%ED%95%99%EB%A1%9C-%ED%95%9C%EB%B3%B5%ED%8C%90%EC%84%9C-%EB%B0%B1%EA%B3%A8-28%EA%B5%AC-18%EB%85%84%EC%A7%B8-%ED%92%80%EB%A6%AC%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC-%EB%89%B4%EC%8A%A4%EC%86%8D%EC%98%A4%EB%8A%98/ar-AA2iolf1",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.-Ebzkd2-J0z7NcuNue6IbQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈&스토리] 꿈을 짓는 LH 경기남부본부, 사회공헌 브랜드 하늬바람",
-        "summary": "동네에 떠오를 미소도, 바람에게 부탁해 작년 론칭, 일회성 보다 ‘선순환 구조’ 지향 올해 아동돌봄 초점… 안성서 ‘교육·문화’ 활동 대학생 봉사자 고려, 진로 탐색·취업 경험 공유 공기업 ‘주택 공급 확대’ 주요 과제 머물지 ...",
-        "source": "경인일보 on MSN",
-        "publishedAt": "2026-11-26",
-        "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%9D%B4%EC%8A%88-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%BF%88%EC%9D%84-%EC%A7%93%EB%8A%94-lh-%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EB%B3%B8%EB%B6%80-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%95%98%EB%8A%AC%EB%B0%94%EB%9E%8C/ar-AA2ihcfI",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.YE41Ck3K2ej7H4SVvlSgSw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈프리즘] 반칙 부추기는 사회",
-        "summary": "국가시험은 ‘대한민국에서 반칙이 통하지 않는 몇 안 되는 성역’이라고 다들 믿었다. 제아무리 돈 많고 힘센 집 자식이라도 공부를 못하면 명문대 졸업장이나 폼 나는 자격증을 손에 쥘 수 없다고 생각했다. 오직 수험생의 실력으로 당락을 가르는 국가시험은 “누구든 노력하면 성공할 수 있다”는 희망을 줬고, 그 힘으로 대한민국은 ‘한강의 기적’을 일궈냈다. 비록 ...",
-        "source": "한국경제",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.hankyung.com/article/2026112477481",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.GhuzgBx4_N351nI_eVyZbA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[대전 24시] 대덕특구본부, AIㆍ딥테크 활용 사회 이슈 해결",
-        "summary": "이날 초청강연에서는 김승겸 KAIST 교수가 ‘기후적응의 역설: AI, 도시 불평등과 거버넌스’를 주제로 기후변화가 도시와 사회에 미치는 영향을 살펴보고 AI 기술을 활용한 지속가능한 미래 도시의 방향을 제시했다.",
-        "source": "시사저널",
-        "publishedAt": "2026-11-18",
-        "url": "https://www.sisajournal.com/news/articleView.html?idxno=394380",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.FMsvcOcTSe5tPnQDLweusA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "‘아시아 최대’ 동해 AI데이터센터 첫 삽…李대통령 “강원, AI 산업 핵심 거점으로 도약”",
-        "summary": "이재명 대통령은 28일 강원 동해 GS 인공지능(AI) 데이터센터 착공식에서 “전례 없는 국가 단위 속도전에서는 한 걸음만 늦어져도 영원한 추격자 신세가 될 수 있다”면서 한국이 AI 경쟁에서 세계의 기준을 세우고 방향을 제시하는 선도국이 되도록 정부 역량을 총동원하겠다고 밝혔다. 특히 총 2.4기가와트(GW) 규모의 동해 데이터센터가 글로벌 기업의 투자를 ...",
-        "source": "이투데이 on MSN",
-        "publishedAt": "2026-11-28",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%95%84%EC%8B%9C%EC%95%84-%EC%B5%9C%EB%8C%80-%EB%8F%99%ED%95%B4-ai%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%B2%AB-%EC%82%BD-%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9-%EA%B0%95%EC%9B%90-ai-%EC%82%B0%EC%97%85-%ED%95%B5%EC%8B%AC-%EA%B1%B0%EC%A0%90%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%95%BD/ar-AA2iouYq",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.GYWVyN8Q_wJlDDSOgIHqfg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "“메모리 중심으로 AI 인프라 재설계”…파네시아, 한국형 데이터센터 수출 제안",
-        "summary": "[이데일리 김현아 기자] 인공지능(AI) 데이터센터 경쟁이 개별 반도체의 성능에서 시스템 전체의 효율성으로 옮겨가는 가운데 국내 AI 연결 기술 기업 파네시아가 한국의 강점인 메모리를 중심으로 차세대 AI 데이터센터를 설계하자고 제안했다. 엔비디아 등 특정 기업의 기술에 종속되지 않고 국산 메모리와 AI 가속기, 개방형 연결 기술을 결합한 한국형 데이터센터 ...",
-        "source": "이데일리 on MSN",
-        "publishedAt": "2026-11-27",
-        "url": "https://www.msn.com/ko-kr/news/other/%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-ai-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%9E%AC%EC%84%A4%EA%B3%84-%ED%8C%8C%EB%84%A4%EC%8B%9C%EC%95%84-%ED%95%9C%EA%B5%AD%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%88%98%EC%B6%9C-%EC%A0%9C%EC%95%88/ar-AA2iogwb",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.3J6SlQ8p0Gs8Wy_Vl3j2YA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "최태원 'AI 인프라' 청사진 현실로…SK, 데이터센터 사업 가속",
-        "summary": "SK그룹의 미래 성장축이 메모리 반도체에서 인공지능 (AI) 인프라로 확장되고 있다. 최태원 SK그룹 회장이 1년 전 천명한 'AI 인프라 기업' 전환 구상이 울산 AI 데이터센터 건설과 글로벌 빅테크 협력 등으로 구체화하면서다. 반도체 경쟁력을 기반으로 데이터센터와 에너지까지 아우르는 AI 산업 생태계 구축에 본격 나선 모습이다.",
-        "source": "EBN",
-        "publishedAt": "2026-11-27",
-        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733049",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.rnVpk6awH5r9UgnBmbo5YQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "'3대 메가프로젝트' GW급 AI DC 동해서 첫 삽…정부도 법령정비 나서",
-        "summary": "강원 동해에 GW(기가와트)급 AI DC(인공지능 데이터센터) 건설이 시작된다. 정부가 올해 6월 발표한 '3대(반도체·AI DC·피지컬AI) 메가프로젝트'에 따른 첫번째 GW급 데이터센터 구축이다. 정부는 본격적인 프로젝트 시작에 발맞춰 관련 제도·법령 정비 등을 통해 AI DC 산업을 지원할 방침이다. 과학기술정보통신부는 28일 오전 강원 동해 북평제2 ...",
-        "source": "머니투데이 on MSN",
-        "publishedAt": "2026-11-28",
-        "url": "https://www.msn.com/ko-kr/news/techandscience/3%EB%8C%80-%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-gw%EA%B8%89-ai-dc-%EB%8F%99%ED%95%B4%EC%84%9C-%EC%B2%AB-%EC%82%BD-%EC%A0%95%EB%B6%80%EB%8F%84-%EB%B2%95%EB%A0%B9%EC%A0%95%EB%B9%84-%EB%82%98%EC%84%9C/ar-AA2iozKb",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.nQtC8MHEL_8Whx7noa4rQQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "아시아 최대 규모 ‘동해 GS AI 데이터센터’ 첫 삽",
-        "summary": "과학기술정보통신부는 28일 강원도 동해시 북평제2산단 GS AI 데이터센터 부지에서 대한민국 메가프로젝트의 핵심인 기가와트(GW)급 인공지능(AI) 데이터 센터의 첫 번째 착공식인 ‘동해 GS AI 데이터센터 착공식’을 개최했다고 밝혔다.",
-        "source": "헤럴드경제 on MSN",
-        "publishedAt": "2026-11-28",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%95%84%EC%8B%9C%EC%95%84-%EC%B5%9C%EB%8C%80-%EA%B7%9C%EB%AA%A8-%EB%8F%99%ED%95%B4-gs-ai-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%B2%AB-%EC%82%BD/ar-AA2ioBZD",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.UffFosX690nI3FRTtBtzhQ&pid=News&w=1200&h=675&c=14"
       }
     ]
   }

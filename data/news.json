@@ -1,52 +1,61 @@
 {
-  "updatedAt": "2026-12-04",
-  "windowStart": "2026-12-02T22:00:00.000Z",
-  "windowEnd": "2026-12-03T22:00:00.000Z",
+  "updatedAt": "2026-12-05",
+  "windowStart": "2026-12-03T22:00:00.000Z",
+  "windowEnd": "2026-12-04T22:00:00.000Z",
   "articles": [
     {
       "category": "society",
-      "title": "박정선 특별시의원, 통합특별시 노동정책 여전히 ‘한 지붕 두 가족’",
-      "summary": "전남광주특별시의회 박정선 의원(더불어민주당·비례)은 27일 일자리경제위원회 소관 노동정책관 2027년도 본예산 심사에서 전남·광주 간 노동복지 격차와 이원화된 노동지원체계를 지적하며 통합특별시에 걸맞은 균형 있는 노동정책 마련을 촉구했다. 박 의원은 지방노동감독관 운영 준비, 산업안전지킴이 확대, 육아휴직 대체인력 및 공동직장어린이집 지원 등은 긍정적으로 ...",
-      "source": "베타뉴스 on MSN",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.msn.com/ko-kr/news/other/%EB%B0%95%EC%A0%95%EC%84%A0-%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98%EC%9B%90-%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%85%B8%EB%8F%99%EC%A0%95%EC%B1%85-%EC%97%AC%EC%A0%84%ED%9E%88-%ED%95%9C-%EC%A7%80%EB%B6%95-%EB%91%90-%EA%B0%80%EC%A1%B1/ar-AA2iJqyG",
-      "imageUrl": "https://www.bing.com/th?id=ORMS.ce27257e6c4fa91df2b049a7c5611e1a&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "여성친화도시 확산…지자체, 일자리·돌봄·안전 정책 경쟁",
-      "summary": "전국 지방자치단체들이 여성의 경제·사회활동 참여를 확대하고 안전과 돌봄을 강화하는 여성친화도시 조성에 나서고 있다.저출생과 인구감소로 지역소멸 위기가 심화하는 가운데 여성의 경력단절을 예방하고 일자리와 주거, 돌봄, 안전이 결합된 생활환경을 구축하는 것이 지역 경쟁력 확보의 주요 과제로 떠오르고 있다.3일 세종특별자치시에 따르면 세종시는 2일 서울여성플라자 ...",
-      "source": "포쓰저널",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.4th.kr/news/articleView.html?idxno=2123376",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.rcuZbLFfhisz42ilHHBubQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "[기획]청년이 꿈꾸고 성장하는 도시…북구표 맞춤형 청년정책 ‘결실’",
-      "summary": "청년이 일자리를 찾아 떠나는 도시가 아닌 자신의 꿈을 펼치고 미래를 설계할 수 있는 도시. 전남광주통합특별시 북구가 청년의 삶 전반을 아우르는 정책을 펼치며 청년친화도시 조성에 속도를 내고 있다.",
-      "source": "남도일보",
+      "title": "홍준표, 윤 전 대통령·한동훈 비판…\"한국사회 3년 농단\"",
+      "summary": "김종민 기자 = 홍준표 전 대구시장은 12·3 비상계엄 2주년인 3일 저녁 자신의 페이스북을 통해 윤석열 전 대통령과 김건희 여사, 그리고 한동훈 의원을 강하게 비판하며 보수 정권 실패의 책임을 물었다.",
+      "source": "파이낸셜뉴스",
       "publishedAt": "2026-12-04",
-      "url": "https://www.namdonews.com/news/articleView.html?idxno=931320",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.GJtEUMoFI0T_eVnTzkBDNg&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.fnnews.com/news/202612040728595909",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.nqGaxeaD1cX7HL9-4aeZzw&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "2026 세제개편안 본회의 의결, 한국세무사회 논평",
-      "summary": "한국세무사회는 3일 '2026년 세제개편안'의 국회 본회의 통과와 관련 \"정책세제를 중심으로 한 정부안이 미처 살피지 못한 민생 현장의 불편·불합리를 상당 부분 바로잡았다는 점에서 의미가 크다\"고 평가했다.",
-      "source": "일간 NTN",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000735",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.AYOVTQNiX0ekFSqec_HIIg&pid=News&w=1200&h=675&c=14"
+      "title": "“후드티 안 돼, 성수동도 오지 마” 도 넘은 영포티 조롱…‘40대 금지 목록’까지 등장 [이슈, 풀어주리]",
+      "summary": "목록에는 후드티와 미니스커트, 크록스, 어그 부츠 등 패션 아이템부터 아이폰과 유니클로, 에코백 등이 포함됐다. 젊은 층이 즐겨 찾는 서울 성수동과 더현대 서울도 금지 대상으로 거론됐다.",
+      "source": "서울경제",
+      "publishedAt": "2026-11-29",
+      "url": "https://www.sedaily.com/article/20120384",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.2vfuF3yc8b1jNGsyPQoDEQ&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[이슈&스토리] 꿈을 짓는 LH 경기남부본부, 사회공헌 브랜드 하늬바람",
+      "summary": "동네에 떠오를 미소도, 바람에게 부탁해 작년 론칭, 일회성 보다 ‘선순환 구조’ 지향 올해 아동돌봄 초점… 안성서 ‘교육·문화’ 활동 대학생 봉사자 고려, 진로 탐색·취업 경험 공유 공기업 ‘주택 공급 확대’ 주요 과제 머물지 ...",
+      "source": "경인일보 on MSN",
+      "publishedAt": "2026-11-26",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EC%8A%88-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%BF%88%EC%9D%84-%EC%A7%93%EB%8A%94-lh-%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EB%B3%B8%EB%B6%80-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%95%98%EB%8A%AC%EB%B0%94%EB%9E%8C/ar-AA2ihcfI",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.YE41Ck3K2ej7H4SVvlSgSw&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[이슈프리즘] 반칙 부추기는 사회",
+      "summary": "국가시험은 ‘대한민국에서 반칙이 통하지 않는 몇 안 되는 성역’이라고 다들 믿었다. 제아무리 돈 많고 힘센 집 자식이라도 공부를 못하면 명문대 졸업장이나 폼 나는 자격증을 손에 쥘 수 없다고 생각했다. 오직 수험생의 실력으로 당락을 가르는 국가시험은 “누구든 노력하면 성공할 수 있다”는 희망을 줬고, 그 힘으로 대한민국은 ‘한강의 기적’을 일궈냈다. 비록 ...",
+      "source": "한국경제",
+      "publishedAt": "2026-11-24",
+      "url": "https://www.hankyung.com/article/2026112477481",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.GhuzgBx4_N351nI_eVyZbA&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[재계핫이슈] 대한상의 졸업 최태원 회장, 더 많은 ‘사회적 발언’ 예고",
+      "summary": "SK 최태원 회장이 대한상공회의소(대한상의) 회장직을 내려놓을 예정이다. 최 회장의 두 번째 대한상의 회장 임기가 내년 3월에 만료되기 때문이다. 최태원 회장은 문재인 정부 때인 2021년 2월 4대그룹 총수 중에서는 처음으로 제24대 대한상의 회장으로 추대됐다. 2024년까지 3년 ...",
+      "source": "펜앤드마이크",
+      "publishedAt": "2026-11-22",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=132449",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.TaQOgcvF1Lc26Q8OIsnxsA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "초중고 인공지능 활용 기준 연내 나온다…대학 25곳 AI 협력 추진",
-      "summary": "교육부·과기정통부, AI 인재양성 협력 TF 2차 회의학생·교사용 안내서 개발…대학 간 공동연구 진행 (서울=뉴스1) 김재현 기자 = 정부가 초·중·고 학생과 교사를 위한 생성형 인공지능(AI) 활용 안내서를 연내 학교에 배포한다. AI 인재를 양성하는 대학과 과학기술원 25곳의 교육·연구 협력도 추진한다. 초·중·고 ...",
-      "source": "뉴스1 on MSN",
+      "title": "중국 해커들, 인공지능 해킹도구 사용 미 CIA·FBI 침입",
+      "summary": "중국이 배후인 해커들이 인공지능 해킹 도구를 사용해 미 중앙정보국(CIA)과 연방수사국(FBI) 등 미 정부의 각종 컴퓨터 시스템에 침입했을 가능성이 큰 것으로 미 당국자들이 보고 있다고 미 뉴욕타임스(NYT)가 4일(현지시각) 보도했다. 미국 당국자들, 서방 보안 기업들 및 법원 문서에 따르면 적어도 중국 정보기관들은 지난 15년 동안 국가 안보 기밀, ...",
+      "source": "뉴시스 on MSN",
       "publishedAt": "2026-12-04",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%B4%88%EC%A4%91%EA%B3%A0-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%99%9C%EC%9A%A9-%EA%B8%B0%EC%A4%80-%EC%97%B0%EB%82%B4-%EB%82%98%EC%98%A8%EB%8B%A4-%EB%8C%80%ED%95%99-25%EA%B3%B3-ai-%ED%98%91%EB%A0%A5-%EC%B6%94%EC%A7%84/ar-AA2iPpy9",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.kOSCZZj6jcrmmjnuVGcvFw&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%A4%91%EA%B5%AD-%ED%95%B4%EC%BB%A4%EB%93%A4-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%95%B4%ED%82%B9%EB%8F%84%EA%B5%AC-%EC%82%AC%EC%9A%A9-%EB%AF%B8-cia-fbi-%EC%B9%A8%EC%9E%85/ar-AA2iT9r9",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.TVkr7Kf4A3rkhfk48ZI03Q&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
@@ -59,30 +68,30 @@
     },
     {
       "category": "ai",
-      "title": "인공지능 공모전, 가장 인간적인 작품이 대상 받았다",
-      "summary": "한겨레-숲과나눔 주최 ‘AI와 함께하는 교통문제 해결을 위한 데이터 분석 공모전’ 시상식 현장 ...",
-      "source": "한겨레 on MSN",
-      "publishedAt": "2026-12-03",
-      "url": "https://www.msn.com/ko-kr/news/national/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EA%B0%80%EC%9E%A5-%EC%9D%B8%EA%B0%84%EC%A0%81%EC%9D%B8-%EC%9E%91%ED%92%88%EC%9D%B4-%EB%8C%80%EC%83%81-%EB%B0%9B%EC%95%98%EB%8B%A4/ar-AA2iK3SN",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.LbFIAEvJ5tEg6kvppvA8qg&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
       "title": "[프리뷰] AI 데이터센터의 미래, 지구를 넘어 우주로 향하다",
       "summary": "[CEONEWS=김병조 기자] 인공지능(AI) 산업의 미래를 결정할 새로운 경쟁이 시작되고 있다. 지금까지 AI 패권 경쟁이 누가 더 뛰어난 반도체를 확보하고 더 많은 데이터센터를 건설하느냐에 집중됐다면, 이제는 데이터센터를 어디에 구축할 것인가라는 근본적인 질문이 등장했다.",
       "source": "씨이오뉴스",
-      "publishedAt": "2026-12-03",
+      "publishedAt": "2026-12-04",
       "url": "https://www.ceomagazine.co.kr/ko-kr/articles/35370",
       "imageUrl": "https://www.bing.com/th?id=ONUT.2xiUDJ362h75QcC7yFtVbQ&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "120개 고객사 확보한 생성형 AI 솔루션 기업 '제논'… \"성장과 수익성 동시 확보, 데이터센터·B2C 진출\"",
-      "summary": "제논은 국내 AI 기업 가운데 드물게 흑자를 내면서 빠른 외형 성장세를 보이고 있다. 올해 3분기 누적 별도 기준 매출은 197억9000만원으로 전년 동기 대비 333.1% 증가했다. 같은 기간 영업이익은 26억2000만원, 영업이익률은 13.3%를 기록했다.",
-      "source": "조선비즈",
-      "publishedAt": "2026-12-03",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/03/3ZMPI2YS3BBJ5HFCZHTJ5DMZUM/",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.QNnaFc9gzFWZVxf9yyqWNw&pid=News&w=1200&h=675&c=14"
+      "title": "한국 증시 덮친 AI 충격, 뉴욕까지 강타…글로벌 반도체주 동반 급락",
+      "summary": "(PPSS 정건희 기자)한국 증시를 강타한 인공지능(AI) 산업의 성장 둔화 우려가 뉴욕증시에서도 거센 매도세로 이어졌다. 오픈AI의 매출 성장 정체 우려에 글로벌 AI 반도체 시장을 주도하는 엔비디아의 분기보고서 제출 지연 문제까지 겹치면서 그동안 글로벌 증시의 상승을 견인해 온 반도체와 AI 인프라 관련 기업들의 주가가 일제히 급락했다. 본지가 지난 4 ...",
+      "source": "ppss",
+      "publishedAt": "2026-12-05",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=325032",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.OCvP14l2lIW2oi5gd1Dtkg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "[4th 리포트] AI 사용자는 넘쳐나는데…생산성 혁명은 왜 더딘가",
+      "summary": "AI(인공지능)가 산업과 일상생활 전반으로 빠르게 확산하고 있지만 기술의 보급 속도에 비해 경제 전반의 생산성 향상 효과는 아직 뚜렷하게 확인되지 않고 있다.AI 도입으로 개별 업무의 처리 속도와 효율은 높아지고 있지만 기업들이 기존 조직과 업무 체계를 유지하면서 이러한 효과가 기업 전체의 생산성 향상으로 충분히 이어지지 못하고 있다는 분석이다.AI가 지속 ...",
+      "source": "포쓰저널",
+      "publishedAt": "2026-12-04",
+      "url": "https://www.4th.kr/news/articleView.html?idxno=2123495",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.cvm17k6Z1zAwK5bplo1wqQ&pid=News&w=1200&h=675&c=14"
     }
   ]
 }
