@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-08",
+    "windowStart": "2026-12-06T22:00:00.000Z",
+    "windowEnd": "2026-12-07T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "한국, OECD와 AI 컴퓨팅 자원 정책 개발 주도한다",
+        "summary": "(서울=연합뉴스) 권하영 기자 = 한국이 경제협력개발기구(OECD)와 함께 세계 각국의 인공지능(AI) 컴퓨팅 자원 확보와 활용을 위한 정책 개발에 나선다. 과학기술정보통신부와 한국지능정보사회진흥원은 7일 프랑스 파리 OECD 본부에서 한국과 영국의 지원으로 '회복력 있는 AI 컴퓨트 구축을 위한 정책 대화'가 개최됐다고 밝혔다. AI 컴퓨트란 AI 개발과 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.yna.co.kr/view/AKR20261207044000017",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.xLShPtNeE6UB8MCaqGHWtg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국앤컴퍼니그룹, 조현범 회장의 ESG 경영 철학 통해 사회적 가치 창출 선도한다",
+        "summary": "[서울=경인방송] 한국앤컴퍼니그룹이 조현범 회장의 ESG(환경·사회·지배구조) 경영 철학을 바탕으로 다양한 사회공헌 활동을 펼치며 기업의 사회적 책임 실천과 사회적 가치 창출에 앞장서고 있다.최근 모빌리티 산업이 기술 혁신을 기반으로 빠르게 발전하면서 기업의 경제적 성과뿐만 아니라 사 ...",
+        "source": "경인방송 뉴스",
+        "publishedAt": "2026-12-07",
+        "url": "https://news.ifm.kr/news/articleView.html?idxno=486644",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.W-nk2ADHNwn4Kj2Eq1PLkQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국한의학연구원 '2026 청렴의 날' 개최",
+        "summary": "(대전=연합뉴스) 한국한의학연구원은 7일 대전 본원에서 청렴·공정한 공직사회 구현 및 연구원 내 청렴한 조직문화 조성을 위한 '2026 KIOM 청렴의 날' 행사를 개최했다고 밝혔다. 2026.12.7 [한국한의학연구원 제공. 재판매 및 DB 금지] ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.yna.co.kr/view/PYH20261207186600063",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.JSfk7seSVvkH9FHpJEdvAg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국자격증협회, 파크골프지도자 자격증 무료 교육 실시",
+        "summary": "[뉴스로드] 한국자격증협회가 파크골프지도자 자격증 과정을 무료로 들을 수 있는 교육 지원에 나선다. 고령층을 중심으로 파크골프 인기가 급상승하면서 올바른 경기 방법과 안전수칙을 지도할 전문 인력 수요가 커진 데 따른 조치다.국회입법조사처가 2026년 5월 발표한 자료에 따르면 전국 파크골프장은 2020년 254개에서 2025년 552개로 두 배 이상 늘었다 ...",
+        "source": "뉴스로드",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=69048",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.j8dHvQHjHwl0mblnEdj0pg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[이넷뉴스 브랜드평판] 가스공사, 에너지 공기업 12월 1위···지역난방공사·석유공사 뒤이어",
+        "summary": "2026년 12월 에너지 공기업 브랜드평판이 공개됐다.이넷뉴스 에너지 톱 브랜드위원회는 8일 에너지 공기업 ‘2026년 12월 빅데이터 분석결과’를 발표했다. 발표에 따르면, 1위 한국가스공사 2위 한국지역난방공사 3위 한국석유공사 순으로 나타났다.이넷뉴스와 한국기업평판연구소는 에너지 ...",
+        "source": "이넷뉴스",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57200",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Sx3lwmpVmEZQrBByx2hpHw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "빅밸류, '대한민국 인공지능 혁신대상' 그랑프리 대상 수상…AI 레디 데이터 역량 인정받아",
+        "summary": "데이터테크(Data Tech) 기업 빅밸류(공동대표 구름·이병욱)는 지난 7일 여의도 국회박물관에서 열린 '제3회 대한민국 인공지능 혁신대상'에서 AI혁신 그랑프리 대상(AI 레디 데이터 부문)을 받았다고 8일 밝혔다. 빅밸류는 AI 레디 데이터 구축·공급으로 산업 현장의 의사결정을 고도화하고 공공행정 혁신에 기여한 공로를 인정받아 이 상을 수상했다. 빅밸 ...",
+        "source": "전자신문 on MSN",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EB%B9%85%EB%B0%B8%EB%A5%98-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%98%81%EC%8B%A0%EB%8C%80%EC%83%81-%EA%B7%B8%EB%9E%91%ED%94%84%EB%A6%AC-%EB%8C%80%EC%83%81-%EC%88%98%EC%83%81-ai-%EB%A0%88%EB%94%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%97%AD%EB%9F%89-%EC%9D%B8%EC%A0%95%EB%B0%9B%EC%95%84/ar-AA2j51lY",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.0-_YanQAKklK78ipANRjlA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "조원갑 충남도 기획조정실장, 정부 ‘인공지능(AI) 챔피언’ 인증",
+        "summary": "충남도 인공지능·데이터 행정 책임관, ‘인공지능 챔피언 그린’ 합격 충남도 인공지능 및 데이터 기반 행정 책임관인 조원갑 도 기획조정실장이 행정안전부와 한국지능정보사회진흥원(NIA)이 운영하는 공공부문 AI 전문가 인증 ‘인공지능(AI) 챔피언’ 그린 등급에 합격했다. 충남도는 조원갑 실장을 포함한 도 공무원 5명(블루 2명, 그린 3명)이 합격했다고 8일 ...",
+        "source": "서울경제 on MSN",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%A1%B0%EC%9B%90%EA%B0%91-%EC%B6%A9%EB%82%A8%EB%8F%84-%EA%B8%B0%ED%9A%8D%EC%A1%B0%EC%A0%95%EC%8B%A4%EC%9E%A5-%EC%A0%95%EB%B6%80-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5ai-%EC%B1%94%ED%94%BC%EC%96%B8-%EC%9D%B8%EC%A6%9D/ar-AA2j4dXs",
+        "imageUrl": "https://www.bing.com/th?id=ORMS.3b187b4add0759172c02e926798dcfea&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인천대학교, 내년 ‘인공지능대학’ 출범 선포... 미래 AI 핵심인재 양성·지역산업 대전환(AX) 거점 도약",
+        "summary": "[투어코리아=명현비 기자] 인천대학교가 2027년 정보기술대학의 ‘인공지능대학’ 개편을 앞두고 2일 송도캠퍼스 복지회관 소극장에서 공식 출범식을 열고, AI를 활용해 실제 문제를 해결하고 신기술을 개발하는 실전형 핵심 인재 양성과 지역 주력산업의 AI 전환(AX)을 이끄는 거점 도약을 선언했다.이날 출범식에는 이인재 인천대 총장과 이순학 인천광역시의회 부의 ...",
+        "source": "투어코리아 on MSN",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B8%EC%B2%9C%EB%8C%80%ED%95%99%EA%B5%90-%EB%82%B4%EB%85%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%8C%80%ED%95%99-%EC%B6%9C%EB%B2%94-%EC%84%A0%ED%8F%AC-%EB%AF%B8%EB%9E%98-ai-%ED%95%B5%EC%8B%AC%EC%9D%B8%EC%9E%AC-%EC%96%91%EC%84%B1-%EC%A7%80%EC%97%AD%EC%82%B0%EC%97%85-%EB%8C%80%EC%A0%84%ED%99%98ax-%EA%B1%B0%EC%A0%90-%EB%8F%84%EC%95%BD/ar-AA2j0XjP",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.NK38OOpH9NuAdqoqH0gvbQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "국립광주과학관, '제3회 대한민국 인공지능 혁신대상' 그랑프리대상",
+        "summary": "국민 AI 활용 역량 강화 및 지역·계층 간 디지털 격차 완화 성과 인정 국립광주과학관은 '제3회 대한민국 인공지능 혁신대상' 시상식에서 그랑프리대상을 수상했다고 8일 밝혔다. 전날 서울 여의도 국회 체험관에서 열린 시상식에서 국 ...",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.news1.kr/local/gwangju-jeonnam/6379293",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.2kuhcjkaIf87KOgCvHWnzA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "연세대 공학인공지능연구소, ‘2026 공학 AI Plus 포럼’ 개최",
+        "summary": "연세대 공학인공지능연구소가 11월 25일 신촌캠퍼스 백양누리에서 ‘2026 공학 AI Plus 포럼’을 개최했다. 왼쪽부터 연세대 함범섭·이진우·정병도·허준·이강·한정민·최종은·박효선 교수. 연세대학교(총장 윤동섭) 공학인공지능연구소(소장 이강)가 11월 25일 신촌캠퍼스 백양누리에서 ‘2026 공학 AI Plus 포럼’을 개최했다. ‘피지컬 AI 시대, ...",
+        "source": "중앙일보 on MSN",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.msn.com/ko-kr/news/national/%EC%97%B0%EC%84%B8%EB%8C%80-%EA%B3%B5%ED%95%99%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%B0%EA%B5%AC%EC%86%8C-2026-%EA%B3%B5%ED%95%99-ai-plus-%ED%8F%AC%EB%9F%BC-%EA%B0%9C%EC%B5%9C/ar-AA2j0ZMs",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Yi-vs-6DuVongs4hXXwGIw&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-07",
     "windowStart": "2026-12-05T22:00:00.000Z",
     "windowEnd": "2026-12-06T22:00:00.000Z",
@@ -551,85 +648,6 @@
         "publishedAt": "2026-12-01",
         "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131214",
         "imageUrl": "https://www.bing.com/th?id=ONUT.Ds2HZvDEyHoQwtLmfEw3LQ&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-01",
-    "windowStart": "2026-11-29T22:00:00.000Z",
-    "windowEnd": "2026-11-30T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "한국수목원정원관리원 지역사회공헌 장관상 수상",
-        "summary": "수목원·정원 전문성 활용 지역사회 문제 해결·상생 활동 한국수목원정원관리원은 1일 서울 서초구 엘타워에서 열린 '2026년 지역사회공헌 인정의 날' 행사에서 보건복지부 장관상을 받았다고 밝혔다.지역사회공헌 인정제는 ...",
-        "source": "뉴스1",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.news1.kr/local/daejeon-chungnam/6372003",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.K0QaprvrYBL8jnqKrJxwRw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "제주개발공사, 지역사회공헌 인정제 6년 연속 최고등급",
-        "summary": "[제주도민일보 김선화 기자]제주개발공사 (사장 김도영)는 보건복지부와 한국사회복지협의회가 공동 주최·주관하는 ‘2026년 지역사회공헌 인정제’에서 6년 연속 최고등급 (S등급)을 유지하며 ‘지역사회공헌 인정기업’으로 최종 선정됐다고 1일 밝혔다.",
-        "source": "제주도민일보",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402941",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.e8p4gxjTB9kP-Xdb8W4Zqw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "한국환경보전원, 지역상생형 ESG 경영 성과…지역사회공헌 첫 A+ 획득",
-        "summary": "신진수 한국환경보전원장은 “출범 이후 첫 A+ 등급은 지역사회와의 소통과 상생을 바탕으로 주민, 협력기관, 임직원이 함께 이뤄낸 성과”라며 “앞으로도 보전원의 전문성을 살려 지역사회에 필요한 사회공헌 활동을 꾸준히 이어가며, 공공기관으로서 사회적 책임을 다하겠다”고 밝혔다.",
-        "source": "에너지데일리",
-        "publishedAt": "2026-11-30",
-        "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205632",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.KGBydvV9cZUKOobysXkLkA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "고양시, ‘글로벌 인공지능 허브’ 유치위 발족…민·관 손 잡아",
-        "summary": "국제기구의 인공지능(AI) 전문가들이 상주하는 국제협력 거점을 경기 고양시에 유치하기 위해 지역사회가 힘을 모으고 있다. 시민운동으로 시작된 유치 활동이 시의회와 대학·의료계·경제계 등이 참여하는 민관 공동 유치위원회 출범으로 이어졌다. 고양시는 시의회와 시민사회, 대 ...",
-        "source": "한겨레",
-        "publishedAt": "2026-11-30",
-        "url": "https://www.hani.co.kr/arti/area/capital/1289907.html",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.KjLcro9j63SDfzZw7jvpTQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "원주시시설관리공단, 인공지능 활용 업무개선 성과 점검",
-        "summary": "직원 개발 프로그램 8건 평가…적극행정 우수사례 10건 심사 (원주=연합뉴스) 임보연 기자 = 강원 원주시시설관리공단이 인공지능을 활용한 업무개선 성과를 점검하고 우수 프로그램의 현장 적용을 추진한다. 공단은 1일 본청에서 제2회 환경·사회·지배구조(ESG) 경영혁신위원회를 열어 올해 경영혁신 성과와 내년도 개선 방향을 ...",
-        "source": "연합뉴스 on MSN",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%9B%90%EC%A3%BC%EC%8B%9C%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B3%B5%EB%8B%A8-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%99%9C%EC%9A%A9-%EC%97%85%EB%AC%B4%EA%B0%9C%EC%84%A0-%EC%84%B1%EA%B3%BC-%EC%A0%90%EA%B2%80/ar-AA2iAzHE",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.pLtCaByE1Y4wYh3hTgN95g&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "NIA, 올해 꼭 알아야 할 AI 용어 120개 정리",
-        "summary": "한국지능정보사회진흥원(NIA)이 올해 인공지능(AI) 분야에서 주목받은 용어 120개를 정리한 ‘AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026’을 발간했다고 1일 밝혔다. 지난해에 이어 두 번째로 펴낸 용어집이다. AI 모델 개발과 ...",
-        "source": "이데일리",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=04405046645674256",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.g9zcawohTQRvPpjXq9jYyw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "NIA, 'AI 시대에 꼭 알아야 할 핵심용어 2026' 발간",
-        "summary": "한국지능정보사회진흥원 (NIA)은 올해 AI (인공지능) 기술·산업·정책 분야에서 주목받은 핵심용어 120개를 담은 'AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026'을 발간했다고 1일 밝혔다.",
-        "source": "스포탈코리아",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553746718",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.8n6mELv1L5QnDfJikJLNoQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[게시판] 보건산업진흥원-인공지능소프트웨어산업협회 AX 업무협약",
-        "summary": "▲ 한국보건산업진흥원은 한국인공지능·소프트웨어산업협회와 서울 송파구 협회 본원에서 바이오헬스산업 분야 인공지능 전환 (AX) 촉진 및 인공지능 (AI) 전문 인재 양성을 위한 업무협약 (MOU)을 맺었다고 30일 밝혔다. 두 기관은 앞으로 AX 추진 및 바이오헬스·AI 기술·기업 동향 정보 교류, 바이오헬스 기업 대상 AX 교육·컨설팅 등의 분야에서 협력할 ...",
-        "source": "연합뉴스",
-        "publishedAt": "2026-11-30",
-        "url": "https://www.yna.co.kr/view/AKR20261130068400530",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.-y1wSritCuRVPmsHnThkSQ&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
