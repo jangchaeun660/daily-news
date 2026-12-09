@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-09",
+    "windowStart": "2026-12-07T22:00:00.000Z",
+    "windowEnd": "2026-12-08T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "\"다 합의하고 만나자마자 1만원 깎아달라니\"…중고거래 '현장 네고' 논란[이슈N]",
+        "summary": "[서울=뉴시스]장인혜 인턴 기자 = 중고 거래 직거래 과정에서 사전에 합의한 가격을 현장에서 깎아달라고 요구하는 이른바 '현장 네고'를 두고 판매자와 구매자 간 의견이 엇갈리고 있다. 최근 온라인 커뮤니티에서는 중고 거래 시 '네고 불가'를 명시했음에도 구매 희망자들이 무리한 가격 인하를 요구해 난처했다는 토로가 이어졌다. 한 판매자는 이동 거리가 멀다는 ...",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.fnnews.com/news/202612090700583598",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.HnV4zj2CYP2w7UifRkLZKA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한병도, 대학생 주거부터 특수교육까지…‘교육복지 강화 패키지법’ 발의",
+        "summary": "대학생 주거 부담 완화부터 재외교육기관 운영 내실화, 특수교육 사각지대 해소까지 교육복지 전반을 개선하기 위한 입법이 추진된다.한병도 국회의원(더불어민주당 익산을)이 2026년 교육위원회 국정감사에서 확인한 교육 현장의 문제를 제도 개선으로 연결하기 위해 이른바 ‘교육복지 강화 패키지법’을 대표발의했다고 8일 밝혔다.이번 패키지법은 국토계획법과 지방세특례제 ...",
+        "source": "전민일보",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.jeonmin.co.kr/news/articleView.html?idxno=451877",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Dz6mIuNEa6lNcDjMDCQ1gw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "대성산업, ‘제4회 2026 한국ESG대상’ 대상 수상",
+        "summary": "-장학 사업과 아동복지시설 후원 등 사회공헌 지속···친환경 에너지 사업 확대, ESG 경영 강화 대성산업㈜은 지난 8일 ‘제4회 2026 한국ESG대상’ 시상식에서 기업 부문 환경(E) 에너지전환 분야 대상을 받았다.(이은우 대성산업 사장(우)이 수상하고 있다.) 대성산업㈜(회장 김영대)은 지난 8일 ‘제4회 2026 한국ESG대상’ 시상식에서 기업 부문 ...",
+        "source": "hvacrj",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.hvacrj.co.kr/news/articleView.html?idxno=31547",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.jIZRaZGXANk4B-dcnWyhnA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "재단법인 피플, 제4회 한국ESG대상 사회(S) 부문 대상 수상",
+        "summary": "재단법인 피플(이사장 정유석)이 8일(화)사단법인 한국ESG학회가 주관하는 ‘제4회 한국ESG대상’에서 사회(S) 부문 대상을 수상했다. 이날 시상식에는 재단법인 피플이 서울특별시로부터 수탁 운영하고 있는 강북노동자복지관 정광엄 관장이 재단을 대표해 참석해 상을 받았다.사단법인 한국E ...",
+        "source": "이로운넷",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.eroun.net/news/articleView.html?idxno=97851",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.nlh5cVoIobXsxThCNcYTHg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국앤컴퍼니그룹, 조현범 회장의 ESG 경영 철학 통해 사회적 가치 창출 선도한다",
+        "summary": "[서울=경인방송] 한국앤컴퍼니그룹이 조현범 회장의 ESG(환경·사회·지배구조) 경영 철학을 바탕으로 다양한 사회공헌 활동을 펼치며 기업의 사회적 책임 실천과 사회적 가치 창출에 앞장서고 있다.최근 모빌리티 산업이 기술 혁신을 기반으로 빠르게 발전하면서 기업의 경제적 성과뿐만 아니라 사 ...",
+        "source": "경인방송 뉴스",
+        "publishedAt": "2026-12-08",
+        "url": "https://news.ifm.kr/news/articleView.html?idxno=486644",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.W-nk2ADHNwn4Kj2Eq1PLkQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인공지능 스스로 보안 약점 뚫어 해킹... 전세계 '초비상' [자막뉴스]",
+        "summary": "지난 10월 가상화폐 거래소 바이낸스가 불과 4시간 만에 암호 화폐 63억 달러, 약 8조4천억 원을 탈취당했습니다. 바이낸스는 해커들이 다섯 달에 걸쳐 악성 코드를 심는 공격을 진행했다고 밝혔는데, 이런 수법은 그래도 옛날 방식에 속합니다. 가장 걱정되는 사이버 공격은 인공지능 스스로 보안 시스템의 약점을 뚫어내는 방식입니다. 올해 중국산 AI 침투 도구 ...",
+        "source": "YTN on MSN",
+        "publishedAt": "2026-12-09",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%82%AC%EC%9D%B4%EB%B2%84-%EB%B3%B4%EC%95%88/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%8A%A4%EC%8A%A4%EB%A1%9C-%EB%B3%B4%EC%95%88-%EC%95%BD%EC%A0%90-%EB%9A%AB%EC%96%B4-%ED%95%B4%ED%82%B9-%EC%A0%84%EC%84%B8%EA%B3%84-%EC%B4%88%EB%B9%84%EC%83%81-%EC%9E%90%EB%A7%89%EB%89%B4%EC%8A%A4/ar-AA2j97fv",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.D5A64QF2Fga8vdfTtnz64g&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "전주시, 공무원 개발 인공지능 프로그램 12종 실무 적용",
+        "summary": "(전주=연합뉴스) 김동철 기자 = 전북 전주시는 인공지능 (AI)을 활용해 공무원이 직접 개발한 업무개선 프로그램을 실무에 도입한다고 9일 밝혔다. 시는 'AI 특별도시 전주 인공지능전환 (AX) 추진단'이 발굴한 12개 프로젝트 성과물 중 즉시 활용할 수 있는 내부 업무 지원 프로그램 8종을 이달 시범 운영한 뒤 내년 1월 전 부서로 확산한다.",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.yna.co.kr/view/AKR20261209082100055",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.0wWR--aBWOsmQAPXNhGZlA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "속초시, 내년 1월 'AI정보과' 신설 추진…인공지능 행정 전환 속도",
+        "summary": "5개 부서 분산된 정보·데이터·관제 기능 통합직원 실무교육 강화…문서 작성부터 업무 자동화까지 (속초=뉴스1) 윤왕근 기자 = 강원 속초시가 내년 1월 인공지능(AI) 행정 전환을 이끌 전담부서인 'AI정보과' 신설을 추진하는 등 행정업무 전반에 AI 도입을 확대한다. 9일 속초시에 따르면 시는 내년 1월 조직개편을 ...",
+        "source": "뉴스1 on MSN",
+        "publishedAt": "2026-12-09",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%86%8D%EC%B4%88%EC%8B%9C-%EB%82%B4%EB%85%84-1%EC%9B%94-ai%EC%A0%95%EB%B3%B4%EA%B3%BC-%EC%8B%A0%EC%84%A4-%EC%B6%94%EC%A7%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%96%89%EC%A0%95-%EC%A0%84%ED%99%98-%EC%86%8D%EB%8F%84/ar-AA2j9xjP",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.WxUSL1LMvAdcuDhW40_1ow&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "충남도, 인공지능 전환 선행사업 국비 24억원 확보",
+        "summary": "충남도는 2027년도 국가예산에 충남권 인공지능 전환 선행사업(PoC) 추진을 위한 국비 24억원을 확보했다고 7일 밝혔다. 도는 2032년까지 1조원을 투입해 첨단산업 인공지능 네이티브(AI-Native) 실증 기반 구축, 지역 현안(전통제조·인구감소) 인공지능 전환 혁신 기반 구축, 인공지능 네이티브 활용 생태계 조성 등을 추진한다는 구상이다. 지난 3 ...",
+        "source": "국민일보 on MSN",
+        "publishedAt": "2026-12-09",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%B6%A9%EB%82%A8%EB%8F%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%A0%84%ED%99%98-%EC%84%A0%ED%96%89%EC%82%AC%EC%97%85-%EA%B5%AD%EB%B9%84-24%EC%96%B5%EC%9B%90-%ED%99%95%EB%B3%B4/ar-AA2j9W42",
+        "imageUrl": "https://www.bing.com/th?id=ONUT._w0puIQZ2pv5DcWm0yI_ug&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "2027년 AI 트렌드는 ‘협업지능’…인간은 목표 설정, AI는 실행·최적화",
+        "summary": "여현덕 KAIST-뉴욕대 석좌교수, 매경AX클럽 특강 “AI 에이전트가 인간 직원 수 넘어설 것”…조직관리 방식 변화 AI는 목표 최적화, 인간은 가치 판단…업무 재설계 필요 LLM 한계론 속 월드모델·음성추론·정량 특화 모델 부상 ...",
+        "source": "매일경제",
+        "publishedAt": "2026-12-09",
+        "url": "https://www.mk.co.kr/news/it/12229889",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.zCtvoBYLAa9zymwG5XGlwg&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-08",
     "windowStart": "2026-12-06T22:00:00.000Z",
     "windowEnd": "2026-12-07T22:00:00.000Z",
@@ -560,94 +657,6 @@
         "publishedAt": "2026-12-02",
         "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%EA%B5%AC%EB%8C%80-%ED%95%99%EC%83%9D%ED%8C%80-ai-%EB%B6%80%ED%8A%B8%EC%BA%A0%ED%94%84-%EC%B1%8C%EB%A6%B0%EC%A0%80-2026-%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EC%A7%84%ED%9D%A5%EC%9B%90%EC%9E%A5%EC%83%81-%EC%88%98%EC%83%81/ar-AA2iI5sc",
         "imageUrl": "https://www.bing.com/th?id=ONUT.B8oMafzyYleJFYOdMZdIwQ&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-02",
-    "windowStart": "2026-11-30T22:00:00.000Z",
-    "windowEnd": "2026-12-01T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "한국지능정보사회진흥원, AI 핵심용어 120개 한 권에 담았다",
-        "summary": "복잡해진 AI 기술과 제도를 쉽게 이해하도록 한국지능정보사회진흥원이 핵심용어 120개를 한 권에 묶었다.한국지능정보사회진흥원이 AI 동향과 이슈로 살펴보는 AI 시대에 꼭 알아야 할 핵심용어 2026을 발간했다고 1일 밝혔다.이번 용어집은 지난해 시작한 연례 시리즈의 두 번째 자료다.",
-        "source": "경북일보",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092807",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.ipvjZKJIpnP1NQWa-3UUbg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "한국전력, '지역사회공헌 인정제' 4년 연속 인정기관 선정",
-        "summary": "본사·15개 지역본부 4년 연속, 4개 건설본부 최초 인정…지역사회 맞춤형 상생 노력 한국전력이 2일 보건복지부와 한국사회복지협의회가 공동 주관하는 '지역사회공헌 인정제'에서 본사와 15개 지역본부가 4년 연속 선정됐다고 밝혔다. 올해는 4개 건설본부가 새롭게 이름을 올리며, 본사를 비롯한 19개 지역본부가 인정받는 성과를 거뒀다. '지역사회공헌 인정제'는 ...",
-        "source": "머니투데이 on MSN",
-        "publishedAt": "2026-12-02",
-        "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%98%81%EC%A7%84-%EB%A6%AC%EB%8D%94%EC%8B%AD-%EB%B0%8F-%EA%B4%80%EB%A6%AC/%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5-%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EC%9D%B8%EC%A0%95%EC%A0%9C-4%EB%85%84-%EC%97%B0%EC%86%8D-%EC%9D%B8%EC%A0%95%EA%B8%B0%EA%B4%80-%EC%84%A0%EC%A0%95/ar-AA2iFsEN",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.N4KTfSPnATqjTiO1z-oIFg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "세무 전문성 활용한 사회공헌, 지역사회 상생 나선 세무사들",
-        "summary": "잠실지역세무사회는 찾아가는 마을세무사 활동과 전통시장 활성화, 취약계층 지원 등 사회공헌 활동을 이어오고 있다. 지난 6월에는 한국세무사회 정기총회에서 우수지역세무사회로 선정됐다. 지난 10월에는 송파지역세무사회와 함께 송파구와 지방세정 발전 및 고향사랑기부제 활성화를 위한 업무협약을 체결하는 등 민관 협력도 확대하고 있다.",
-        "source": "매일경제",
-        "publishedAt": "2026-12-02",
-        "url": "https://www.mk.co.kr/news/business/12224328",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.63aUNXmr8N9IKn2wqXQRAA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "제주개발공사, 지역사회공헌 인정제 6년 연속 최고등급",
-        "summary": "[제주도민일보 김선화 기자]제주개발공사 (사장 김도영)는 보건복지부와 한국사회복지협의회가 공동 주최·주관하는 ‘2026년 지역사회공헌 인정제’에서 6년 연속 최고등급 (S등급)을 유지하며 ‘지역사회공헌 인정기업’으로 최종 선정됐다고 1일 밝혔다.",
-        "source": "제주도민일보",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=402941",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.e8p4gxjTB9kP-Xdb8W4Zqw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "‘막차가 끊긴 뒤 귀갓길의 불편’⋯“인공지능으로 풀어보면 어떨까?”",
-        "summary": "경북연구원이 2일 오후 2시 안동 스탠포드호텔 그랜드볼룸에서 ‘2026 경상북도 미래예측포럼’을 연다. 경북도가 주최하고 경북연구원이 주관하는 이번 포럼은 ‘주민체감형 인공지능 전환’을 주제로 도민이 일상에서 체감하는 인공지능 전환(AX)의 방향을 모색한다. 포럼이 열리는 2일은 유네스코가 정한 ‘세계 미래의 날’이다. 이번 포럼은 그동안 산업과 기술 중심 ...",
-        "source": "국민일보 on MSN",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.msn.com/ko-kr/news/other/%EB%A7%89%EC%B0%A8%EA%B0%80-%EB%81%8A%EA%B8%B4-%EB%92%A4-%EA%B7%80%EA%B0%93%EA%B8%B8%EC%9D%98-%EB%B6%88%ED%8E%B8-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9C%BC%EB%A1%9C-%ED%92%80%EC%96%B4%EB%B3%B4%EB%A9%B4-%EC%96%B4%EB%96%A8%EA%B9%8C/ar-AA2izf6A",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.lFIfRf-OcO1Ac1XNuBcYSQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "고양시, ‘글로벌 인공지능 허브’ 유치위 발족…민·관 손 잡아",
-        "summary": "국제기구의 인공지능(AI) 전문가들이 상주하는 국제협력 거점을 경기 고양시에 유치하기 위해 지역사회가 힘을 모으고 있다. 시민운동으로 시작된 유치 활동이 시의회와 대학·의료계·경제계 등이 참여하는 민관 공동 유치위원회 출범으로 이어졌다. 고양시는 시의회와 시민사회, 대 ...",
-        "source": "한겨레",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.hani.co.kr/arti/area/capital/1289907.html",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.KjLcro9j63SDfzZw7jvpTQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "구루이엔티·아이노스에이아이, 산업현장 피지컬 AI·산림복원 협력",
-        "summary": "강원 원주 소재 산림환경 기술 기업 구루이엔티(대표 심재용)가 미국 인공지능(AI) 기업 아이노스에이아이(AiNOS AI, 대표 제임스 강)와 산업 현장 피지컬 AI 솔루션 공동 개발 및 산림복원 분야 해외 사업화를 위한 업무협약(MOU)을 체결했다고 2일 밝혔다.",
-        "source": "머니투데이",
-        "publishedAt": "2026-12-02",
-        "url": "https://www.mt.co.kr/industry/2026/12/02/2026120212043975725",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.M0iIDi37BduENgo2fqmqlg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "충남도, AI 입혀 산업지도 바꾼다…제조강국 넘어 인공지능 수도 도약",
-        "summary": "충남도가 기존 제조업 경쟁력에 인공지능(AI)을 더해 산업구조 대전환에 나선다. 반도체·디스플레이 등 첨단산업의 글로벌 경쟁력을 높이는 동시에 철강·석유화학 등 전통 제조업의 체질 개선과 중소기업 AI전환(AX)을 이끌어 새로운 산업 성장동력을 확보한다는 구상이다. 충남도는 1일 도청 대회의실에서 박수현 지사를 비롯해 AI 및 첨단산업 분야 기업·대학·연구 ...",
-        "source": "전자신문 on MSN",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%B6%A9%EB%82%A8%EB%8F%84-ai-%EC%9E%85%ED%98%80-%EC%82%B0%EC%97%85%EC%A7%80%EB%8F%84-%EB%B0%94%EA%BE%BC%EB%8B%A4-%EC%A0%9C%EC%A1%B0%EA%B0%95%EA%B5%AD-%EB%84%98%EC%96%B4-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%88%98%EB%8F%84-%EB%8F%84%EC%95%BD/ar-AA2iBwpN",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.uBaVCEGER_owV2Qg8KAUSQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[AI for Good | 산업경영공학] 소규모 공장에 보급되는 지능화 기술",
-        "summary": "1. 제조업의 디지털 양극화최근 제조업계의 화두는 피지컬 AI다. 물리적 환경을 인식하고 판단하는 데 그치지 않고 직접 행동하는 인공지능을 일컫는다. 인공지능과 사물인터넷, 로봇 기술이 발전하면서 공장의 모습도 달라지고 있다. 생산설비의 이상을 사전에 감지하고 제품이 만들어지는 과정에서 불량을 판별한다. 작업 조건까지 스스로 조절하는 공장이 점차 현실로 다 ...",
-        "source": "투데이신문",
-        "publishedAt": "2026-12-01",
-        "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131214",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.Ds2HZvDEyHoQwtLmfEw3LQ&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
