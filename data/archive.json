@@ -1,5 +1,84 @@
 [
   {
+    "updatedAt": "2026-12-11",
+    "windowStart": "2026-12-09T22:00:00.000Z",
+    "windowEnd": "2026-12-10T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "[현장+] AI시대 사회적 위험 달라져…전문가 \"복지 정책 재설계해야\"",
+        "summary": "인공지능 (AI) 확산에 따른 노동시장 변화와 저출생·고령화, 가구 소형화 등 새로운 사회적 위험에 대응하기 위해 우리나라 사회보장체계 전반을 재설계해야 한다는 전문가들의 제언이 나왔다. 지난 20여년간 사회보험과 공공부조를 중심으로 사회보장제도가 외형적으로 성장했지만, 여전히 해소되지 않은 복지 사각지대에 새로운 사회적 위험까지 더해지고 있어서다. 특히 ...",
+        "source": "1코노미뉴스",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52050",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.LBvJvsN8GUlK-H_ZtdhUqw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "대법원장 탄핵에 전국법관대표회의 열리나…국제기구 “국제법상 의무 위반”",
+        "summary": "민주노총 차기 위원장에 양경수 현 위원장이 당선됐다. 민주노총에서 3선 위원장이 나온 것은 이번이 처음이다. 민주노총 중앙선거관리위원회는 10일 제12기 임원선거 결선 투표 결과 양경수(위원장)·정재범(수석부위원장)·엄미경(사무총장) 후보조가 당선됐다고 밝혔다. 양 후보조는 25만 8765표(52.63%)를 얻어 엄길용 후보조(23만 2931표·47.37% ...",
+        "source": "서울신문",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.seoul.co.kr/newsList/society/",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.VHI3ebEENQzhAaIJ4aHiag&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "전체 사회일반 젠더 노동 환경 장애인 인권·복지 의료·건강 미디어 궂긴소식 인사 엔지오 교육 종교",
+        "summary": "정부는 올해 자살 예방 성과를 낸 기초자치단체 36곳에 23억5400만원 규모의 특별교부세를 지급한다. 내년부터는 지역별 자살 감소 실적을 공개하고 우수 지자체에는 재정 지원을 할 방침이다.보건복지부는 10일 충북 청주에서 이재명 대통령 주재로 열린 제11회 중앙지방협 ...",
+        "source": "한겨레",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.hani.co.kr/arti/society",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.N3-OjaLzItU_ENV5q8js1Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "사회금융교육센터, ‘제2회 금융교육강사 자격시험’ 응시자 모집",
+        "summary": "한국금융인재개발원이 운영하는 사회금융교육센터는 금융교육 전문 강사 양성을 위한 ‘제2회 사회금융교육강사 우수인증 (Social Finance Educator Certification, SFEC)’ 자격시험 응시자를 모집한다고 밝혔다. 응시원서 접수는 오는 12월 21일부터 2027년 1월 11일까지 진행되며, 오프라인 연수와 필기시험은 2027년 2월 ...",
+        "source": "매일경제",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.mk.co.kr/news/society/12231870",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.xnEZ_y1a825gkQWOyT1xQg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "“노사 공동 윤리경영 선포”…동서발전,‘인공지능 윤리 확인마크’ 획득",
+        "summary": "활용내역 투명한 공개 검증된 인공지능 사용 보안 준수 선언 (왼쪽부터) 이갑희 동서발전노동조합 위원장과 권명호 사장이 선언문을 들고 기념사진을 촬영하고 있다. [한국동서발전] 한국동서발전 노사가 공동으로 인공지능(AI) 윤리경영을 선포했다. 동서발전은 10일 오후 3시 울산 중구 본사에서 한국지능정보사회진흥원(NIA)으로부터 ‘AI 윤리 확인마크’를 획득하 ...",
+        "source": "매일경제 on MSN",
+        "publishedAt": "2026-12-10",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EB%85%B8%EC%82%AC-%EA%B3%B5%EB%8F%99-%EC%9C%A4%EB%A6%AC%EA%B2%BD%EC%98%81-%EC%84%A0%ED%8F%AC-%EB%8F%99%EC%84%9C%EB%B0%9C%EC%A0%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%9C%A4%EB%A6%AC-%ED%99%95%EC%9D%B8%EB%A7%88%ED%81%AC-%ED%9A%8D%EB%93%9D/ar-AA2jgruM",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.jNtz4NYZuKsMMb-ExCqbvA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "경남 신예 조현엽 감독 '안녕, 노아', 대한민국인공지능영화제 은상",
+        "summary": "경남에서 영화를 배우고 만든 신인 감독의 작품이 국내외 영화제의 주목을 받으며 지역 영화 교육의 가능성을 보여줬다. 2026 경남영화아카데미를 수강한 조현엽 감독의 아카데미 수료작 ‘안녕, 노아’가 제3회 대한민국인공지능영화제(KACF) 개막작으로 선정됨과 동시에 애니메이션 부문 은상을 수상했다. 해당 작품은 지난 11월 미국의 독립영화제 ‘이스트빌리지 뉴 ...",
+        "source": "경남신문 on MSN",
+        "publishedAt": "2026-12-10",
+        "url": "https://www.msn.com/ko-kr/entertainment/movies/%EA%B2%BD%EB%82%A8-%EC%8B%A0%EC%98%88-%EC%A1%B0%ED%98%84%EC%97%BD-%EA%B0%90%EB%8F%85-%EC%95%88%EB%85%95-%EB%85%B8%EC%95%84-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%98%81%ED%99%94%EC%A0%9C-%EC%9D%80%EC%83%81/ar-AA2jg8SI",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Qx-pKtRdZy6TlNoNVrUERQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "AI 시대 '열' 잡아라…삼성·LG, 데이터센터 냉각 시장 격돌",
+        "summary": "인공지능(AI) 산업의 급격한 성장과 함께 전 세계적으로 AI 데이터센터 구축이 활발해지면서 이를 뒷받침하기 위한 냉난방공조(HVAC) 시장도 빠르게 성장하고 있습니다. AI 반도체의 성능이 고도화될수록 데이터센터 내에서 발생하는 열을 효과적으로 제어하는 것이 중요해지고 있기 때문입니다. 이에 국내 가전업계의 양대 산맥인 삼성전자와 LG전자도 기존 가전사업 ...",
+        "source": "인더뉴스 on MSN",
+        "publishedAt": "2026-12-10",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/ai-%EC%8B%9C%EB%8C%80-%EC%97%B4-%EC%9E%A1%EC%95%84%EB%9D%BC-%EC%82%BC%EC%84%B1-lg-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EB%83%89%EA%B0%81-%EC%8B%9C%EC%9E%A5-%EA%B2%A9%EB%8F%8C/ar-AA2jiCv8",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.P54urNxNW0M2cewU96RmxA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "반도체 연구개발에 AI 날개…가상 실험으로 양산 앞당긴다",
+        "summary": "삼성전자 (005930) 와 SK하이닉스 (000660) 가 인공지능 (AI)을 활용해 차세대 반도체 개발에 속도를 낼 수 있는 길이 열렸다. 글로벌 반도체 설계 소프트웨어 기업 시높시스가 반도체 소자와 제조 공정에 따른 성능 변화를 가상 환경에서 분석하는 차세대 플랫폼을 선보이면서다. 실제 웨이퍼를 투입하지 않고도 기존보다 최대 100배 많은 설계·공정 ...",
+        "source": "서울경제",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.sedaily.com/article/20125580",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.1KjpN2dPRVkeSDfomoAOEA&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-10",
     "windowStart": "2026-12-08T22:00:00.000Z",
     "windowEnd": "2026-12-09T22:00:00.000Z",
@@ -569,94 +648,6 @@
         "publishedAt": "2026-12-04",
         "url": "https://www.4th.kr/news/articleView.html?idxno=2123495",
         "imageUrl": "https://www.bing.com/th?id=ONUT.cvm17k6Z1zAwK5bplo1wqQ&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-04",
-    "windowStart": "2026-12-02T22:00:00.000Z",
-    "windowEnd": "2026-12-03T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "박정선 특별시의원, 통합특별시 노동정책 여전히 ‘한 지붕 두 가족’",
-        "summary": "전남광주특별시의회 박정선 의원(더불어민주당·비례)은 27일 일자리경제위원회 소관 노동정책관 2027년도 본예산 심사에서 전남·광주 간 노동복지 격차와 이원화된 노동지원체계를 지적하며 통합특별시에 걸맞은 균형 있는 노동정책 마련을 촉구했다. 박 의원은 지방노동감독관 운영 준비, 산업안전지킴이 확대, 육아휴직 대체인력 및 공동직장어린이집 지원 등은 긍정적으로 ...",
-        "source": "베타뉴스 on MSN",
-        "publishedAt": "2026-12-03",
-        "url": "https://www.msn.com/ko-kr/news/other/%EB%B0%95%EC%A0%95%EC%84%A0-%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98%EC%9B%90-%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%85%B8%EB%8F%99%EC%A0%95%EC%B1%85-%EC%97%AC%EC%A0%84%ED%9E%88-%ED%95%9C-%EC%A7%80%EB%B6%95-%EB%91%90-%EA%B0%80%EC%A1%B1/ar-AA2iJqyG",
-        "imageUrl": "https://www.bing.com/th?id=ORMS.ce27257e6c4fa91df2b049a7c5611e1a&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "여성친화도시 확산…지자체, 일자리·돌봄·안전 정책 경쟁",
-        "summary": "전국 지방자치단체들이 여성의 경제·사회활동 참여를 확대하고 안전과 돌봄을 강화하는 여성친화도시 조성에 나서고 있다.저출생과 인구감소로 지역소멸 위기가 심화하는 가운데 여성의 경력단절을 예방하고 일자리와 주거, 돌봄, 안전이 결합된 생활환경을 구축하는 것이 지역 경쟁력 확보의 주요 과제로 떠오르고 있다.3일 세종특별자치시에 따르면 세종시는 2일 서울여성플라자 ...",
-        "source": "포쓰저널",
-        "publishedAt": "2026-12-03",
-        "url": "https://www.4th.kr/news/articleView.html?idxno=2123376",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.rcuZbLFfhisz42ilHHBubQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[기획]청년이 꿈꾸고 성장하는 도시…북구표 맞춤형 청년정책 ‘결실’",
-        "summary": "청년이 일자리를 찾아 떠나는 도시가 아닌 자신의 꿈을 펼치고 미래를 설계할 수 있는 도시. 전남광주통합특별시 북구가 청년의 삶 전반을 아우르는 정책을 펼치며 청년친화도시 조성에 속도를 내고 있다.",
-        "source": "남도일보",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.namdonews.com/news/articleView.html?idxno=931320",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.GJtEUMoFI0T_eVnTzkBDNg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "2026 세제개편안 본회의 의결, 한국세무사회 논평",
-        "summary": "한국세무사회는 3일 '2026년 세제개편안'의 국회 본회의 통과와 관련 \"정책세제를 중심으로 한 정부안이 미처 살피지 못한 민생 현장의 불편·불합리를 상당 부분 바로잡았다는 점에서 의미가 크다\"고 평가했다.",
-        "source": "일간 NTN",
-        "publishedAt": "2026-12-03",
-        "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000735",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.AYOVTQNiX0ekFSqec_HIIg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "초중고 인공지능 활용 기준 연내 나온다…대학 25곳 AI 협력 추진",
-        "summary": "교육부·과기정통부, AI 인재양성 협력 TF 2차 회의학생·교사용 안내서 개발…대학 간 공동연구 진행 (서울=뉴스1) 김재현 기자 = 정부가 초·중·고 학생과 교사를 위한 생성형 인공지능(AI) 활용 안내서를 연내 학교에 배포한다. AI 인재를 양성하는 대학과 과학기술원 25곳의 교육·연구 협력도 추진한다. 초·중·고 ...",
-        "source": "뉴스1 on MSN",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%B4%88%EC%A4%91%EA%B3%A0-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%99%9C%EC%9A%A9-%EA%B8%B0%EC%A4%80-%EC%97%B0%EB%82%B4-%EB%82%98%EC%98%A8%EB%8B%A4-%EB%8C%80%ED%95%99-25%EA%B3%B3-ai-%ED%98%91%EB%A0%A5-%EC%B6%94%EC%A7%84/ar-AA2iPpy9",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.kOSCZZj6jcrmmjnuVGcvFw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "공짜 지능의 시대, 새로운 격차 만드는 힘은",
-        "summary": "결국 지적 능력을 바탕으로 일하던 인간에게 미래는 더 이상 당연한 약속이 아니다. 저자는 이러한 변화의 본질을 ‘지능의 가격 붕괴’라는 말로 규정한다. 오랜 교육과 경험, 막대한 비용을 통해서만 확보할 수 있었던 지적 역량을 이제 누구나 AI를 통해 활용할 수 있게 되면서 새로운 도전에 직면한 것이다.",
-        "source": "서울경제",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.sedaily.com/article/20122973",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.sGg3EOBu2KSkzMHyQKsaZA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "인공지능 공모전, 가장 인간적인 작품이 대상 받았다",
-        "summary": "한겨레-숲과나눔 주최 ‘AI와 함께하는 교통문제 해결을 위한 데이터 분석 공모전’ 시상식 현장 ...",
-        "source": "한겨레 on MSN",
-        "publishedAt": "2026-12-03",
-        "url": "https://www.msn.com/ko-kr/news/national/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EA%B0%80%EC%9E%A5-%EC%9D%B8%EA%B0%84%EC%A0%81%EC%9D%B8-%EC%9E%91%ED%92%88%EC%9D%B4-%EB%8C%80%EC%83%81-%EB%B0%9B%EC%95%98%EB%8B%A4/ar-AA2iK3SN",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.LbFIAEvJ5tEg6kvppvA8qg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[프리뷰] AI 데이터센터의 미래, 지구를 넘어 우주로 향하다",
-        "summary": "[CEONEWS=김병조 기자] 인공지능(AI) 산업의 미래를 결정할 새로운 경쟁이 시작되고 있다. 지금까지 AI 패권 경쟁이 누가 더 뛰어난 반도체를 확보하고 더 많은 데이터센터를 건설하느냐에 집중됐다면, 이제는 데이터센터를 어디에 구축할 것인가라는 근본적인 질문이 등장했다.",
-        "source": "씨이오뉴스",
-        "publishedAt": "2026-12-03",
-        "url": "https://www.ceomagazine.co.kr/ko-kr/articles/35370",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.2xiUDJ362h75QcC7yFtVbQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "120개 고객사 확보한 생성형 AI 솔루션 기업 '제논'… \"성장과 수익성 동시 확보, 데이터센터·B2C 진출\"",
-        "summary": "제논은 국내 AI 기업 가운데 드물게 흑자를 내면서 빠른 외형 성장세를 보이고 있다. 올해 3분기 누적 별도 기준 매출은 197억9000만원으로 전년 동기 대비 333.1% 증가했다. 같은 기간 영업이익은 26억2000만원, 영업이익률은 13.3%를 기록했다.",
-        "source": "조선비즈",
-        "publishedAt": "2026-12-03",
-        "url": "https://biz.chosun.com/it-science/ict/2026/12/03/3ZMPI2YS3BBJ5HFCZHTJ5DMZUM/",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.QNnaFc9gzFWZVxf9yyqWNw&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
