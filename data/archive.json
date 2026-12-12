@@ -1,5 +1,75 @@
 [
   {
+    "updatedAt": "2026-12-12",
+    "windowStart": "2026-12-10T22:00:00.000Z",
+    "windowEnd": "2026-12-11T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "[현장+] AI시대 사회적 위험 달라져…전문가 \"복지 정책 재설계해야\"",
+        "summary": "인공지능 (AI) 확산에 따른 노동시장 변화와 저출생·고령화, 가구 소형화 등 새로운 사회적 위험에 대응하기 위해 우리나라 사회보장체계 전반을 재설계해야 한다는 전문가들의 제언이 나왔다. 지난 20여년간 사회보험과 공공부조를 중심으로 사회보장제도가 외형적으로 성장했지만, 여전히 해소되지 않은 복지 사각지대에 새로운 사회적 위험까지 더해지고 있어서다. 특히 ...",
+        "source": "1코노미뉴스",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52050",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.LBvJvsN8GUlK-H_ZtdhUqw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[새 책] 인터넷 한국의 사회문화사 외",
+        "summary": "① 이번 기사에서는 인터넷 사회문화사와 슈퍼히어로 영화 비평과 민중미술사를 다룬 새 책들을 소개하였습니다. ② 또 북극해 패권 경쟁과 이스라엘의 국가주의 비판과 기관의 다양성 정책 현실을 분석한 책들도 함께 실었습니다. ③ 아울러 부동산 정책의 집값 영향과 러시아 비즈니스 문화 및 대러 교역 전략을 정리한 실용서도 안내하였습니다.",
+        "source": "한국일보",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.hankookilbo.com/news/article/A2026120911340002844",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.B3kcyTyiw5DsOgY6RO_uFA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국재정정보원 등 15개 기관, 공공기관 디지털 협력 협의회 성과공유회 개최",
+        "summary": "한국재정정보원 등 15개 공공기관은 12월 11일 ‘공공기관 디지털 협력 협의회 성과공유회’를 개최하였다. ‘공공기관 디지털 협력 협의회’는 발전하는 디지털 환경에 선도적으로 대응하여 국민이 보다 편리한 공공 서비스를 안심하고 이용할 수 있도록, 참여 기관장들의 뜻을 함께 모아 출범하였다.",
+        "source": "kgmail",
+        "publishedAt": "2026-12-12",
+        "url": "https://www.kgmail.kr/news/articleView.html?idxno=668097",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Cnjt6k8gwrlNrX1KuFpv7Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "15년간 김장 나눔 외길… 한국도요타, 서울사회공헌대전 표창",
+        "summary": "임직원이 담근 김치 취약계층에 전달 올해 350명 참여해 19.5톤 나눔 실천 2012년 주말 농부 시작으로 15년째 지속 콘야마 사장 “좋은 기업시민 역할 다할 것” (왼쪽부터) 조남범 서울특별시사회복지협의회장, 김형준 한국도요타자동차 이사가 기념 촬영을 하고 있다. 한국도요타자동차 한국도요타자동차가 지난 10일 서울 강남구 가빈아트홀에서 열린 ‘2026 ...",
+        "source": "매일경제 on MSN",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.msn.com/ko-kr/news/other/15%EB%85%84%EA%B0%84-%EA%B9%80%EC%9E%A5-%EB%82%98%EB%88%94-%EC%99%B8%EA%B8%B8-%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9A%94%ED%83%80-%EC%84%9C%EC%9A%B8%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EB%8C%80%EC%A0%84-%ED%91%9C%EC%B0%BD/ar-AA2jkIh0",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.u4cSLHrXlGlXq3fgRo2AcA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "송태준 ABB 로보틱스 코리아 대표 “피지컬 AI, 산업 자동화의 새로운 패러다임 연다”",
+        "summary": "이번 발표의 핵심은 산업용 로봇에 AI를 결합해 제조현장의 인식·학습·실행 능력을 고도화하는 것이다. 기존 자동화가 사전에 프로그래밍된 동작을 반복하는 방식이었다면, 피지컬 AI는 가상환경에서 학습한 데이터를 바탕으로 다양한 작업 조건에 대응하고 실제 생산현장에서 지능적인 작업을 수행하는 방향으로 발전하고 있다. ABB 로보틱스는 이러한 기술 구현을 위해 ...",
+        "source": "전자신문",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.etnews.com/20261211000097",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.67p5WEo-iuwDRWzeA26b0A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "한국산업기술기획평가원, 2026 AI 라이프 챌린지 시상식 개최",
+        "summary": "한국산업기술기획평가원(KEIT)은 ‘2026 AI 라이프 챌린지’의 우수 성과를 공유하는 시상식을 개최했다고 11일 밝혔다. KEIT는 ‘세상을 바꾸는 AI, 모두를 위한 도전’이라는 슬로건을 바탕으로 지난 8월부터 약 100일간 챌린지를 진행했다. 산업통상부가 주최하고 KEIT가 주관했다. 챌린지는 국민들의 AI 활용도를 높이고 AI 발전을 취약계층과의 ...",
+        "source": "동아일보 on MSN",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EA%B8%B0%ED%9A%8D%ED%8F%89%EA%B0%80%EC%9B%90-2026-ai-%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%8B%9C%EC%83%81%EC%8B%9D-%EA%B0%9C%EC%B5%9C/ar-AA2jkSOG",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Mef2l6FnT69zZnY-oCt9cg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "산업부, 'AI 해킹·안경' 신종 기술 유출 대응 간담회…'민·관 협력 강화'",
+        "summary": "박동일 차관 \"보안은 미래 핵심 투자…선제적 보호조치 강화해야\" 산업통상부는 11일 박동일 차관 주재로 '기술 유출 신종 위협 대응 간담회'를 개최하고, 인공지능(AI)을 활용한 해킹과 AI 안경·초소형 카메라를 이용한 정보 ...",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.news1.kr/economy/idustry-trade/6384544",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.qhT6eLfyCdqpVgoONZYILA&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-11",
     "windowStart": "2026-12-09T22:00:00.000Z",
     "windowEnd": "2026-12-10T22:00:00.000Z",
@@ -551,103 +621,6 @@
         "publishedAt": "2026-11-24",
         "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%94%BC%EC%A7%80%EC%BB%AC-ai%EB%B6%80%ED%84%B0-%EC%9C%A4%EB%A6%AC-%EB%B3%B4%EC%95%88-%EA%B4%80%EB%A6%AC%EA%B9%8C%EC%A7%80-%EC%95%88%EC%96%91%EC%8B%9C-3%EA%B0%9C%EB%85%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%A2%85%ED%95%A9%EA%B3%84%ED%9A%8D-%EC%88%98%EB%A6%BD-%EC%B0%A9%EC%88%98/ar-AA2i5YT8",
         "imageUrl": "https://www.bing.com/th?id=ONUT.ZqtGO1TtLpoZ5Kp_irBLGA&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-05",
-    "windowStart": "2026-12-03T22:00:00.000Z",
-    "windowEnd": "2026-12-04T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "홍준표, 윤 전 대통령·한동훈 비판…\"한국사회 3년 농단\"",
-        "summary": "김종민 기자 = 홍준표 전 대구시장은 12·3 비상계엄 2주년인 3일 저녁 자신의 페이스북을 통해 윤석열 전 대통령과 김건희 여사, 그리고 한동훈 의원을 강하게 비판하며 보수 정권 실패의 책임을 물었다.",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.fnnews.com/news/202612040728595909",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.nqGaxeaD1cX7HL9-4aeZzw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "“후드티 안 돼, 성수동도 오지 마” 도 넘은 영포티 조롱…‘40대 금지 목록’까지 등장 [이슈, 풀어주리]",
-        "summary": "목록에는 후드티와 미니스커트, 크록스, 어그 부츠 등 패션 아이템부터 아이폰과 유니클로, 에코백 등이 포함됐다. 젊은 층이 즐겨 찾는 서울 성수동과 더현대 서울도 금지 대상으로 거론됐다.",
-        "source": "서울경제",
-        "publishedAt": "2026-11-29",
-        "url": "https://www.sedaily.com/article/20120384",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.2vfuF3yc8b1jNGsyPQoDEQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈&스토리] 꿈을 짓는 LH 경기남부본부, 사회공헌 브랜드 하늬바람",
-        "summary": "동네에 떠오를 미소도, 바람에게 부탁해 작년 론칭, 일회성 보다 ‘선순환 구조’ 지향 올해 아동돌봄 초점… 안성서 ‘교육·문화’ 활동 대학생 봉사자 고려, 진로 탐색·취업 경험 공유 공기업 ‘주택 공급 확대’ 주요 과제 머물지 ...",
-        "source": "경인일보 on MSN",
-        "publishedAt": "2026-11-26",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EC%8A%88-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%BF%88%EC%9D%84-%EC%A7%93%EB%8A%94-lh-%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EB%B3%B8%EB%B6%80-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%ED%95%98%EB%8A%AC%EB%B0%94%EB%9E%8C/ar-AA2ihcfI",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.YE41Ck3K2ej7H4SVvlSgSw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈프리즘] 반칙 부추기는 사회",
-        "summary": "국가시험은 ‘대한민국에서 반칙이 통하지 않는 몇 안 되는 성역’이라고 다들 믿었다. 제아무리 돈 많고 힘센 집 자식이라도 공부를 못하면 명문대 졸업장이나 폼 나는 자격증을 손에 쥘 수 없다고 생각했다. 오직 수험생의 실력으로 당락을 가르는 국가시험은 “누구든 노력하면 성공할 수 있다”는 희망을 줬고, 그 힘으로 대한민국은 ‘한강의 기적’을 일궈냈다. 비록 ...",
-        "source": "한국경제",
-        "publishedAt": "2026-11-24",
-        "url": "https://www.hankyung.com/article/2026112477481",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.GhuzgBx4_N351nI_eVyZbA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[재계핫이슈] 대한상의 졸업 최태원 회장, 더 많은 ‘사회적 발언’ 예고",
-        "summary": "SK 최태원 회장이 대한상공회의소(대한상의) 회장직을 내려놓을 예정이다. 최 회장의 두 번째 대한상의 회장 임기가 내년 3월에 만료되기 때문이다. 최태원 회장은 문재인 정부 때인 2021년 2월 4대그룹 총수 중에서는 처음으로 제24대 대한상의 회장으로 추대됐다. 2024년까지 3년 ...",
-        "source": "펜앤드마이크",
-        "publishedAt": "2026-11-22",
-        "url": "https://www.pennmike.com/news/articleView.html?idxno=132449",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.TaQOgcvF1Lc26Q8OIsnxsA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "중국 해커들, 인공지능 해킹도구 사용 미 CIA·FBI 침입",
-        "summary": "중국이 배후인 해커들이 인공지능 해킹 도구를 사용해 미 중앙정보국(CIA)과 연방수사국(FBI) 등 미 정부의 각종 컴퓨터 시스템에 침입했을 가능성이 큰 것으로 미 당국자들이 보고 있다고 미 뉴욕타임스(NYT)가 4일(현지시각) 보도했다. 미국 당국자들, 서방 보안 기업들 및 법원 문서에 따르면 적어도 중국 정보기관들은 지난 15년 동안 국가 안보 기밀, ...",
-        "source": "뉴시스 on MSN",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%A4%91%EA%B5%AD-%ED%95%B4%EC%BB%A4%EB%93%A4-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%95%B4%ED%82%B9%EB%8F%84%EA%B5%AC-%EC%82%AC%EC%9A%A9-%EB%AF%B8-cia-fbi-%EC%B9%A8%EC%9E%85/ar-AA2iT9r9",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.TVkr7Kf4A3rkhfk48ZI03Q&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "공짜 지능의 시대, 새로운 격차 만드는 힘은",
-        "summary": "결국 지적 능력을 바탕으로 일하던 인간에게 미래는 더 이상 당연한 약속이 아니다. 저자는 이러한 변화의 본질을 ‘지능의 가격 붕괴’라는 말로 규정한다. 오랜 교육과 경험, 막대한 비용을 통해서만 확보할 수 있었던 지적 역량을 이제 누구나 AI를 통해 활용할 수 있게 되면서 새로운 도전에 직면한 것이다.",
-        "source": "서울경제",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.sedaily.com/article/20122973",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.sGg3EOBu2KSkzMHyQKsaZA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[프리뷰] AI 데이터센터의 미래, 지구를 넘어 우주로 향하다",
-        "summary": "[CEONEWS=김병조 기자] 인공지능(AI) 산업의 미래를 결정할 새로운 경쟁이 시작되고 있다. 지금까지 AI 패권 경쟁이 누가 더 뛰어난 반도체를 확보하고 더 많은 데이터센터를 건설하느냐에 집중됐다면, 이제는 데이터센터를 어디에 구축할 것인가라는 근본적인 질문이 등장했다.",
-        "source": "씨이오뉴스",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.ceomagazine.co.kr/ko-kr/articles/35370",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.2xiUDJ362h75QcC7yFtVbQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "한국 증시 덮친 AI 충격, 뉴욕까지 강타…글로벌 반도체주 동반 급락",
-        "summary": "(PPSS 정건희 기자)한국 증시를 강타한 인공지능(AI) 산업의 성장 둔화 우려가 뉴욕증시에서도 거센 매도세로 이어졌다. 오픈AI의 매출 성장 정체 우려에 글로벌 AI 반도체 시장을 주도하는 엔비디아의 분기보고서 제출 지연 문제까지 겹치면서 그동안 글로벌 증시의 상승을 견인해 온 반도체와 AI 인프라 관련 기업들의 주가가 일제히 급락했다. 본지가 지난 4 ...",
-        "source": "ppss",
-        "publishedAt": "2026-12-05",
-        "url": "https://www.ppss.kr/news/articleView.html?idxno=325032",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.OCvP14l2lIW2oi5gd1Dtkg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[4th 리포트] AI 사용자는 넘쳐나는데…생산성 혁명은 왜 더딘가",
-        "summary": "AI(인공지능)가 산업과 일상생활 전반으로 빠르게 확산하고 있지만 기술의 보급 속도에 비해 경제 전반의 생산성 향상 효과는 아직 뚜렷하게 확인되지 않고 있다.AI 도입으로 개별 업무의 처리 속도와 효율은 높아지고 있지만 기업들이 기존 조직과 업무 체계를 유지하면서 이러한 효과가 기업 전체의 생산성 향상으로 충분히 이어지지 못하고 있다는 분석이다.AI가 지속 ...",
-        "source": "포쓰저널",
-        "publishedAt": "2026-12-04",
-        "url": "https://www.4th.kr/news/articleView.html?idxno=2123495",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.cvm17k6Z1zAwK5bplo1wqQ&pid=News&w=1200&h=675&c=14"
       }
     ]
   }

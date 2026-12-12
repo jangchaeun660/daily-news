@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11",
-  "windowStart": "2026-12-09T22:00:00.000Z",
-  "windowEnd": "2026-12-10T22:00:00.000Z",
+  "updatedAt": "2026-12-12",
+  "windowStart": "2026-12-10T22:00:00.000Z",
+  "windowEnd": "2026-12-11T22:00:00.000Z",
   "articles": [
     {
       "category": "society",
@@ -14,66 +14,57 @@
     },
     {
       "category": "society",
-      "title": "대법원장 탄핵에 전국법관대표회의 열리나…국제기구 “국제법상 의무 위반”",
-      "summary": "민주노총 차기 위원장에 양경수 현 위원장이 당선됐다. 민주노총에서 3선 위원장이 나온 것은 이번이 처음이다. 민주노총 중앙선거관리위원회는 10일 제12기 임원선거 결선 투표 결과 양경수(위원장)·정재범(수석부위원장)·엄미경(사무총장) 후보조가 당선됐다고 밝혔다. 양 후보조는 25만 8765표(52.63%)를 얻어 엄길용 후보조(23만 2931표·47.37% ...",
-      "source": "서울신문",
+      "title": "[새 책] 인터넷 한국의 사회문화사 외",
+      "summary": "① 이번 기사에서는 인터넷 사회문화사와 슈퍼히어로 영화 비평과 민중미술사를 다룬 새 책들을 소개하였습니다. ② 또 북극해 패권 경쟁과 이스라엘의 국가주의 비판과 기관의 다양성 정책 현실을 분석한 책들도 함께 실었습니다. ③ 아울러 부동산 정책의 집값 영향과 러시아 비즈니스 문화 및 대러 교역 전략을 정리한 실용서도 안내하였습니다.",
+      "source": "한국일보",
       "publishedAt": "2026-12-11",
-      "url": "https://www.seoul.co.kr/newsList/society/",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.VHI3ebEENQzhAaIJ4aHiag&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.hankookilbo.com/news/article/A2026120911340002844",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.B3kcyTyiw5DsOgY6RO_uFA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "전체 사회일반 젠더 노동 환경 장애인 인권·복지 의료·건강 미디어 궂긴소식 인사 엔지오 교육 종교",
-      "summary": "정부는 올해 자살 예방 성과를 낸 기초자치단체 36곳에 23억5400만원 규모의 특별교부세를 지급한다. 내년부터는 지역별 자살 감소 실적을 공개하고 우수 지자체에는 재정 지원을 할 방침이다.보건복지부는 10일 충북 청주에서 이재명 대통령 주재로 열린 제11회 중앙지방협 ...",
-      "source": "한겨레",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.hani.co.kr/arti/society",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.N3-OjaLzItU_ENV5q8js1Q&pid=News&w=1200&h=675&c=14"
+      "title": "한국재정정보원 등 15개 기관, 공공기관 디지털 협력 협의회 성과공유회 개최",
+      "summary": "한국재정정보원 등 15개 공공기관은 12월 11일 ‘공공기관 디지털 협력 협의회 성과공유회’를 개최하였다. ‘공공기관 디지털 협력 협의회’는 발전하는 디지털 환경에 선도적으로 대응하여 국민이 보다 편리한 공공 서비스를 안심하고 이용할 수 있도록, 참여 기관장들의 뜻을 함께 모아 출범하였다.",
+      "source": "kgmail",
+      "publishedAt": "2026-12-12",
+      "url": "https://www.kgmail.kr/news/articleView.html?idxno=668097",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.Cnjt6k8gwrlNrX1KuFpv7Q&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "사회금융교육센터, ‘제2회 금융교육강사 자격시험’ 응시자 모집",
-      "summary": "한국금융인재개발원이 운영하는 사회금융교육센터는 금융교육 전문 강사 양성을 위한 ‘제2회 사회금융교육강사 우수인증 (Social Finance Educator Certification, SFEC)’ 자격시험 응시자를 모집한다고 밝혔다. 응시원서 접수는 오는 12월 21일부터 2027년 1월 11일까지 진행되며, 오프라인 연수와 필기시험은 2027년 2월 ...",
-      "source": "매일경제",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.mk.co.kr/news/society/12231870",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.xnEZ_y1a825gkQWOyT1xQg&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "“노사 공동 윤리경영 선포”…동서발전,‘인공지능 윤리 확인마크’ 획득",
-      "summary": "활용내역 투명한 공개 검증된 인공지능 사용 보안 준수 선언 (왼쪽부터) 이갑희 동서발전노동조합 위원장과 권명호 사장이 선언문을 들고 기념사진을 촬영하고 있다. [한국동서발전] 한국동서발전 노사가 공동으로 인공지능(AI) 윤리경영을 선포했다. 동서발전은 10일 오후 3시 울산 중구 본사에서 한국지능정보사회진흥원(NIA)으로부터 ‘AI 윤리 확인마크’를 획득하 ...",
+      "title": "15년간 김장 나눔 외길… 한국도요타, 서울사회공헌대전 표창",
+      "summary": "임직원이 담근 김치 취약계층에 전달 올해 350명 참여해 19.5톤 나눔 실천 2012년 주말 농부 시작으로 15년째 지속 콘야마 사장 “좋은 기업시민 역할 다할 것” (왼쪽부터) 조남범 서울특별시사회복지협의회장, 김형준 한국도요타자동차 이사가 기념 촬영을 하고 있다. 한국도요타자동차 한국도요타자동차가 지난 10일 서울 강남구 가빈아트홀에서 열린 ‘2026 ...",
       "source": "매일경제 on MSN",
-      "publishedAt": "2026-12-10",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EB%85%B8%EC%82%AC-%EA%B3%B5%EB%8F%99-%EC%9C%A4%EB%A6%AC%EA%B2%BD%EC%98%81-%EC%84%A0%ED%8F%AC-%EB%8F%99%EC%84%9C%EB%B0%9C%EC%A0%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%9C%A4%EB%A6%AC-%ED%99%95%EC%9D%B8%EB%A7%88%ED%81%AC-%ED%9A%8D%EB%93%9D/ar-AA2jgruM",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.jNtz4NYZuKsMMb-ExCqbvA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "경남 신예 조현엽 감독 '안녕, 노아', 대한민국인공지능영화제 은상",
-      "summary": "경남에서 영화를 배우고 만든 신인 감독의 작품이 국내외 영화제의 주목을 받으며 지역 영화 교육의 가능성을 보여줬다. 2026 경남영화아카데미를 수강한 조현엽 감독의 아카데미 수료작 ‘안녕, 노아’가 제3회 대한민국인공지능영화제(KACF) 개막작으로 선정됨과 동시에 애니메이션 부문 은상을 수상했다. 해당 작품은 지난 11월 미국의 독립영화제 ‘이스트빌리지 뉴 ...",
-      "source": "경남신문 on MSN",
-      "publishedAt": "2026-12-10",
-      "url": "https://www.msn.com/ko-kr/entertainment/movies/%EA%B2%BD%EB%82%A8-%EC%8B%A0%EC%98%88-%EC%A1%B0%ED%98%84%EC%97%BD-%EA%B0%90%EB%8F%85-%EC%95%88%EB%85%95-%EB%85%B8%EC%95%84-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%98%81%ED%99%94%EC%A0%9C-%EC%9D%80%EC%83%81/ar-AA2jg8SI",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.Qx-pKtRdZy6TlNoNVrUERQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "AI 시대 '열' 잡아라…삼성·LG, 데이터센터 냉각 시장 격돌",
-      "summary": "인공지능(AI) 산업의 급격한 성장과 함께 전 세계적으로 AI 데이터센터 구축이 활발해지면서 이를 뒷받침하기 위한 냉난방공조(HVAC) 시장도 빠르게 성장하고 있습니다. AI 반도체의 성능이 고도화될수록 데이터센터 내에서 발생하는 열을 효과적으로 제어하는 것이 중요해지고 있기 때문입니다. 이에 국내 가전업계의 양대 산맥인 삼성전자와 LG전자도 기존 가전사업 ...",
-      "source": "인더뉴스 on MSN",
-      "publishedAt": "2026-12-10",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/ai-%EC%8B%9C%EB%8C%80-%EC%97%B4-%EC%9E%A1%EC%95%84%EB%9D%BC-%EC%82%BC%EC%84%B1-lg-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EB%83%89%EA%B0%81-%EC%8B%9C%EC%9E%A5-%EA%B2%A9%EB%8F%8C/ar-AA2jiCv8",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.P54urNxNW0M2cewU96RmxA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "반도체 연구개발에 AI 날개…가상 실험으로 양산 앞당긴다",
-      "summary": "삼성전자 (005930) 와 SK하이닉스 (000660) 가 인공지능 (AI)을 활용해 차세대 반도체 개발에 속도를 낼 수 있는 길이 열렸다. 글로벌 반도체 설계 소프트웨어 기업 시높시스가 반도체 소자와 제조 공정에 따른 성능 변화를 가상 환경에서 분석하는 차세대 플랫폼을 선보이면서다. 실제 웨이퍼를 투입하지 않고도 기존보다 최대 100배 많은 설계·공정 ...",
-      "source": "서울경제",
       "publishedAt": "2026-12-11",
-      "url": "https://www.sedaily.com/article/20125580",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.1KjpN2dPRVkeSDfomoAOEA&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.msn.com/ko-kr/news/other/15%EB%85%84%EA%B0%84-%EA%B9%80%EC%9E%A5-%EB%82%98%EB%88%94-%EC%99%B8%EA%B8%B8-%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9A%94%ED%83%80-%EC%84%9C%EC%9A%B8%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EB%8C%80%EC%A0%84-%ED%91%9C%EC%B0%BD/ar-AA2jkIh0",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.u4cSLHrXlGlXq3fgRo2AcA&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "송태준 ABB 로보틱스 코리아 대표 “피지컬 AI, 산업 자동화의 새로운 패러다임 연다”",
+      "summary": "이번 발표의 핵심은 산업용 로봇에 AI를 결합해 제조현장의 인식·학습·실행 능력을 고도화하는 것이다. 기존 자동화가 사전에 프로그래밍된 동작을 반복하는 방식이었다면, 피지컬 AI는 가상환경에서 학습한 데이터를 바탕으로 다양한 작업 조건에 대응하고 실제 생산현장에서 지능적인 작업을 수행하는 방향으로 발전하고 있다. ABB 로보틱스는 이러한 기술 구현을 위해 ...",
+      "source": "전자신문",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.etnews.com/20261211000097",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.67p5WEo-iuwDRWzeA26b0A&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "한국산업기술기획평가원, 2026 AI 라이프 챌린지 시상식 개최",
+      "summary": "한국산업기술기획평가원(KEIT)은 ‘2026 AI 라이프 챌린지’의 우수 성과를 공유하는 시상식을 개최했다고 11일 밝혔다. KEIT는 ‘세상을 바꾸는 AI, 모두를 위한 도전’이라는 슬로건을 바탕으로 지난 8월부터 약 100일간 챌린지를 진행했다. 산업통상부가 주최하고 KEIT가 주관했다. 챌린지는 국민들의 AI 활용도를 높이고 AI 발전을 취약계층과의 ...",
+      "source": "동아일보 on MSN",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EA%B8%B0%ED%9A%8D%ED%8F%89%EA%B0%80%EC%9B%90-2026-ai-%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%8B%9C%EC%83%81%EC%8B%9D-%EA%B0%9C%EC%B5%9C/ar-AA2jkSOG",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.Mef2l6FnT69zZnY-oCt9cg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "산업부, 'AI 해킹·안경' 신종 기술 유출 대응 간담회…'민·관 협력 강화'",
+      "summary": "박동일 차관 \"보안은 미래 핵심 투자…선제적 보호조치 강화해야\" 산업통상부는 11일 박동일 차관 주재로 '기술 유출 신종 위협 대응 간담회'를 개최하고, 인공지능(AI)을 활용한 해킹과 AI 안경·초소형 카메라를 이용한 정보 ...",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.news1.kr/economy/idustry-trade/6384544",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.qhT6eLfyCdqpVgoONZYILA&pid=News&w=1200&h=675&c=14"
     }
   ]
 }
