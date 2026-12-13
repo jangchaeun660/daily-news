@@ -1,70 +1,97 @@
 {
-  "updatedAt": "2026-12-12",
-  "windowStart": "2026-12-10T22:00:00.000Z",
-  "windowEnd": "2026-12-11T22:00:00.000Z",
+  "updatedAt": "2026-12-13",
+  "windowStart": "2026-12-11T22:00:00.000Z",
+  "windowEnd": "2026-12-12T22:00:00.000Z",
   "articles": [
-    {
-      "category": "society",
-      "title": "[현장+] AI시대 사회적 위험 달라져…전문가 \"복지 정책 재설계해야\"",
-      "summary": "인공지능 (AI) 확산에 따른 노동시장 변화와 저출생·고령화, 가구 소형화 등 새로운 사회적 위험에 대응하기 위해 우리나라 사회보장체계 전반을 재설계해야 한다는 전문가들의 제언이 나왔다. 지난 20여년간 사회보험과 공공부조를 중심으로 사회보장제도가 외형적으로 성장했지만, 여전히 해소되지 않은 복지 사각지대에 새로운 사회적 위험까지 더해지고 있어서다. 특히 ...",
-      "source": "1코노미뉴스",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52050",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.LBvJvsN8GUlK-H_ZtdhUqw&pid=News&w=1200&h=675&c=14"
-    },
     {
       "category": "society",
       "title": "[새 책] 인터넷 한국의 사회문화사 외",
       "summary": "① 이번 기사에서는 인터넷 사회문화사와 슈퍼히어로 영화 비평과 민중미술사를 다룬 새 책들을 소개하였습니다. ② 또 북극해 패권 경쟁과 이스라엘의 국가주의 비판과 기관의 다양성 정책 현실을 분석한 책들도 함께 실었습니다. ③ 아울러 부동산 정책의 집값 영향과 러시아 비즈니스 문화 및 대러 교역 전략을 정리한 실용서도 안내하였습니다.",
       "source": "한국일보",
-      "publishedAt": "2026-12-11",
+      "publishedAt": "2026-12-12",
       "url": "https://www.hankookilbo.com/news/article/A2026120911340002844",
       "imageUrl": "https://www.bing.com/th?id=ONUT.B3kcyTyiw5DsOgY6RO_uFA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "한국재정정보원 등 15개 기관, 공공기관 디지털 협력 협의회 성과공유회 개최",
-      "summary": "한국재정정보원 등 15개 공공기관은 12월 11일 ‘공공기관 디지털 협력 협의회 성과공유회’를 개최하였다. ‘공공기관 디지털 협력 협의회’는 발전하는 디지털 환경에 선도적으로 대응하여 국민이 보다 편리한 공공 서비스를 안심하고 이용할 수 있도록, 참여 기관장들의 뜻을 함께 모아 출범하였다.",
-      "source": "kgmail",
-      "publishedAt": "2026-12-12",
-      "url": "https://www.kgmail.kr/news/articleView.html?idxno=668097",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.Cnjt6k8gwrlNrX1KuFpv7Q&pid=News&w=1200&h=675&c=14"
+      "title": "국제 원조 축소에 흔들리는 시민사회…사람이 떠나고 현장이 비어간다 [글로벌 이슈]",
+      "summary": "주요 공여국 원조 축소에 시민사회단체 인력 감축·사업 중단 잇따라현장 전문성 손실에 취약계층 지원·정책 감시 위축 우려 공적개발원조(ODA) 축소가 이어지면서 세계 각국의 시민사회단체가 인력을 줄이거나 운영을 중단하고 있다. 사업 축소를 넘어 조직 자체를 유지하기 어려운 ...",
+      "source": "futurechosun",
+      "publishedAt": "2026-12-07",
+      "url": "https://futurechosun.com/archives/168994",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.jZOseGZDjrirEVbCYv8BMA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "15년간 김장 나눔 외길… 한국도요타, 서울사회공헌대전 표창",
-      "summary": "임직원이 담근 김치 취약계층에 전달 올해 350명 참여해 19.5톤 나눔 실천 2012년 주말 농부 시작으로 15년째 지속 콘야마 사장 “좋은 기업시민 역할 다할 것” (왼쪽부터) 조남범 서울특별시사회복지협의회장, 김형준 한국도요타자동차 이사가 기념 촬영을 하고 있다. 한국도요타자동차 한국도요타자동차가 지난 10일 서울 강남구 가빈아트홀에서 열린 ‘2026 ...",
-      "source": "매일경제 on MSN",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.msn.com/ko-kr/news/other/15%EB%85%84%EA%B0%84-%EA%B9%80%EC%9E%A5-%EB%82%98%EB%88%94-%EC%99%B8%EA%B8%B8-%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9A%94%ED%83%80-%EC%84%9C%EC%9A%B8%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EB%8C%80%EC%A0%84-%ED%91%9C%EC%B0%BD/ar-AA2jkIh0",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.u4cSLHrXlGlXq3fgRo2AcA&pid=News&w=1200&h=675&c=14"
+      "title": "카톡은 안 읽으면서 인스타 '초록불'…연애 갈등 부르는 SNS 흔적[이슈N]",
+      "summary": "답장 기다리다 목격한 SNS 활동 흔적…말하자니 쪼잔하고 참자니 화나 \"내 마음과 다른가\" 고민 깊어지는 연인들…적정 연락 거리 놓고 공방 [서울=뉴시스] 카카오톡 등 연락에는 답장을 하지 않으면서 사회관계망서비스(SNS)는 활동 중인 것에 대해 여러 의견이 나왔다. (사진=유토이미지) [서울=뉴시스]전민영 인턴 기자 = 사회관계망서비스(SNS) 활동 흔적 ...",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-06",
+      "url": "https://www.fnnews.com/news/202612060702204555",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.3TUveevJgqrrvC8IpM4Bvg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[이슈] 예산국회 끝낸 민주당, 조희대 탄핵 잰걸음…법조계와 강대강 대치",
+      "summary": "[시사포커스 / 강민 기자] 더불어민주당이 국회 예산안 처리를 마치고 조희대 대법원장 탄핵 일정을 구체화했다. 전국법관대표회의에 이어 일선 법원 판사들도 탄핵 추진에 대한 대응 논의에 나선 가운데, 전직 검사장들은 이른바 '조작기소 특검법'의 위헌성을 주장하며 법적 대응에 나섰다. 정부·여당과 법조계 간 대립이 심화하는 양상이다.◆ 민주당, 조희대에 내란 ...",
+      "source": "시사포커스",
+      "publishedAt": "2026-12-05",
+      "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=368422",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.N8vVtItZDxkFWbu8wLkydw&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "\"다 합의하고 만나자마자 1만원 깎아달라니\"…중고거래 '현장 네고' 논란[이슈N]",
+      "summary": "[서울=뉴시스]장인혜 인턴 기자 = 중고 거래 직거래 과정에서 사전에 합의한 가격을 현장에서 깎아달라고 요구하는 이른바 '현장 네고'를 두고 판매자와 구매자 간 의견이 엇갈리고 있다. 최근 온라인 커뮤니티에서는 중고 거래 시 '네고 불가'를 명시했음에도 구매 희망자들이 무리한 가격 인하를 요구해 난처했다는 토로가 이어졌다. 한 판매자는 이동 거리가 멀다는 ...",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.fnnews.com/news/202612090700583598",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.HnV4zj2CYP2w7UifRkLZKA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "송태준 ABB 로보틱스 코리아 대표 “피지컬 AI, 산업 자동화의 새로운 패러다임 연다”",
-      "summary": "이번 발표의 핵심은 산업용 로봇에 AI를 결합해 제조현장의 인식·학습·실행 능력을 고도화하는 것이다. 기존 자동화가 사전에 프로그래밍된 동작을 반복하는 방식이었다면, 피지컬 AI는 가상환경에서 학습한 데이터를 바탕으로 다양한 작업 조건에 대응하고 실제 생산현장에서 지능적인 작업을 수행하는 방향으로 발전하고 있다. ABB 로보틱스는 이러한 기술 구현을 위해 ...",
+      "title": "'대한민국 인공지능(AI) 산업 핵심 거점'으로 도약하는 광주특별시",
+      "summary": "【파이낸셜뉴스 전남광주=황태종 기자】전남광주통합특별시(광주특별시)가 반도체 생산, 인공지능(AI) 데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설 등 이른바 'AI 풀 패키지 산업 생태계'을 모두 갖춰가며 '대한민국 인공지능(AI) 산업의 핵심 거점'으로 도약하고 있다. 13일 광주특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨 ...",
+      "source": "파이낸셜뉴스 on MSN",
+      "publishedAt": "2026-12-13",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5ai-%EC%82%B0%EC%97%85-%ED%95%B5%EC%8B%AC-%EA%B1%B0%EC%A0%90%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%95%BD%ED%95%98%EB%8A%94-%EA%B4%91%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%8B%9C/ar-AA2jqplb",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.9iR-X3dALUTGB4grYOmzBA&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "경남교육청, 인공지능 기반 정보교육 모델 도입…생활 문제 해결 역량 강화",
+      "summary": "[창원=뉴스핌] 남경문 기자 = 생활 속 문제를 발견하고 인공지능과 컴퓨팅으로 해법을 설계하는 경남형 정보교육이 학교 현장에 도입된다. 경남도교육청은 11일부터 12일까지 이틀간 사천인재니움에서 초·중·고 정보교육 담당 교사 69명을 대상으로 '경남형 정보교육 수업 모형 활용 수업 역량 강화 연수'를 운영했다고 밝혔다.",
+      "source": "뉴스핌 on MSN",
+      "publishedAt": "2026-12-12",
+      "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B8%B0%EB%B0%98-%EC%A0%95%EB%B3%B4%EA%B5%90%EC%9C%A1-%EB%AA%A8%EB%8D%B8-%EB%8F%84%EC%9E%85-%EC%83%9D%ED%99%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EC%97%AD%EB%9F%89-%EA%B0%95%ED%99%94/ar-AA2jnVOF",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.7xO1qQc1JhzBE93IpY9LkQ&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "[이슈&경제] AI 파도에 가라앉지 않으려면 동기화하고 사고하라",
+      "summary": "인공지능(AI) 기술의 진화 속도가 혁명적이다. 단순 질문에 답하던 제1세대 채팅 AI, 복잡한 논리를 해결하던 제2세대 추론 AI, 스스로 목표를 세우고 도구를 다루며 업무를 완수하는 제3세대 에이전트 AI를 거쳐 새로운 발상과 과학·산업적 발견을 견인하는 제4세대 ...",
+      "source": "경기일보",
+      "publishedAt": "2026-12-13",
+      "url": "https://www.kyeonggi.com/article/20261213580091",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.KHK6joCImBQUmSyT0uQ0WA&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+      "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주통합특별시는 13일 보도자료를 통해 \"호남권 반도체 클러스터와 국가 인공지능 (AI) 연산 인프라, 첨단 냉각·공조장비 생산시설을 연계해 AI 산업 핵심 거점으로 육성하겠다\"는 구상을 밝혔다.",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-12",
+      "url": "https://www.yna.co.kr/view/AKR20261213029000054",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.WbJxZlxo02TvA8KMdqlHuA&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, '대한민국 AI산업 핵심 거점' 도약",
+      "summary": "전남광주가 반도체 생산과 인공지능(AI)데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설을 한 권역에 집적하면서 '대한민국 AI 산업의 핵심 거점'으로 도약하고 있다. 13일 전남광주통합특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨단 국가산업단지' 조성이 추진되고 있다. 광주 첨단3지구에는 '국가 AI데이터센터'가 운영 중이며, ...",
       "source": "전자신문",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.etnews.com/20261211000097",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.67p5WEo-iuwDRWzeA26b0A&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "한국산업기술기획평가원, 2026 AI 라이프 챌린지 시상식 개최",
-      "summary": "한국산업기술기획평가원(KEIT)은 ‘2026 AI 라이프 챌린지’의 우수 성과를 공유하는 시상식을 개최했다고 11일 밝혔다. KEIT는 ‘세상을 바꾸는 AI, 모두를 위한 도전’이라는 슬로건을 바탕으로 지난 8월부터 약 100일간 챌린지를 진행했다. 산업통상부가 주최하고 KEIT가 주관했다. 챌린지는 국민들의 AI 활용도를 높이고 AI 발전을 취약계층과의 ...",
-      "source": "동아일보 on MSN",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EA%B8%B0%ED%9A%8D%ED%8F%89%EA%B0%80%EC%9B%90-2026-ai-%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%8B%9C%EC%83%81%EC%8B%9D-%EA%B0%9C%EC%B5%9C/ar-AA2jkSOG",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.Mef2l6FnT69zZnY-oCt9cg&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "산업부, 'AI 해킹·안경' 신종 기술 유출 대응 간담회…'민·관 협력 강화'",
-      "summary": "박동일 차관 \"보안은 미래 핵심 투자…선제적 보호조치 강화해야\" 산업통상부는 11일 박동일 차관 주재로 '기술 유출 신종 위협 대응 간담회'를 개최하고, 인공지능(AI)을 활용한 해킹과 AI 안경·초소형 카메라를 이용한 정보 ...",
-      "source": "뉴스1",
-      "publishedAt": "2026-12-11",
-      "url": "https://www.news1.kr/economy/idustry-trade/6384544",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.qhT6eLfyCdqpVgoONZYILA&pid=News&w=1200&h=675&c=14"
+      "publishedAt": "2026-12-12",
+      "url": "https://www.etnews.com/20261213000062",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.dwV1f95NYza7uaTJNFYzwA&pid=News&w=1200&h=675&c=14"
     }
   ]
 }
