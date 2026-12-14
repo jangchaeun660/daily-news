@@ -1,97 +1,97 @@
 {
-  "updatedAt": "2026-12-13",
-  "windowStart": "2026-12-11T22:00:00.000Z",
-  "windowEnd": "2026-12-12T22:00:00.000Z",
+  "updatedAt": "2026-12-14",
+  "windowStart": "2026-12-12T22:00:00.000Z",
+  "windowEnd": "2026-12-13T22:00:00.000Z",
   "articles": [
     {
       "category": "society",
-      "title": "[새 책] 인터넷 한국의 사회문화사 외",
-      "summary": "① 이번 기사에서는 인터넷 사회문화사와 슈퍼히어로 영화 비평과 민중미술사를 다룬 새 책들을 소개하였습니다. ② 또 북극해 패권 경쟁과 이스라엘의 국가주의 비판과 기관의 다양성 정책 현실을 분석한 책들도 함께 실었습니다. ③ 아울러 부동산 정책의 집값 영향과 러시아 비즈니스 문화 및 대러 교역 전략을 정리한 실용서도 안내하였습니다.",
-      "source": "한국일보",
-      "publishedAt": "2026-12-12",
-      "url": "https://www.hankookilbo.com/news/article/A2026120911340002844",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.B3kcyTyiw5DsOgY6RO_uFA&pid=News&w=1200&h=675&c=14"
+      "title": "국내 체류 외국인 300만 명…법무부, 한국어·한국문화 교육 의무화 추진",
+      "summary": "(서울=뉴스1) 권대옥 기자 = 법무부가 국내에 장기 거주하는 외국인과 동포의 안정적인 정착을 위해 사회통합프로그램 이수를 의무화하는 방안을 논의했다. 법무부는 14일 정부과천청사에서 2026년 사회통합자문위원회를 열었다고 밝혔다. 사회통합자문위원회는 출입국관리법 시행규칙에 따라 사회통합 관련 사안에 대해 법무부 ...",
+      "source": "뉴스1 on MSN",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.msn.com/ko-kr/news/news/%EA%B5%AD%EB%82%B4-%EC%B2%B4%EB%A5%98-%EC%99%B8%EA%B5%AD%EC%9D%B8-300%EB%A7%8C-%EB%AA%85-%EB%B2%95%EB%AC%B4%EB%B6%80-%ED%95%9C%EA%B5%AD%EC%96%B4-%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%99%94-%EA%B5%90%EC%9C%A1-%EC%9D%98%EB%AC%B4%ED%99%94-%EC%B6%94%EC%A7%84/ar-AA2jv1y3",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.P8Hs9RAeO7d7hYX7ifGA5A&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "국제 원조 축소에 흔들리는 시민사회…사람이 떠나고 현장이 비어간다 [글로벌 이슈]",
-      "summary": "주요 공여국 원조 축소에 시민사회단체 인력 감축·사업 중단 잇따라현장 전문성 손실에 취약계층 지원·정책 감시 위축 우려 공적개발원조(ODA) 축소가 이어지면서 세계 각국의 시민사회단체가 인력을 줄이거나 운영을 중단하고 있다. 사업 축소를 넘어 조직 자체를 유지하기 어려운 ...",
-      "source": "futurechosun",
-      "publishedAt": "2026-12-07",
-      "url": "https://futurechosun.com/archives/168994",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.jZOseGZDjrirEVbCYv8BMA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "카톡은 안 읽으면서 인스타 '초록불'…연애 갈등 부르는 SNS 흔적[이슈N]",
-      "summary": "답장 기다리다 목격한 SNS 활동 흔적…말하자니 쪼잔하고 참자니 화나 \"내 마음과 다른가\" 고민 깊어지는 연인들…적정 연락 거리 놓고 공방 [서울=뉴시스] 카카오톡 등 연락에는 답장을 하지 않으면서 사회관계망서비스(SNS)는 활동 중인 것에 대해 여러 의견이 나왔다. (사진=유토이미지) [서울=뉴시스]전민영 인턴 기자 = 사회관계망서비스(SNS) 활동 흔적 ...",
-      "source": "파이낸셜뉴스",
-      "publishedAt": "2026-12-06",
-      "url": "https://www.fnnews.com/news/202612060702204555",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.3TUveevJgqrrvC8IpM4Bvg&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "[이슈] 예산국회 끝낸 민주당, 조희대 탄핵 잰걸음…법조계와 강대강 대치",
-      "summary": "[시사포커스 / 강민 기자] 더불어민주당이 국회 예산안 처리를 마치고 조희대 대법원장 탄핵 일정을 구체화했다. 전국법관대표회의에 이어 일선 법원 판사들도 탄핵 추진에 대한 대응 논의에 나선 가운데, 전직 검사장들은 이른바 '조작기소 특검법'의 위헌성을 주장하며 법적 대응에 나섰다. 정부·여당과 법조계 간 대립이 심화하는 양상이다.◆ 민주당, 조희대에 내란 ...",
-      "source": "시사포커스",
-      "publishedAt": "2026-12-05",
-      "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=368422",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.N8vVtItZDxkFWbu8wLkydw&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "\"다 합의하고 만나자마자 1만원 깎아달라니\"…중고거래 '현장 네고' 논란[이슈N]",
-      "summary": "[서울=뉴시스]장인혜 인턴 기자 = 중고 거래 직거래 과정에서 사전에 합의한 가격을 현장에서 깎아달라고 요구하는 이른바 '현장 네고'를 두고 판매자와 구매자 간 의견이 엇갈리고 있다. 최근 온라인 커뮤니티에서는 중고 거래 시 '네고 불가'를 명시했음에도 구매 희망자들이 무리한 가격 인하를 요구해 난처했다는 토로가 이어졌다. 한 판매자는 이동 거리가 멀다는 ...",
-      "source": "파이낸셜뉴스",
-      "publishedAt": "2026-12-09",
-      "url": "https://www.fnnews.com/news/202612090700583598",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.HnV4zj2CYP2w7UifRkLZKA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "'대한민국 인공지능(AI) 산업 핵심 거점'으로 도약하는 광주특별시",
-      "summary": "【파이낸셜뉴스 전남광주=황태종 기자】전남광주통합특별시(광주특별시)가 반도체 생산, 인공지능(AI) 데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설 등 이른바 'AI 풀 패키지 산업 생태계'을 모두 갖춰가며 '대한민국 인공지능(AI) 산업의 핵심 거점'으로 도약하고 있다. 13일 광주특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨 ...",
-      "source": "파이낸셜뉴스 on MSN",
-      "publishedAt": "2026-12-13",
-      "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5ai-%EC%82%B0%EC%97%85-%ED%95%B5%EC%8B%AC-%EA%B1%B0%EC%A0%90%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%95%BD%ED%95%98%EB%8A%94-%EA%B4%91%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%8B%9C/ar-AA2jqplb",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.9iR-X3dALUTGB4grYOmzBA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "경남교육청, 인공지능 기반 정보교육 모델 도입…생활 문제 해결 역량 강화",
-      "summary": "[창원=뉴스핌] 남경문 기자 = 생활 속 문제를 발견하고 인공지능과 컴퓨팅으로 해법을 설계하는 경남형 정보교육이 학교 현장에 도입된다. 경남도교육청은 11일부터 12일까지 이틀간 사천인재니움에서 초·중·고 정보교육 담당 교사 69명을 대상으로 '경남형 정보교육 수업 모형 활용 수업 역량 강화 연수'를 운영했다고 밝혔다.",
-      "source": "뉴스핌 on MSN",
-      "publishedAt": "2026-12-12",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B8%B0%EB%B0%98-%EC%A0%95%EB%B3%B4%EA%B5%90%EC%9C%A1-%EB%AA%A8%EB%8D%B8-%EB%8F%84%EC%9E%85-%EC%83%9D%ED%99%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EC%97%AD%EB%9F%89-%EA%B0%95%ED%99%94/ar-AA2jnVOF",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.7xO1qQc1JhzBE93IpY9LkQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "[이슈&경제] AI 파도에 가라앉지 않으려면 동기화하고 사고하라",
-      "summary": "인공지능(AI) 기술의 진화 속도가 혁명적이다. 단순 질문에 답하던 제1세대 채팅 AI, 복잡한 논리를 해결하던 제2세대 추론 AI, 스스로 목표를 세우고 도구를 다루며 업무를 완수하는 제3세대 에이전트 AI를 거쳐 새로운 발상과 과학·산업적 발견을 견인하는 제4세대 ...",
-      "source": "경기일보",
-      "publishedAt": "2026-12-13",
-      "url": "https://www.kyeonggi.com/article/20261213580091",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.KHK6joCImBQUmSyT0uQ0WA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
-      "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주통합특별시는 13일 보도자료를 통해 \"호남권 반도체 클러스터와 국가 인공지능 (AI) 연산 인프라, 첨단 냉각·공조장비 생산시설을 연계해 AI 산업 핵심 거점으로 육성하겠다\"는 구상을 밝혔다.",
+      "title": "사회 현실 담아낸 그래픽 디자이너 김영철 씨 별세",
+      "summary": "(서울=연합뉴스) 박의래 기자 = 사진과 타이포그래피를 활용한 사회 참여적 디자인 작업으로 한국 사회 현실을 반영해온 그래픽 디자이너 김영철 씨가 13일 오후 8시께 동국대학교 일산병원에서 세상을 떠났다고 유족이 14일 전했다. 향년 57세.",
       "source": "연합뉴스",
-      "publishedAt": "2026-12-12",
-      "url": "https://www.yna.co.kr/view/AKR20261213029000054",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.WbJxZlxo02TvA8KMdqlHuA&pid=News&w=1200&h=675&c=14"
+      "publishedAt": "2026-12-14",
+      "url": "https://www.yna.co.kr/view/AKR20261214116900005",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.Q59tAAEW4PRdgGgD_xI_vg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "한국GSK, 창립 40주년 사회공헌 마무리…시민 2만 3000명 동참",
+      "summary": "(서울=뉴스1) 문대현 기자 = 한국GSK가 창립 40주년을 맞아 진행한 사회공헌 프로그램을 마무리했다. 4개월간 임직원과 시민 2만3000여명이 참여한 가운데 건강한 노화와 도시 환경 개선, 중증·희귀질환 아동 지원 등 지역사회 건강 증진 활동을 펼쳤다.",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6386308",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.FNXNQyhQNNVWB9zmHV9o7A&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "내일은 희망 - 한국마사회 사회공헌재단",
+      "summary": "2026.12.14. 오후 2:30. 내일은 희망 - 한국마사회 사회공헌재단 [저작권자(c) YTN 무단전재, 재배포 및 AI 데이터 활용 금지] ...",
+      "source": "YTN",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.ytn.co.kr/_ln/0528_202612141430445633",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.51x7Z02MZZGV37qlNBTtlQ&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "한국머크 헬스케어, 8년 연속 ‘지역사회공헌 인정기업’ 선정",
+      "summary": "[팜뉴스=우정민 기자] 한국머크 헬스케어가 8년 연속 지역사회공헌 인정기업에 이름을 올렸다. 한국머크 헬스케어는 지난 10일 보건복지부와 한국사회복지협의회가 주관하는 ‘2026년 지역사회공헌 인정제’에서 인정기업으로 선정됐다고 14일 밝혔다.",
+      "source": "팜뉴스",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308913",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.fDNjNXoub29ApxAzuOjK-g&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, '대한민국 AI산업 핵심 거점' 도약",
-      "summary": "전남광주가 반도체 생산과 인공지능(AI)데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설을 한 권역에 집적하면서 '대한민국 AI 산업의 핵심 거점'으로 도약하고 있다. 13일 전남광주통합특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨단 국가산업단지' 조성이 추진되고 있다. 광주 첨단3지구에는 '국가 AI데이터센터'가 운영 중이며, ...",
-      "source": "전자신문",
-      "publishedAt": "2026-12-12",
-      "url": "https://www.etnews.com/20261213000062",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.dwV1f95NYza7uaTJNFYzwA&pid=News&w=1200&h=675&c=14"
+      "title": "울산시, 산업 인공지능전환(AX) 추진 나서",
+      "summary": "울산시가 지역 주력 제조업의 인공지능 전환(AX)을 위해 실행계획을 마련하고 관련 사업을 추진한다. 시는 14일 시청 본관 2층 대회의실에서 ‘울산 산업인공지능전환 협의체 제2차 정례회’를 개최했다. 이날 김상욱 울산시장과 하정우 국가인공지능전략위원회 부위원장, 국가인 ...",
+      "source": "국민일보",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.kmib.co.kr/article/20261214501002",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.mhVNXy9ac6lnoEcsreXo8A&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "인공지능(AI) 확산, 청년 고용에도 영향",
+      "summary": "노동부는 이날 브리핑을 통해 경력 채용 규모 증가와 함께 인공지능 (AI) 확산으로 저연차 직원이 할 일이 줄어드는 추세가 고용보험 가입 수요 감소로 이어지는 것으로 분석했다. 2026.12.14 ...",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.yna.co.kr/view/PYH20261214143200013",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.nX507H7tmhngo_Qh9ZUW0A&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "전국민 무료 AI 비서 ‘모두아이’ 나왔다",
+      "summary": "과학기술정보통신부가 서울 광진구에서 ‘모두의 AI’ 출시 행사를 열고 대국민 AI 서비스를 처음 공개했다. SK텔레콤의 ‘에이닷올’, 카카오의 ‘톡톡박사’, KT의 ‘이음큐브’가 공동 브랜드로 묶였고, 15일 오전 10시부터 무료로 제공된다. 각 서비스는 전화, 문자, 카카오톡, 제휴 플랫폼 등을 통해 행정·예약·검색 기능을 지원한다.",
+      "source": "서울신문",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215001002",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.z3eyjWLDycifRng4pZ0kDg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "인공지능(AI) 확산, 청년 고용보험 수요에도 영향",
+      "summary": "노동부는 이날 브리핑을 통해 경력 채용 규모 증가와 함께 인공지능 (AI) 확산으로 저연차 직원이 할 일이 줄어드는 추세가 고용보험 가입 수요 감소로 이어지는 것으로 분석했다. 2026.12.14 ...",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.yna.co.kr/view/PYH20261214139900013",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.TifqbokiBUZXHb-Q0UjK4Q&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "전남광주통합특별시, ‘대한민국 AI산업 핵심 거점’ 도약..반도체 생산-AI데이터센터 운영-첨단냉각장비 제조까지",
+      "summary": "[CBC뉴스] 전남광주통합특별시가 반도체 생산과 AI데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설을 한 권역에 집적하면서 ‘대한민국 인공지능(AI) 산업의 핵심 거점’으로 도약하고 있다.전남광주특별시에 따르면 광주 군 공항 부지 일원에 ‘호남권 반도체 첨단 국가산업단지’ 조성이 추진되고 있다. 광주 첨단3지구에는 ‘국가 AI데이터센터’가 ...",
+      "source": "CBC뉴스",
+      "publishedAt": "2026-12-14",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635933",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.CVFQ5cDCvL24976yHWkfQA&pid=News&w=1200&h=675&c=14"
     }
   ]
 }

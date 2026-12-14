@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-14",
+    "windowStart": "2026-12-12T22:00:00.000Z",
+    "windowEnd": "2026-12-13T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "국내 체류 외국인 300만 명…법무부, 한국어·한국문화 교육 의무화 추진",
+        "summary": "(서울=뉴스1) 권대옥 기자 = 법무부가 국내에 장기 거주하는 외국인과 동포의 안정적인 정착을 위해 사회통합프로그램 이수를 의무화하는 방안을 논의했다. 법무부는 14일 정부과천청사에서 2026년 사회통합자문위원회를 열었다고 밝혔다. 사회통합자문위원회는 출입국관리법 시행규칙에 따라 사회통합 관련 사안에 대해 법무부 ...",
+        "source": "뉴스1 on MSN",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.msn.com/ko-kr/news/news/%EA%B5%AD%EB%82%B4-%EC%B2%B4%EB%A5%98-%EC%99%B8%EA%B5%AD%EC%9D%B8-300%EB%A7%8C-%EB%AA%85-%EB%B2%95%EB%AC%B4%EB%B6%80-%ED%95%9C%EA%B5%AD%EC%96%B4-%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%99%94-%EA%B5%90%EC%9C%A1-%EC%9D%98%EB%AC%B4%ED%99%94-%EC%B6%94%EC%A7%84/ar-AA2jv1y3",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.P8Hs9RAeO7d7hYX7ifGA5A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "사회 현실 담아낸 그래픽 디자이너 김영철 씨 별세",
+        "summary": "(서울=연합뉴스) 박의래 기자 = 사진과 타이포그래피를 활용한 사회 참여적 디자인 작업으로 한국 사회 현실을 반영해온 그래픽 디자이너 김영철 씨가 13일 오후 8시께 동국대학교 일산병원에서 세상을 떠났다고 유족이 14일 전했다. 향년 57세.",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.yna.co.kr/view/AKR20261214116900005",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Q59tAAEW4PRdgGgD_xI_vg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국GSK, 창립 40주년 사회공헌 마무리…시민 2만 3000명 동참",
+        "summary": "(서울=뉴스1) 문대현 기자 = 한국GSK가 창립 40주년을 맞아 진행한 사회공헌 프로그램을 마무리했다. 4개월간 임직원과 시민 2만3000여명이 참여한 가운데 건강한 노화와 도시 환경 개선, 중증·희귀질환 아동 지원 등 지역사회 건강 증진 활동을 펼쳤다.",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.news1.kr/bio/pharmaceutical-bio/6386308",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.FNXNQyhQNNVWB9zmHV9o7A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "내일은 희망 - 한국마사회 사회공헌재단",
+        "summary": "2026.12.14. 오후 2:30. 내일은 희망 - 한국마사회 사회공헌재단 [저작권자(c) YTN 무단전재, 재배포 및 AI 데이터 활용 금지] ...",
+        "source": "YTN",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.ytn.co.kr/_ln/0528_202612141430445633",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.51x7Z02MZZGV37qlNBTtlQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국머크 헬스케어, 8년 연속 ‘지역사회공헌 인정기업’ 선정",
+        "summary": "[팜뉴스=우정민 기자] 한국머크 헬스케어가 8년 연속 지역사회공헌 인정기업에 이름을 올렸다. 한국머크 헬스케어는 지난 10일 보건복지부와 한국사회복지협의회가 주관하는 ‘2026년 지역사회공헌 인정제’에서 인정기업으로 선정됐다고 14일 밝혔다.",
+        "source": "팜뉴스",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=308913",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.fDNjNXoub29ApxAzuOjK-g&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "울산시, 산업 인공지능전환(AX) 추진 나서",
+        "summary": "울산시가 지역 주력 제조업의 인공지능 전환(AX)을 위해 실행계획을 마련하고 관련 사업을 추진한다. 시는 14일 시청 본관 2층 대회의실에서 ‘울산 산업인공지능전환 협의체 제2차 정례회’를 개최했다. 이날 김상욱 울산시장과 하정우 국가인공지능전략위원회 부위원장, 국가인 ...",
+        "source": "국민일보",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.kmib.co.kr/article/20261214501002",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.mhVNXy9ac6lnoEcsreXo8A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인공지능(AI) 확산, 청년 고용에도 영향",
+        "summary": "노동부는 이날 브리핑을 통해 경력 채용 규모 증가와 함께 인공지능 (AI) 확산으로 저연차 직원이 할 일이 줄어드는 추세가 고용보험 가입 수요 감소로 이어지는 것으로 분석했다. 2026.12.14 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.yna.co.kr/view/PYH20261214143200013",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.nX507H7tmhngo_Qh9ZUW0A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "전국민 무료 AI 비서 ‘모두아이’ 나왔다",
+        "summary": "과학기술정보통신부가 서울 광진구에서 ‘모두의 AI’ 출시 행사를 열고 대국민 AI 서비스를 처음 공개했다. SK텔레콤의 ‘에이닷올’, 카카오의 ‘톡톡박사’, KT의 ‘이음큐브’가 공동 브랜드로 묶였고, 15일 오전 10시부터 무료로 제공된다. 각 서비스는 전화, 문자, 카카오톡, 제휴 플랫폼 등을 통해 행정·예약·검색 기능을 지원한다.",
+        "source": "서울신문",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215001002",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.z3eyjWLDycifRng4pZ0kDg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인공지능(AI) 확산, 청년 고용보험 수요에도 영향",
+        "summary": "노동부는 이날 브리핑을 통해 경력 채용 규모 증가와 함께 인공지능 (AI) 확산으로 저연차 직원이 할 일이 줄어드는 추세가 고용보험 가입 수요 감소로 이어지는 것으로 분석했다. 2026.12.14 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.yna.co.kr/view/PYH20261214139900013",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.TifqbokiBUZXHb-Q0UjK4Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "전남광주통합특별시, ‘대한민국 AI산업 핵심 거점’ 도약..반도체 생산-AI데이터센터 운영-첨단냉각장비 제조까지",
+        "summary": "[CBC뉴스] 전남광주통합특별시가 반도체 생산과 AI데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설을 한 권역에 집적하면서 ‘대한민국 인공지능(AI) 산업의 핵심 거점’으로 도약하고 있다.전남광주특별시에 따르면 광주 군 공항 부지 일원에 ‘호남권 반도체 첨단 국가산업단지’ 조성이 추진되고 있다. 광주 첨단3지구에는 ‘국가 AI데이터센터’가 ...",
+        "source": "CBC뉴스",
+        "publishedAt": "2026-12-14",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635933",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.CVFQ5cDCvL24976yHWkfQA&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-13",
     "windowStart": "2026-12-11T22:00:00.000Z",
     "windowEnd": "2026-12-12T22:00:00.000Z",
@@ -533,94 +630,6 @@
         "publishedAt": "2026-12-07",
         "url": "https://www.msn.com/ko-kr/news/national/%EC%97%B0%EC%84%B8%EB%8C%80-%EA%B3%B5%ED%95%99%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%B0%EA%B5%AC%EC%86%8C-2026-%EA%B3%B5%ED%95%99-ai-plus-%ED%8F%AC%EB%9F%BC-%EA%B0%9C%EC%B5%9C/ar-AA2j0ZMs",
         "imageUrl": "https://www.bing.com/th?id=ONUT.Yi-vs-6DuVongs4hXXwGIw&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-07",
-    "windowStart": "2026-12-05T22:00:00.000Z",
-    "windowEnd": "2026-12-06T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "[N2 전남광주 지방의 미래①] 전남광주 화순군, 주거비 1만원에서 복지예산 1992억원까지…임지락 군정의 정주 전략",
-        "summary": "주민이 지역을 떠나지 않도록 만드는 것이 인구정책의 출발점이다. 화순군의 주거복지 성과와 민선 9기 재정 운용 방향을 분석했다. [화순(전남광주)/뉴스투데이=구윤철 기자] 월세 1만원으로 20평 규모의 아파트에서 최장 6년간 생활할 수 있다. 아이를 키우 ...",
-        "source": "뉴스투데이",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.news2day.co.kr/article/20261206500075",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.ZYRG2l-UNDKNe19y_zB5hw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "재해지역 특산물 사서 어르신 밥상 지원…한국지역정보개발원 일상 속 나눔 사회공헌 확산",
-        "summary": "【파이낸셜뉴스】한국지역정보개발원이 지역사회와의 상생을 위한 맞춤형 나눔 활동부터 기관의 디지털 전문성을 살린 어르신 교육, 임직원이 자발적으로 참여하는 친환경 캠페인까지 다채로운 사회공헌 프로그램을 운영하며 공공기관의 사회적 책임 실현에 앞장서고 있다. 한국지역정보개발원은 올 한 해 동안 지역상생 지원과 디지털 격차 해소, 임직원 참여형 캠페인 등 다양한 ...",
-        "source": "파이낸셜뉴스 on MSN",
-        "publishedAt": "2026-12-07",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%9E%AC%ED%95%B4%EC%A7%80%EC%97%AD-%ED%8A%B9%EC%82%B0%EB%AC%BC-%EC%82%AC%EC%84%9C-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B0%A5%EC%83%81-%EC%A7%80%EC%9B%90-%ED%95%9C%EA%B5%AD%EC%A7%80%EC%97%AD%EC%A0%95%EB%B3%B4%EA%B0%9C%EB%B0%9C%EC%9B%90-%EC%9D%BC%EC%83%81-%EC%86%8D-%EB%82%98%EB%88%94-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%ED%99%95%EC%82%B0/ar-AA2iZwRH",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.A3ok92_gbqD8vQDawhjUmw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "염치 잃은 한국 사회… 교수들이 꼽은 올해의 사자성어 무치지치",
-        "summary": "교수신문은 오늘(7일) 전국 대학교수를 대상으로 설문조사를 한 결과 '무치지치(無恥之恥)'가 1위에 올랐다고 밝혔다. 〈사진=교수신문 제공/연합뉴스〉 대학교수들이 올해의 사자성어로 '무치지치'를 꼽았습니다. 교수신문은 오늘(7일) 전국 대학교수를 대상으로 설문조사를 한 결과 '무치지치(無恥之恥)'가 1위에 올랐다고 밝혔습니다. 교수 643명이 던진 1·2순 ...",
-        "source": "JTBC뉴스 on MSN",
-        "publishedAt": "2026-12-07",
-        "url": "https://www.msn.com/ko-kr/news/news/%EC%97%BC%EC%B9%98-%EC%9E%83%EC%9D%80-%ED%95%9C%EA%B5%AD-%EC%82%AC%ED%9A%8C-%EA%B5%90%EC%88%98%EB%93%A4%EC%9D%B4-%EA%BC%BD%EC%9D%80-%EC%98%AC%ED%95%B4%EC%9D%98-%EC%82%AC%EC%9E%90%EC%84%B1%EC%96%B4-%EB%AC%B4%EC%B9%98%EC%A7%80%EC%B9%98/ar-AA2iZMay",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.3qlOTAWN3xH4Wp0im3pceQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "사회적가치연구원, 중국서 한국형 사회적 가치 측정·보상 모델 공유",
-        "summary": "SK가 설립한 사회적가치연구원이 중국 베이징에서 열린 ‘2026 지속가능 사회적 가치 혁신 서밋(S-Summit)’과 칭화대학교 ‘SSV Scholars Program’에 잇따라 참여해 한국형 사회적 가치 측정·보상 모델의 성과와 확산 비전을 공유했다.사회적가치연구원은 지난 3일 세계 ...",
-        "source": "이로운넷",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.eroun.net/news/articleView.html?idxno=97748",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.UAFB8Q6f-IvF8x4Ugub8xQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "경기도교육청, 2026 인공지능 행정혁신 성과 공유 및 역량강화 연수",
-        "summary": "배우고 개척하고 이어지는 학교 행정의 ‘AI 유니버스’ 지원청 훈련·거점학교 담당자, 현황·성과 공유 고양 백석고·용인 구성고·부천 상지초 ‘활용 사례 나눔’ 내년 지원방안 구체화… 자기 회복·네트워크 강화 경기도교육청이 최근 ...",
-        "source": "경인일보 on MSN",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD-2026-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%96%89%EC%A0%95%ED%98%81%EC%8B%A0-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%EB%B0%8F-%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94-%EC%97%B0%EC%88%98/ar-AA2iXzPf",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.I_JfiFQYedhSIxGb_S-Xlw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[속보] \"AI, 푸앵카레의 마지막 난제도 풀었다\"… 수학계 뒤흔드는 인공지능",
-        "summary": "[헤럴드경제=채상우 기자] AI가 수학계 최고 난제 중 하나인 리만 가설 증명에 이어 4차원 푸앵카레 추측을 반박하는 수학적 결과를 내놓았다. 수학자들이 100년 넘게 붙들고 있던 난제들이 인공지능(AI)에게는 너무 쉬운 속셈에 불과한 것일까. AI는 이제 인간이 발견하지 못한 수학적 구조와 증명을 만들어내는 단계에 진입했다. 5일(현지시간) 과학 전문지 ...",
-        "source": "헤럴드경제 on MSN",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%86%8D%EB%B3%B4-ai-%ED%91%B8%EC%95%B5%EC%B9%B4%EB%A0%88%EC%9D%98-%EB%A7%88%EC%A7%80%EB%A7%89-%EB%82%9C%EC%A0%9C%EB%8F%84-%ED%92%80%EC%97%88%EB%8B%A4-%EC%88%98%ED%95%99%EA%B3%84-%EB%92%A4%ED%9D%94%EB%93%9C%EB%8A%94-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/ar-AA2iXxxm",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.r3Cisju8IBygUfAHqcYN_w&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[CES 2027 전망] AI가 바꾸는 산업의 미래…반도체부터 로봇까지 ‘AI 경제’ 열린다",
-        "summary": "［뉴시안= 이태영 기자］세계 최대 기술 전시회인 국제전자제품박람회(CES) 2027이 내년 1월 6일부터 9일까지 미국 라스베이거스에서 열린다. '새로운 시작은 여기서(Next Starts Here)'를 표어로 내건 이번 행사에는 4100개 이상의 기업이 참가해 인공지능(AI)을 중심으로 한 미래 기술과 산업의 변화를 선보일 예정이다. 이번 전시회의 핵심은 ...",
-        "source": "뉴시안",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102714",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.oQMzrmNRHRGAwtbBDQBLRA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[4th 리포트] AI 산업의 독과점…혁신과 경쟁은 양립할 수 있나",
-        "summary": "AI(인공지능)가 새로운 산업과 시장을 창출하고 있지만 AI 산업의 성장에 필요한 자본과 기술, 인프라가 소수 글로벌 빅테크 기업에 집중되면서 시장 경쟁에 대한 우려가 커지고 있다.대기업의 대규모 투자가 기술 발전을 앞당기고 AI 이용 비용을 낮추는 데 기여하는 것은 분명하다. 그러나 소수 기업이 핵심 기술과 인프라를 장악해 후발 기업의 시장 진입이 어려워 ...",
-        "source": "포쓰저널",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.4th.kr/news/articleView.html?idxno=2123518",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.yrykjS2k1nYE_O7WTkHxXQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "아이엘, 캐나다 테트라젠과 조선업 피지컬 AI 기술 협력 추진",
-        "summary": "- 휴머노이드·이동형 로봇에 3D 비전 기반 AI 용접 기술 접목 검토- 한국·캐나다 조선산업 대상 공동 사업 발굴 및 기술 실증 추진- 피지컬 AI 운영 데이터 플랫폼 ‘피데이텀’ 적용 분야 확대 모색피지컬 AI(Physical AI) 운영 데이터 플랫폼 기업 ...",
-        "source": "서울신문 on MSN",
-        "publishedAt": "2026-12-07",
-        "url": "https://www.msn.com/ko-kr/money/topstories/%EC%95%84%EC%9D%B4%EC%97%98-%EC%BA%90%EB%82%98%EB%8B%A4-%ED%85%8C%ED%8A%B8%EB%9D%BC%EC%A0%A0%EA%B3%BC-%EC%A1%B0%EC%84%A0%EC%97%85-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-%EA%B8%B0%EC%88%A0-%ED%98%91%EB%A0%A5-%EC%B6%94%EC%A7%84/ar-AA2j06gK",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.LOEKDEjFy-WVGuh9ia1lzQ&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
