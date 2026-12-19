@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-19",
+    "windowStart": "2026-12-17T22:00:00.000Z",
+    "windowEnd": "2026-12-18T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "‘새벽배송’ 사회적 합의 불발에 입법 추진…건강권·생계권 접점 찾을까",
+        "summary": "【투데이신문 권신영 기자】심야·새벽배송에 종사하는 택배기사들의 건강권 보호를 위한 입법 논의가 이어지고 있지만 정작 노동자 당사자들 사이에서는 반발의 목소리가 나오고 있다. 배송 물량에 따라 수입이 결정되는 택배산업의 특성상 노동시간 단축이 곧 소득 감소로 이어질 수 있어서다. 노동시간 규제와 함께 택배산업의 수수료 체계 및 비용 부담 구조에 대한 논의가 ...",
+        "source": "투데이신문",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131801",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.dbDkwnOf0BdjxM8bnTYmQQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[2026 핫이슈! 병무 분야] 병역자원은 줄어드는데 병역특례는 그대로인가",
+        "summary": "[굿모닝충청 윤용 시민기자]지난 10월 아시안게임 일부 선수의 부적절한 언행과 유명 연예인의 사회복무 부실 문제가 잇따라 불거지면서 병역의 공정성이 다시 쟁점으로 떠올랐다. 1973년 도입된 예술·체육요원 제도 역시 반세기가 지난 지금, 근본적인 재검토의 기로에 서 있다.국위선양과 문 ...",
+        "source": "굿모닝충청",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458028",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.hJrMYdRm_P3lNZohXod5JQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "환불 불가·딸기값 오르면 추가금…크리스마스 케이크 사전예약 조건 논란 [이슈N]",
+        "summary": "크리스마스 케이크 사전예약이 한창인 가운데 원재료 가격에 따른 추가금부터 예약 직후 환불 제한까지 시즌 상품에 적용되는 별도의 판매 조건을 두고 소비자와 판매자 간 시각이 엇갈리고 있다. 13일 사회관계망서비스(SNS)에는 크리스마스 케이크를 사전예약했다가 딸기 가격에 따라 추가금을 내야 할 수도 있다는 안내를 받았다는 사연이 올라왔다. 작성자 A씨는 정가 ...",
+        "source": "뉴시스 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/news/other/%ED%99%98%EB%B6%88-%EB%B6%88%EA%B0%80-%EB%94%B8%EA%B8%B0%EA%B0%92-%EC%98%A4%EB%A5%B4%EB%A9%B4-%EC%B6%94%EA%B0%80%EA%B8%88-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD-%EC%A1%B0%EA%B1%B4-%EB%85%BC%EB%9E%80-%EC%9D%B4%EC%8A%88n/ar-AA2jTHMY",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.YzpeRowKl1yL_7ii-9SAZw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국사회보장정보원, 퓨리오사와 손잡고 복지 사각지대 줄인다",
+        "summary": "한국사회보장정보원(원장 김현준)이 국산 인공지능(AI) 반도체 기술을 활용한 공공복지 디지털 혁신에 나선다. 한국사회보장정보원은 지난 17일 본원 대회의실에서 국산 AI 반도체 전문기업 주식회사 퓨리오사에이아이(대표 백준호)와 인공지능 기반 사회보장 디지털 혁신을 위한 업무협약(MOU)을 체결했다고 18일 밝혔다. 이번 협약은 한국사회보장정보원이 그동안 축 ...",
+        "source": "인사이트",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.insight.co.kr/news/586754",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.lTFTIF63zwAvEuimhv6ekQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "“고독사 예방의 답은 현장에”… 복지부, 전국 우수사례 공유·연결사회 전략 모색",
+        "summary": "보건복지부와 한국사회보장정보원은 지난 17일 로얄호텔서울에서 전국 지방정부 고독사 예방 업무담당자와 학계, 현장 전문가 등 관계자 200여 명이 참석한 가운데 ‘2026년 고독사 예방 정책 포럼 및 성과공유회’를 개최했다고 밝혔다.이번 행사는 고독사 예방 유공자를 격려하고 지역사회 우수사례를 공유하는 한편, 서로 연결된 사회를 만들기 위한 현장 중심의 실천 ...",
+        "source": "복지타임즈",
+        "publishedAt": "2026-12-18",
+        "url": "http://www.bokjitimes.com/news/articleView.html?idxno=45204",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.NKDWCFIEjQcK8JUALHbh2A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "거창군, AI 드론 산업 육성 추진… 폐터널 실증공간 활용 논의",
+        "summary": "경남 거창군이 인공지능(AI)과 드론, 로봇을 연계한 미래산업 육성에 나선다. 지역기업의 기술 실증 기회를 확대하고 옛 고속도로 폐터널을 실증·교육 공간으로 활용하는 방안도 논의했다. 군은 남상면에 있는 벨로넥스를 방문해 임직원들의 애로사항을 듣고, AI 드론 점검 기술의 산업현장 적용 확대와 관련 산업 육성 방안을 논의했다고 18일 밝혔다. 벨로넥스는 사 ...",
+        "source": "아시아경제 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/news/other/%EA%B1%B0%EC%B0%BD%EA%B5%B0-ai-%EB%93%9C%EB%A1%A0-%EC%82%B0%EC%97%85-%EC%9C%A1%EC%84%B1-%EC%B6%94%EC%A7%84-%ED%8F%90%ED%84%B0%EB%84%90-%EC%8B%A4%EC%A6%9D%EA%B3%B5%EA%B0%84-%ED%99%9C%EC%9A%A9-%EB%85%BC%EC%9D%98/ar-AA2jQmWU",
+        "imageUrl": "https://www.bing.com/th?id=ORMS.6d963aad1136c199248fbe1387ad7d31&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "KTL·AI로봇산업협회, 로봇 제품 인증체계 구축 협약",
+        "summary": "(진주=연합뉴스) 박정헌 기자 = 한국산업기술시험원 (KTL)은 한국AI·로봇산업협회 (KAR)와 로봇 제품 인증체계 구축 및 국내 로봇산업 경쟁력 강화를 위한 업무협약을 체결했다고 18일 밝혔다. 전날 서울 KTL 수서분소 로봇시험인증센터에서 열린 이번 협약식은 물류·돌봄 등 로봇 활용 분야가 다양해지면서 제품 성능과 품질을 객관적으로 검증할 필요성이 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.yna.co.kr/view/AKR20261218091800052",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.lCvfjDe2wBmmW7PpCpcNCg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "LG전자·서울대, '피지컬 AI' 맞손…로봇 기술 경쟁력 강화",
+        "summary": "로봇·피지컬 AI 중장기 산업협력 MOU 체결…공동연구센터·생활환경 실증공간 구축 추진 LG전자가 최근 서울 서초구 LG데이터팩토리에서 서울대 로보틱스연구소와 '로봇·피지컬 AI 분야의 중장기 산업협력을 위한 업무협약(MOU)'을 체결했다고 18일 밝혔다. LG전자의 로봇 개발·사업화 역량과 서울대의 원천기술 연구 역량을 결합해 피지컬 AI(인공지능) 핵심 ...",
+        "source": "머니투데이 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/news/other/lg%EC%A0%84%EC%9E%90-%EC%84%9C%EC%9A%B8%EB%8C%80-%ED%94%BC%EC%A7%80%EC%BB%AC-ai-%EB%A7%9E%EC%86%90-%EB%A1%9C%EB%B4%87-%EA%B8%B0%EC%88%A0-%EA%B2%BD%EC%9F%81%EB%A0%A5-%EA%B0%95%ED%99%94/ar-AA2jOBFp",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.sA3dsStp25ZkXx_q8-baAQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "한국AI로봇산업협회·KTL, 로봇 제품 인증체계 구축 맞손",
+        "summary": "한국AI·로봇산업협회가 한국산업기술시험원(KTL)과 손잡고 국내 로봇 제품의 시험·인증 체계 구축과 산업 경쟁력 강화에 나선다. 한국AI·로봇산업협회는 17일 KTL과 로봇 제품 인증체계 구축 및 국내 로봇산업 경쟁력 강화를 위한 업무협약(MOU)을 체결했다고 18일 밝혔다. 이번 협약은 물류와 돌봄 등 로봇 활용 분야가 빠르게 다변화되면서 제품의 성능과 ...",
+        "source": "아시아경제 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/money/topstories/%ED%95%9C%EA%B5%ADai%EB%A1%9C%EB%B4%87%EC%82%B0%EC%97%85%ED%98%91%ED%9A%8C-ktl-%EB%A1%9C%EB%B4%87-%EC%A0%9C%ED%92%88-%EC%9D%B8%EC%A6%9D%EC%B2%B4%EA%B3%84-%EA%B5%AC%EC%B6%95-%EB%A7%9E%EC%86%90/ar-AA2jOT49",
+        "imageUrl": "https://www.bing.com/th?id=ORMS.df35c16b93be09bc095322e1dcfb4bde&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "국회 문체위원장 이재정 의원실·한국인공지능콘텐츠산업협회, ‘AI 전환·콘텐츠산업’ 정책토론회 성료",
+        "summary": "생성형 인공지능이 콘텐츠의 기획, 제작, 유통 전반을 재편하는 가운데, K-콘텐츠의 글로벌 경쟁력을 유지하고 실효성 있는 진흥의 방향성을 모색하는 국회 정책토론회가 성황리에 열렸다. 국회 문화체육관광위원회 위원장 이재정 의원실(더불어민주당)이 주최하고 한국인공지능콘텐 ...",
+        "source": "디지털타임스",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.dt.co.kr/article/12101334",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.powRoaSpi7LTq26AMXf3Qg&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-18",
     "windowStart": "2026-12-16T22:00:00.000Z",
     "windowEnd": "2026-12-17T22:00:00.000Z",
@@ -578,76 +675,6 @@
         "publishedAt": "2026-12-12",
         "url": "https://www.etnews.com/20261213000062",
         "imageUrl": "https://www.bing.com/th?id=ONUT.dwV1f95NYza7uaTJNFYzwA&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-12",
-    "windowStart": "2026-12-10T22:00:00.000Z",
-    "windowEnd": "2026-12-11T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "[현장+] AI시대 사회적 위험 달라져…전문가 \"복지 정책 재설계해야\"",
-        "summary": "인공지능 (AI) 확산에 따른 노동시장 변화와 저출생·고령화, 가구 소형화 등 새로운 사회적 위험에 대응하기 위해 우리나라 사회보장체계 전반을 재설계해야 한다는 전문가들의 제언이 나왔다. 지난 20여년간 사회보험과 공공부조를 중심으로 사회보장제도가 외형적으로 성장했지만, 여전히 해소되지 않은 복지 사각지대에 새로운 사회적 위험까지 더해지고 있어서다. 특히 ...",
-        "source": "1코노미뉴스",
-        "publishedAt": "2026-12-11",
-        "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52050",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.LBvJvsN8GUlK-H_ZtdhUqw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[새 책] 인터넷 한국의 사회문화사 외",
-        "summary": "① 이번 기사에서는 인터넷 사회문화사와 슈퍼히어로 영화 비평과 민중미술사를 다룬 새 책들을 소개하였습니다. ② 또 북극해 패권 경쟁과 이스라엘의 국가주의 비판과 기관의 다양성 정책 현실을 분석한 책들도 함께 실었습니다. ③ 아울러 부동산 정책의 집값 영향과 러시아 비즈니스 문화 및 대러 교역 전략을 정리한 실용서도 안내하였습니다.",
-        "source": "한국일보",
-        "publishedAt": "2026-12-11",
-        "url": "https://www.hankookilbo.com/news/article/A2026120911340002844",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.B3kcyTyiw5DsOgY6RO_uFA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "한국재정정보원 등 15개 기관, 공공기관 디지털 협력 협의회 성과공유회 개최",
-        "summary": "한국재정정보원 등 15개 공공기관은 12월 11일 ‘공공기관 디지털 협력 협의회 성과공유회’를 개최하였다. ‘공공기관 디지털 협력 협의회’는 발전하는 디지털 환경에 선도적으로 대응하여 국민이 보다 편리한 공공 서비스를 안심하고 이용할 수 있도록, 참여 기관장들의 뜻을 함께 모아 출범하였다.",
-        "source": "kgmail",
-        "publishedAt": "2026-12-12",
-        "url": "https://www.kgmail.kr/news/articleView.html?idxno=668097",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.Cnjt6k8gwrlNrX1KuFpv7Q&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "15년간 김장 나눔 외길… 한국도요타, 서울사회공헌대전 표창",
-        "summary": "임직원이 담근 김치 취약계층에 전달 올해 350명 참여해 19.5톤 나눔 실천 2012년 주말 농부 시작으로 15년째 지속 콘야마 사장 “좋은 기업시민 역할 다할 것” (왼쪽부터) 조남범 서울특별시사회복지협의회장, 김형준 한국도요타자동차 이사가 기념 촬영을 하고 있다. 한국도요타자동차 한국도요타자동차가 지난 10일 서울 강남구 가빈아트홀에서 열린 ‘2026 ...",
-        "source": "매일경제 on MSN",
-        "publishedAt": "2026-12-11",
-        "url": "https://www.msn.com/ko-kr/news/other/15%EB%85%84%EA%B0%84-%EA%B9%80%EC%9E%A5-%EB%82%98%EB%88%94-%EC%99%B8%EA%B8%B8-%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9A%94%ED%83%80-%EC%84%9C%EC%9A%B8%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EB%8C%80%EC%A0%84-%ED%91%9C%EC%B0%BD/ar-AA2jkIh0",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.u4cSLHrXlGlXq3fgRo2AcA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "송태준 ABB 로보틱스 코리아 대표 “피지컬 AI, 산업 자동화의 새로운 패러다임 연다”",
-        "summary": "이번 발표의 핵심은 산업용 로봇에 AI를 결합해 제조현장의 인식·학습·실행 능력을 고도화하는 것이다. 기존 자동화가 사전에 프로그래밍된 동작을 반복하는 방식이었다면, 피지컬 AI는 가상환경에서 학습한 데이터를 바탕으로 다양한 작업 조건에 대응하고 실제 생산현장에서 지능적인 작업을 수행하는 방향으로 발전하고 있다. ABB 로보틱스는 이러한 기술 구현을 위해 ...",
-        "source": "전자신문",
-        "publishedAt": "2026-12-11",
-        "url": "https://www.etnews.com/20261211000097",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.67p5WEo-iuwDRWzeA26b0A&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "한국산업기술기획평가원, 2026 AI 라이프 챌린지 시상식 개최",
-        "summary": "한국산업기술기획평가원(KEIT)은 ‘2026 AI 라이프 챌린지’의 우수 성과를 공유하는 시상식을 개최했다고 11일 밝혔다. KEIT는 ‘세상을 바꾸는 AI, 모두를 위한 도전’이라는 슬로건을 바탕으로 지난 8월부터 약 100일간 챌린지를 진행했다. 산업통상부가 주최하고 KEIT가 주관했다. 챌린지는 국민들의 AI 활용도를 높이고 AI 발전을 취약계층과의 ...",
-        "source": "동아일보 on MSN",
-        "publishedAt": "2026-12-11",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EA%B8%B0%ED%9A%8D%ED%8F%89%EA%B0%80%EC%9B%90-2026-ai-%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%B1%8C%EB%A6%B0%EC%A7%80-%EC%8B%9C%EC%83%81%EC%8B%9D-%EA%B0%9C%EC%B5%9C/ar-AA2jkSOG",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.Mef2l6FnT69zZnY-oCt9cg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "산업부, 'AI 해킹·안경' 신종 기술 유출 대응 간담회…'민·관 협력 강화'",
-        "summary": "박동일 차관 \"보안은 미래 핵심 투자…선제적 보호조치 강화해야\" 산업통상부는 11일 박동일 차관 주재로 '기술 유출 신종 위협 대응 간담회'를 개최하고, 인공지능(AI)을 활용한 해킹과 AI 안경·초소형 카메라를 이용한 정보 ...",
-        "source": "뉴스1",
-        "publishedAt": "2026-12-11",
-        "url": "https://www.news1.kr/economy/idustry-trade/6384544",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.qhT6eLfyCdqpVgoONZYILA&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
