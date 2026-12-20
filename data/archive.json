@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-20",
+    "windowStart": "2026-12-18T22:00:00.000Z",
+    "windowEnd": "2026-12-19T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "[2026 핫이슈! 병무 분야] 병역자원은 줄어드는데 병역특례는 그대로인가",
+        "summary": "[굿모닝충청 윤용 시민기자]지난 10월 아시안게임 일부 선수의 부적절한 언행과 유명 연예인의 사회복무 부실 문제가 잇따라 불거지면서 병역의 공정성이 다시 쟁점으로 떠올랐다. 1973년 도입된 예술·체육요원 제도 역시 반세기가 지난 지금, 근본적인 재검토의 기로에 서 있다.국위선양과 문 ...",
+        "source": "굿모닝충청",
+        "publishedAt": "2026-12-19",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458028",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.hJrMYdRm_P3lNZohXod5JQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "산학협동재단, '2026 사회 이슈 연구과제 결과발표회' 개최",
+        "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 사진제공=산학협동재단 산학협동재단(이사장 윤진식)은 오늘(17일) 서울 양재동 엘타워 1층 토파즈홀에서 ‘2026년도 사회 이슈 문제해결 및 성과공유 연구과제 결과발표회’를 개최했다. 이번 발표회는 초고령 사회 진입과 인공지능(AI) 기술 확산에 따른 사회 구조의 변화와 주요 사회문제의 원인을 ...",
+        "source": "한국경제",
+        "publishedAt": "2026-12-17",
+        "url": "https://www.hankyung.com/article/202612176876O",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.v3TjA1FMOhwvCqgPuLpcWg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "환불 불가·딸기값 오르면 추가금…크리스마스 케이크 사전예약 조건 논란 [이슈N]",
+        "summary": "크리스마스 케이크 사전예약이 한창인 가운데 원재료 가격에 따른 추가금부터 예약 직후 환불 제한까지 시즌 상품에 적용되는 별도의 판매 조건을 두고 소비자와 판매자 간 시각이 엇갈리고 있다. 13일 사회관계망서비스(SNS)에는 크리스마스 케이크를 사전예약했다가 딸기 가격에 따라 추가금을 내야 할 수도 있다는 안내를 받았다는 사연이 올라왔다. 작성자 A씨는 정가 ...",
+        "source": "뉴시스 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/news/other/%ED%99%98%EB%B6%88-%EB%B6%88%EA%B0%80-%EB%94%B8%EA%B8%B0%EA%B0%92-%EC%98%A4%EB%A5%B4%EB%A9%B4-%EC%B6%94%EA%B0%80%EA%B8%88-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD-%EC%A1%B0%EA%B1%B4-%EB%85%BC%EB%9E%80-%EC%9D%B4%EC%8A%88n/ar-AA2jTHMY",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.YzpeRowKl1yL_7ii-9SAZw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "상담 직원 보호를 안전경영 방침에…LH주거복지정보, 임직원 400명과 선포식",
+        "summary": "LH주거복지정보가 감정노동자 보호 정책과 교육을 안전보건 경영방침에 포함했다. LH 경기남부지역본부 대강당에서 열린 ‘2026년 안전경영선포식’에는 임직원 약 400명이 참석해 올해 안전보건 관리 성과와 현장 실행과제를 공유했다.",
+        "source": "뉴스탭",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340478",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.k2h-IAVVP7D8lDpNuW_5DQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "LH주거복지정보, 안전경영선포식 개최…감정노동자 보호 강화",
+        "summary": "[서울=글로벌뉴스통신] LH주거복지정보 (대표이사 임정미)는 지난 12월 16일 LH 경기남부지역본부 대강당에서 임직원 약 400명이 참석한 가운데 ‘2026년 안전경영선포식’을 개최했다고 17일 밝혔다.",
+        "source": "글로벌뉴스통신GNA",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511915",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.AN1wG_umlhl92fSIBdnpyQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인공지능을 움직이는 기술, 기술을 움직이는 권력",
+        "summary": "예측 수단, 새로운 권력의 탄생/맥시밀리안 카시/김초원 옮김/알레/2만2000원 인공지능(AI)은 인간의 노동을 줄이고 생산성을 높여 풍요로운 사회를 가져다줄 것인가. 아니면 일자리를 빼앗고 인간의 통제를 벗어나 인류를 위협할 것인가. AI의 미래를 둘러싼 논쟁은 대체로 이 두 가지 전망 사이를 오간다. 그러나 정작 AI의 발전 방향을 결정하는 것은 누구이 ...",
+        "source": "세계일보 on MSN",
+        "publishedAt": "2026-12-19",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%84-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94-%EA%B8%B0%EC%88%A0-%EA%B8%B0%EC%88%A0%EC%9D%84-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94-%EA%B6%8C%EB%A0%A5/ar-AA2jTaHB",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.D45DEfYmPV5o6jOSTVcK0A&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "KTL, 한국AI·로봇산업협회, 로봇 제품 인증체계 고도화 ‘맞손’",
+        "summary": "국내 유일 공공 종합시험인증기관인 한국산업기술시험원(KTL)이 로봇산업계와 손을 잡고 로봇 제품 인증체계 고도화에 나선다. 복잡하고 까다로운 인증 절차를 간소화해 국내 로봇기업의 부담을 덜고, 제품 신뢰도를 높여 시장 경쟁력을 강화하기 위해서다. KTL은 한국AI·로봇산업협회(KAR)와 로봇 제품의 인증체계 구축 및 국내 로봇산업 경쟁력 강화를 위한 업무협 ...",
+        "source": "세계일보",
+        "publishedAt": "2026-12-19",
+        "url": "https://www.segye.com/newsView/20261218507189",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.0FExu5JK1aVzaw50rhafjw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "한전기술지주 직류 기반 인공지능 데이터센터 워크샵…함께 할 기업 오라",
+        "summary": "한전기술지주(대표 이종민)는 전남광주통합특별시 나주시에서 ‘직류기반 인공지능(AI) 데이터센터 기술사업화 워크샵’을 개최했다고 18일 밝혔다. 행사에는 이 부문의 관계 기업 14곳의 실무자 50여 명이 참석했다. 이들은 수전부터 서버 랙까지 직류로 전력을 공급하는 차세대 인공지능 데이터센터의 기술 실증과 사업화 협력 방안을 논의했다. 인공지능 데이터센터는 ...",
+        "source": "동아일보 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%9C%EC%A0%84%EA%B8%B0%EC%88%A0%EC%A7%80%EC%A3%BC-%EC%A7%81%EB%A5%98-%EA%B8%B0%EB%B0%98-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%9B%8C%ED%81%AC%EC%83%B5-%ED%95%A8%EA%BB%98-%ED%95%A0-%EA%B8%B0%EC%97%85-%EC%98%A4%EB%9D%BC/ar-AA2jP0zi",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.qgTxF0WEYcZJc7-s-V3VUg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "2027년 AI는 어디로? “로봇 몸 입고 이론물리학 뒤흔들 것”",
+        "summary": "곽노필의 미래창 네이처가 내다본 새해 인공지능 지형 세계적 학회 참석 연구자들 대상 조사 에이전트 해킹 확산·모델 붕괴 경고도 ...",
+        "source": "한겨레 on MSN",
+        "publishedAt": "2026-12-16",
+        "url": "https://www.msn.com/ko-kr/news/techandscience/2027%EB%85%84-ai%EB%8A%94-%EB%A1%9C%EB%B4%87-%EB%AA%B8-%EC%9E%85%EA%B3%A0-%EC%9D%B4%EB%A1%A0%EB%AC%BC%EB%A6%AC%ED%95%99-%EB%92%A4%ED%9D%94%EB%93%A4-%EA%B2%83/ar-AA2jDSNQ",
+        "imageUrl": "https://www.bing.com/th?id=ORMS.d29de504608a75063992b35ad378e629&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[사이테크+] 사이언스誌 '올해의 혁신'은 수학 바꾸는 인공지능",
+        "summary": "\"AI, 리만 가설 등 수학 난제 증명 도전…인간의 이해·검증 역할도 중요\" (서울=연합뉴스) 이주영 기자 = 과학 저널 사이언스(Science)가 한 해 동안 과학계에서 가장 주목할 만한 성과를 선정하는 '올해의 혁신'(Breakthrough of the Year)에 인공지능(AI)이 가져온 수학의 변혁이 뽑혔다.",
+        "source": "연합뉴스 on MSN",
+        "publishedAt": "2026-12-18",
+        "url": "https://www.msn.com/ko-kr/%EA%B3%BC%ED%95%99/%EC%88%98%ED%95%99/%EC%82%AC%EC%9D%B4%ED%85%8C%ED%81%AC-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%E8%AA%8C-%EC%98%AC%ED%95%B4%EC%9D%98-%ED%98%81%EC%8B%A0-%EC%9D%80-%EC%88%98%ED%95%99-%EB%B0%94%EA%BE%B8%EB%8A%94-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/ar-AA2jOwik",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.xJxrpPoo3reRESo8-6iK8A&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-19",
     "windowStart": "2026-12-17T22:00:00.000Z",
     "windowEnd": "2026-12-18T22:00:00.000Z",
@@ -578,103 +675,6 @@
         "publishedAt": "2026-12-14",
         "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635933",
         "imageUrl": "https://www.bing.com/th?id=ONUT.CVFQ5cDCvL24976yHWkfQA&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-13",
-    "windowStart": "2026-12-11T22:00:00.000Z",
-    "windowEnd": "2026-12-12T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "[새 책] 인터넷 한국의 사회문화사 외",
-        "summary": "① 이번 기사에서는 인터넷 사회문화사와 슈퍼히어로 영화 비평과 민중미술사를 다룬 새 책들을 소개하였습니다. ② 또 북극해 패권 경쟁과 이스라엘의 국가주의 비판과 기관의 다양성 정책 현실을 분석한 책들도 함께 실었습니다. ③ 아울러 부동산 정책의 집값 영향과 러시아 비즈니스 문화 및 대러 교역 전략을 정리한 실용서도 안내하였습니다.",
-        "source": "한국일보",
-        "publishedAt": "2026-12-12",
-        "url": "https://www.hankookilbo.com/news/article/A2026120911340002844",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.B3kcyTyiw5DsOgY6RO_uFA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "국제 원조 축소에 흔들리는 시민사회…사람이 떠나고 현장이 비어간다 [글로벌 이슈]",
-        "summary": "주요 공여국 원조 축소에 시민사회단체 인력 감축·사업 중단 잇따라현장 전문성 손실에 취약계층 지원·정책 감시 위축 우려 공적개발원조(ODA) 축소가 이어지면서 세계 각국의 시민사회단체가 인력을 줄이거나 운영을 중단하고 있다. 사업 축소를 넘어 조직 자체를 유지하기 어려운 ...",
-        "source": "futurechosun",
-        "publishedAt": "2026-12-07",
-        "url": "https://futurechosun.com/archives/168994",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.jZOseGZDjrirEVbCYv8BMA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "카톡은 안 읽으면서 인스타 '초록불'…연애 갈등 부르는 SNS 흔적[이슈N]",
-        "summary": "답장 기다리다 목격한 SNS 활동 흔적…말하자니 쪼잔하고 참자니 화나 \"내 마음과 다른가\" 고민 깊어지는 연인들…적정 연락 거리 놓고 공방 [서울=뉴시스] 카카오톡 등 연락에는 답장을 하지 않으면서 사회관계망서비스(SNS)는 활동 중인 것에 대해 여러 의견이 나왔다. (사진=유토이미지) [서울=뉴시스]전민영 인턴 기자 = 사회관계망서비스(SNS) 활동 흔적 ...",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-12-06",
-        "url": "https://www.fnnews.com/news/202612060702204555",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.3TUveevJgqrrvC8IpM4Bvg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[이슈] 예산국회 끝낸 민주당, 조희대 탄핵 잰걸음…법조계와 강대강 대치",
-        "summary": "[시사포커스 / 강민 기자] 더불어민주당이 국회 예산안 처리를 마치고 조희대 대법원장 탄핵 일정을 구체화했다. 전국법관대표회의에 이어 일선 법원 판사들도 탄핵 추진에 대한 대응 논의에 나선 가운데, 전직 검사장들은 이른바 '조작기소 특검법'의 위헌성을 주장하며 법적 대응에 나섰다. 정부·여당과 법조계 간 대립이 심화하는 양상이다.◆ 민주당, 조희대에 내란 ...",
-        "source": "시사포커스",
-        "publishedAt": "2026-12-05",
-        "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=368422",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.N8vVtItZDxkFWbu8wLkydw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "\"다 합의하고 만나자마자 1만원 깎아달라니\"…중고거래 '현장 네고' 논란[이슈N]",
-        "summary": "[서울=뉴시스]장인혜 인턴 기자 = 중고 거래 직거래 과정에서 사전에 합의한 가격을 현장에서 깎아달라고 요구하는 이른바 '현장 네고'를 두고 판매자와 구매자 간 의견이 엇갈리고 있다. 최근 온라인 커뮤니티에서는 중고 거래 시 '네고 불가'를 명시했음에도 구매 희망자들이 무리한 가격 인하를 요구해 난처했다는 토로가 이어졌다. 한 판매자는 이동 거리가 멀다는 ...",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-12-09",
-        "url": "https://www.fnnews.com/news/202612090700583598",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.HnV4zj2CYP2w7UifRkLZKA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "'대한민국 인공지능(AI) 산업 핵심 거점'으로 도약하는 광주특별시",
-        "summary": "【파이낸셜뉴스 전남광주=황태종 기자】전남광주통합특별시(광주특별시)가 반도체 생산, 인공지능(AI) 데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설 등 이른바 'AI 풀 패키지 산업 생태계'을 모두 갖춰가며 '대한민국 인공지능(AI) 산업의 핵심 거점'으로 도약하고 있다. 13일 광주특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨 ...",
-        "source": "파이낸셜뉴스 on MSN",
-        "publishedAt": "2026-12-13",
-        "url": "https://www.msn.com/ko-kr/news/other/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5ai-%EC%82%B0%EC%97%85-%ED%95%B5%EC%8B%AC-%EA%B1%B0%EC%A0%90%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%95%BD%ED%95%98%EB%8A%94-%EA%B4%91%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%8B%9C/ar-AA2jqplb",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.9iR-X3dALUTGB4grYOmzBA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "경남교육청, 인공지능 기반 정보교육 모델 도입…생활 문제 해결 역량 강화",
-        "summary": "[창원=뉴스핌] 남경문 기자 = 생활 속 문제를 발견하고 인공지능과 컴퓨팅으로 해법을 설계하는 경남형 정보교육이 학교 현장에 도입된다. 경남도교육청은 11일부터 12일까지 이틀간 사천인재니움에서 초·중·고 정보교육 담당 교사 69명을 대상으로 '경남형 정보교육 수업 모형 활용 수업 역량 강화 연수'를 운영했다고 밝혔다.",
-        "source": "뉴스핌 on MSN",
-        "publishedAt": "2026-12-12",
-        "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%BD%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B8%B0%EB%B0%98-%EC%A0%95%EB%B3%B4%EA%B5%90%EC%9C%A1-%EB%AA%A8%EB%8D%B8-%EB%8F%84%EC%9E%85-%EC%83%9D%ED%99%9C-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EC%97%AD%EB%9F%89-%EA%B0%95%ED%99%94/ar-AA2jnVOF",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.7xO1qQc1JhzBE93IpY9LkQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[이슈&경제] AI 파도에 가라앉지 않으려면 동기화하고 사고하라",
-        "summary": "인공지능(AI) 기술의 진화 속도가 혁명적이다. 단순 질문에 답하던 제1세대 채팅 AI, 복잡한 논리를 해결하던 제2세대 추론 AI, 스스로 목표를 세우고 도구를 다루며 업무를 완수하는 제3세대 에이전트 AI를 거쳐 새로운 발상과 과학·산업적 발견을 견인하는 제4세대 ...",
-        "source": "경기일보",
-        "publishedAt": "2026-12-13",
-        "url": "https://www.kyeonggi.com/article/20261213580091",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.KHK6joCImBQUmSyT0uQ0WA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
-        "summary": "(전남광주=연합뉴스) 박철홍 기자 = 전남광주통합특별시는 13일 보도자료를 통해 \"호남권 반도체 클러스터와 국가 인공지능 (AI) 연산 인프라, 첨단 냉각·공조장비 생산시설을 연계해 AI 산업 핵심 거점으로 육성하겠다\"는 구상을 밝혔다.",
-        "source": "연합뉴스",
-        "publishedAt": "2026-12-12",
-        "url": "https://www.yna.co.kr/view/AKR20261213029000054",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.WbJxZlxo02TvA8KMdqlHuA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, '대한민국 AI산업 핵심 거점' 도약",
-        "summary": "전남광주가 반도체 생산과 인공지능(AI)데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설을 한 권역에 집적하면서 '대한민국 AI 산업의 핵심 거점'으로 도약하고 있다. 13일 전남광주통합특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨단 국가산업단지' 조성이 추진되고 있다. 광주 첨단3지구에는 '국가 AI데이터센터'가 운영 중이며, ...",
-        "source": "전자신문",
-        "publishedAt": "2026-12-12",
-        "url": "https://www.etnews.com/20261213000062",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.dwV1f95NYza7uaTJNFYzwA&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
