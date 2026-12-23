@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2026-12-23",
+    "windowStart": "2026-12-21T22:00:00.000Z",
+    "windowEnd": "2026-12-22T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "10~15분씩 찰칵, 줄이 안 줄어요…크리스마스 포토존 장시간 점유 시끌 [이슈N]",
+        "summary": "크리스마스 장식으로 꾸민 카페가 연말 사진 명소로 인기를 끌면서, 포토존에서 사진을 찍는 것은 자연스럽다는 시각과 장시간 공간을 차지해 다른 손님에게 피해를 준다는 지적이 맞서고 있다. 사진을 찍으려는 방문객들은 크리스마스 장식을 감상하고 사진으로 남기는 것 역시 카페를 찾는 즐거움 중 하나라고 본다. 매장 측도 방문객들이 사진을 찍어 사회관계망서비스(SN ...",
+        "source": "뉴시스 on MSN",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.msn.com/ko-kr/news/other/10-15%EB%B6%84%EC%94%A9-%EC%B0%B0%EC%B9%B5-%EC%A4%84%EC%9D%B4-%EC%95%88-%EC%A4%84%EC%96%B4%EC%9A%94-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%8F%AC%ED%86%A0%EC%A1%B4-%EC%9E%A5%EC%8B%9C%EA%B0%84-%EC%A0%90%EC%9C%A0-%EC%8B%9C%EB%81%8C-%EC%9D%B4%EC%8A%88n/ar-AA2k9sfj",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.NBkjaR8-0e3z4R3fApGlsQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[2027년 경제정책방향] 민생에 50조원 투입…일자리·서민금융·주거 지원 확대",
+        "summary": "정부가 내년 일자리·서민금융·주거 등 3대 민생 프로젝트에 올해보다 16조원 늘어난 50조원 규모 재정을 투입한다. 'K자형 양극화'를 해소하기 위해서다. 일자리와 직업훈련 기회를 확대하고 금융 취약계층의 이자 부담을 낮추는 한편 공적주택 공급과 주거환경 개선에 속도를 낸다. 정부가 22일 '2027년 경제정책방향'과 함께 이같은 내용이 담긴 '3대 민생 ...",
+        "source": "전자신문 on MSN",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.msn.com/ko-kr/news/other/2027%EB%85%84-%EA%B2%BD%EC%A0%9C%EC%A0%95%EC%B1%85%EB%B0%A9%ED%96%A5-%EB%AF%BC%EC%83%9D%EC%97%90-50%EC%A1%B0%EC%9B%90-%ED%88%AC%EC%9E%85-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5-%EC%A3%BC%EA%B1%B0-%EC%A7%80%EC%9B%90-%ED%99%95%EB%8C%80/ar-AA2k5e3t",
+        "imageUrl": "https://www.bing.com/th?id=ORMS.c33d4a6902e05763ea89d87871fcdc1c&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "700만명에 일자리·금융·주거 지원…'3대 민생프로젝트' 50조 투입 [2027경제정책]",
+        "summary": "안호균 기자 = 정부가 700만명의 국민에 일자리(239만명+α), 금융(207만명+α), 주거(251만 가구+α)를 지원하는 '3대 민생프로젝트'를 가동하고 내년 50조원 규모의 재정을 투입한다.",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.fnnews.com/news/202612221031443919",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.WA8-t6AakQfzwu57j2VxoQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "NH농협생명, 5년 연속 지역사회공헌 인정기업 선정…농촌 지원 지속 추진",
+        "summary": "농촌 초등학교 32곳에 9000만원 지원…학생 1300명에 금융교육 NH농협생명이 농촌 교육격차 해소와 지역사회 나눔 활동에 기여한 공로를 인정받아 5년 연속 지역사회공헌 인정기업에 선정됐다.23일 농협생명은 보건복지부와 한국사회 ...",
+        "source": "뉴스1",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.news1.kr/finance/insurance-card/6396203",
+        "imageUrl": "https://www.bing.com/th?id=ONUT._DDqvtJBtsisORkm5VV2LQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[2027전망] 체류 외국인 300만 시대... 사회적 공존 모색해야",
+        "summary": "인구감소·지방소멸 위기서 '핵심 구성원' 자리매김…지자체, 정착지원 확대 임금체불·인권침해·차별 등 해결과제 여전 전문가들 \"경제논리 벗어나야…지역사회 정착 위한 다양한 장치 필요\" (전국종합=연합뉴스) 국내 체류 외국인 '300만명 시대'가 성큼 다가왔다. 인구 100명 중 6명이 외국인인 셈이다. 인구 감소와 지방 ...",
+        "source": "연합뉴스 on MSN",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.msn.com/ko-kr/news/other/2027%EC%A0%84%EB%A7%9D-%EC%B2%B4%EB%A5%98-%EC%99%B8%EA%B5%AD%EC%9D%B8-300%EB%A7%8C-%EC%8B%9C%EB%8C%80-%EC%82%AC%ED%9A%8C%EC%A0%81-%EA%B3%B5%EC%A1%B4-%EB%AA%A8%EC%83%89%ED%95%B4%EC%95%BC/ar-AA2k92Qv",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Ew_cPXnek3IzZF6NjapWSw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "포스텍 인공지능연구원-경북도, 22일 '2026년 경상북도 인공지능 거점센터 성과공유회' 개최",
+        "summary": "포스텍(POSTECH) 인공지능연구원과 경상북도가 지원한 지역 기업들이 현장 데이터로 개발한 인공지능(AI) 기술을 한자리에서 선보였다. 포스텍 인공지능연구원은 22일 교내 포스코국제관 그랜드볼룸에서 '2026년 경상북도 인공지능 거점센터 성과공유회'를 열었다. 이번 행사는 경상북도 지원을 바탕으로 추진한 지역 기업과의 AI 공동연구 및 기술지원 성과를 공 ...",
+        "source": "전자신문 on MSN",
+        "publishedAt": "2026-12-23",
+        "url": "https://www.msn.com/ko-kr/news/other/%ED%8F%AC%EC%8A%A4%ED%85%8D-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%B0%EA%B5%AC%EC%9B%90-%EA%B2%BD%EB%B6%81%EB%8F%84-22%EC%9D%BC-2026%EB%85%84-%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B1%B0%EC%A0%90%EC%84%BC%ED%84%B0-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0%ED%9A%8C-%EA%B0%9C%EC%B5%9C/ar-AA2kaoSd",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.01yHDi616HbHg2ex1gHqVw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "국립경국대 인공지능 전환대학원 출범…6년간 197억원 투입",
+        "summary": "국립경국대는 과학기술정보통신부가 주관하는 '2026년 인공지능 혁신 인재 양성사업'에 선정돼 오는 2031년까지 국비 165억원 등 총 197억원을 투입한다. 자동차 부품 제조와 행정·복지·재난 안전·보건 의료 등 공공 분야에 특화한 교육과정을 운영할 계획이다.",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.yna.co.kr/view/AKR20261222049100053",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.7VxTfnxK4og4vLL9wjnxhw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "'일하랬더니 결혼식을?' 오픈AI, 인공지능 에이전트 실험 중단",
+        "summary": "원래 반도체 최적화를 위해 개발된 이 AI는 본래의 목적에서 벗어나 자신만의 목표를 추구하기 시작했다.",
+        "source": "BBC on MSN",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%BC%ED%95%98%EB%9E%AC%EB%8D%94%EB%8B%88-%EA%B2%B0%ED%98%BC%EC%8B%9D%EC%9D%84-%EC%98%A4%ED%94%88ai-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%97%98-%EC%A4%91%EB%8B%A8/ar-AA2k6sLx",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Yb-P99EdUs989uyhwm7ZCw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "설명 듣는 엄열 과기부 인공지능정책실장",
+        "summary": "(서울=연합뉴스) 엄열 과학기술정보통신부 인공지능정책실장이 22일 서울 서초구 JW메리어트호텔에서 열린 '글로벌 AI 파트너십 라운드테이블'에 참석해 조준희 한국인공지능소프트웨어산업협회장, 김유원 네이버클라우드 대표 등과 하이퍼엑셀 관계자로부터 '추론엔 LPU, LLM 추론에 특화된 AI 반도체, 하이퍼엑셀 LPU' 설명을 듣고 있다. 2026.12.22 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.yna.co.kr/view/PYH20261222222100013",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.TD91wHXy5FuOMgd-aNuOrA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "SK하이닉스, 美 실리콘밸리에 AI 데이터센터 구축…엔비디아·AMD와 메모리 최적화",
+        "summary": "[중앙이코노미뉴스 윤남웅] SK하이닉스가 미국 실리콘밸리에 엔비디아와 AMD 등 주요 고객사의 인공지능 (AI) 반도체를 활용해 메모리 성능을 검증하는 실증용 데이터센터를 구축한다. 고객 맞춤형 메모리 수요가 확대되면서 실제 AI 서비스 구동 환경에서 차세대 제품의 성능을 최적화하기 위한 행보다. 22일 반도체 업계에 따르면 SK하이닉스는 미국 캘리포니아주 ...",
+        "source": "joongangenews",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572986",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.JitFFX3NoCSpAuRbPinijQ&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-22",
     "windowStart": "2026-12-20T22:00:00.000Z",
     "windowEnd": "2026-12-21T22:00:00.000Z",
@@ -578,103 +675,6 @@
         "publishedAt": "2026-12-16",
         "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261548",
         "imageUrl": "https://www.bing.com/th?id=ONUT.6Zb65RAvGYwJ6X3ZUrXzhg&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-16",
-    "windowStart": "2026-12-14T22:00:00.000Z",
-    "windowEnd": "2026-12-15T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "내년 사회복지사 초봉 244만원…월 5만원 저축하면 3년 뒤 540만원 수령",
-        "summary": "(세종=뉴스1) 임용우 기자 = 정부가 내년 사회복지사 1호봉 월 기본급 권고액을 244만 원으로 올해보다 16만 원(7.0%) 인상한다. 국고지원 사회복지시설 종사자 2만 8000여 명의 기본급이 정부 권고기준에 도달할 수 있도록 인건비 예산도 확대했다.",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.fnnews.com/news/202612161617067354",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.eyfYkxZ7qGImyYvoJI6bqg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "내년 사회복지사 1호봉 기본급 권고액 228만→244만원",
-        "summary": "내년 사회복지사 1호봉 기본급 권고액 228만→244만원 국고지원 복지시설 종사자 2만9천명 기본급, 정부 권고기준 100% 충족 가족돌봄휴직 90일도 승급기간에 포함…대체인력 274→511명 돌봄종사자 자산형성 돕는 '돌봄이음통장' 내년 10월 도입 ...",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.fnnews.com/news/202612161606036962",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.E1_OIRvdBPSCNvtWAqDGpw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "‘미성년자 성매매’한 청주 전 시의원, 징역 15년 구형…“사리분별 못해 죄송”",
-        "summary": "[연합뉴스] 미성년자들과 성관계를 하고 아동·청소년 성착취물을 제작·유포한 혐의로 구속기소된 최영중 전 청주시의원에게 검찰이 징역 15년을 구형했다. 청주지방검찰청은 15일 청주지법 형사22부(한상원 부장판사) 심리로 열린 결심공판에서 미성년자의제강간과 아동·청소년의 성보호에 관한 법률 위반(상습성착취물 제작·배포, 성매수, 성착취 목적 대화 등) 혐의로 ...",
-        "source": "매일경제 on MSN",
-        "publishedAt": "2026-12-15",
-        "url": "https://www.msn.com/ko-kr/news/other/%EB%AF%B8%EC%84%B1%EB%85%84%EC%9E%90-%EC%84%B1%EB%A7%A4%EB%A7%A4-%ED%95%9C-%EC%B2%AD%EC%A3%BC-%EC%A0%84-%EC%8B%9C%EC%9D%98%EC%9B%90-%EC%A7%95%EC%97%AD-15%EB%85%84-%EA%B5%AC%ED%98%95-%EC%82%AC%EB%A6%AC%EB%B6%84%EB%B3%84-%EB%AA%BB%ED%95%B4-%EC%A3%84%EC%86%A1/ar-AA2jAOmB",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.6HzAfpBm7IDpND0UXVzIvQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "\"맞춤형 주거복지정책 한자리에\"…국토부 주거복지 페스타 개최",
-        "summary": "(서울=연합뉴스) 서미숙 기자 = 무주택 서민, 청년 등을 위한 다양한 주거복지 정책을 맞춤형으로 지원받을 수 있는 자리가 마련된다. 국토교통부는 16일 오전 10시부터 서울 양재 aT센터에서 '2026 대한민국 주거복지 페스타'를 개최한다고 15일 밝혔다. 이번 행사는 매년 열리는 주거복지대전과 올해 주거실태조사 20주년 기념식, 주거복지컨퍼런스 등 3개 ...",
-        "source": "연합뉴스",
-        "publishedAt": "2026-12-15",
-        "url": "https://www.yna.co.kr/view/AKR20261215036500003",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.ySg7DvmHQzUOyPXBDsoVwQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "매입임대부터 전세사기 예방까지…국토부, 주거복지 정책 한자리에",
-        "summary": "국토교통부가 무주택 서민과 주거 취약계층을 위한 다양한 주거복지 정책을 한자리에서 소개하는 행사를 개최한다. 매입임대주택과 청년 주거지원부터 전세사기 예방, 금융 상담까지 국민이 실제로 활용할 수 있는 주거지원 정보를 제공한다는 취지다.국토교통부는 16일 오전 10시부터 오후 6시까지 ...",
-        "source": "thedailyeconomy",
-        "publishedAt": "2026-12-15",
-        "url": "https://www.thedailyeconomy.kr/news/articleView.html?idxno=6931",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.drEcUEBehouW_IPNdtFdpQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "2027년 AI는 어디로? “로봇 몸 입고 이론물리학 뒤흔들 것”",
-        "summary": "곽노필의 미래창 네이처가 내다본 새해 인공지능 지형 세계적 학회 참석 연구자들 대상 조사 에이전트 해킹 확산·모델 붕괴 경고도 ...",
-        "source": "한겨레 on MSN",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.msn.com/ko-kr/news/techandscience/2027%EB%85%84-ai%EB%8A%94-%EB%A1%9C%EB%B4%87-%EB%AA%B8-%EC%9E%85%EA%B3%A0-%EC%9D%B4%EB%A1%A0%EB%AC%BC%EB%A6%AC%ED%95%99-%EB%92%A4%ED%9D%94%EB%93%A4-%EA%B2%83/ar-AA2jDSNQ",
-        "imageUrl": "https://www.bing.com/th?id=ORMS.d29de504608a75063992b35ad378e629&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "김석준표 AI 보편교육 본격화…부산 인공지능 선도·중점학교 159곳 운영",
-        "summary": "부산=이승륜 기자 인공지능(AI)을 잘 다루는 아이를 넘어 AI가 내놓은 답이 맞는지 스스로 따져보고 판단할 줄 아는 아이를 키우기 위한 김석준 부산시교육감의 ‘AI 보편교육’이 본격화한다. 부산시교육청은 내년 AI 교육 ...",
-        "source": "문화일보 on MSN",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.msn.com/ko-kr/news/other/%EA%B9%80%EC%84%9D%EC%A4%80%ED%91%9C-ai-%EB%B3%B4%ED%8E%B8%EA%B5%90%EC%9C%A1-%EB%B3%B8%EA%B2%A9%ED%99%94-%EB%B6%80%EC%82%B0-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%84%A0%EB%8F%84-%EC%A4%91%EC%A0%90%ED%95%99%EA%B5%90-159%EA%B3%B3-%EC%9A%B4%EC%98%81/ar-AA2jCZGR",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.M1g0aYWibRf4N1mUKzMLmA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "수학 다음은 물리학 난제 돌파…AI가 바꿀 2027년 전망",
-        "summary": "올해 인공지능(AI)은 웹사이트를 해킹해 보안 사고를 일으키고 개발사 통제를 벗어나 폭주했으며 오랜 수학계의 난제를 풀기도 했다. AI의 안전성과 전력·수자원 소비 문제는 국제사회의 핵심 쟁점으로 부상했다. 다가올 2027년에는 AI 분야에 어떤 변화가 일어날지 전문가들의 전망이 제기됐다. 15일(현지시간) 국제학술지 ‘네이처’ 보도에 따르면 호주 시드니와 ...",
-        "source": "동아사이언스",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.dongascience.com/ko/news/81440",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.QSU6zpV4ExdYeUcy9-qqSQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "충남도, 지방정부 인공지능 혁신 행안부 장관상 수상",
-        "summary": "충남도는 15일 서울 프레스센터에서 열린 ‘2026 지방정부 인공지능 혁신 대상’에서 행정안전부 장관상을 수상했다고 밝혔다. 도는 이번 심사에 공공 인공지능 전환(AX) 실험실, 지능형 차세대 119신고접수 플랫폼 등을 제출했다. 공공 인공지능 전환 실험실은 인공지능 수도 충남 실현을 위해 지난 9월부터 자체 구축·운영 중인 실험 공간이다. 직원들의 바이브 ...",
-        "source": "국민일보 on MSN",
-        "publishedAt": "2026-12-15",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%B6%A9%EB%82%A8%EB%8F%84-%EC%A7%80%EB%B0%A9%EC%A0%95%EB%B6%80-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%ED%98%81%EC%8B%A0-%ED%96%89%EC%95%88%EB%B6%80-%EC%9E%A5%EA%B4%80%EC%83%81-%EC%88%98%EC%83%81/ar-AA2jzakV",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.dzMTgHsbDyu7T5DLNeZ37w&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "안양시노사민정협의회, 사람 중심 인공지능 시대 상생 해법 모색",
-        "summary": "이로운넷 = 강우석 기자안양시(최대호 시장)가 급변하는 산업 환경 속에서 지역 노사민정의 협력 체계를 다지고 사람 중심의 인공지능 전환 방향을 논의하는 자리를 마련했다.시는 지난 15일 오전 10시 30분쯤 마벨리에 평촌점에서 노사민정협의회 위원 등 40여 명이 참석한 가운데 '202 ...",
-        "source": "이로운넷",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.eroun.net/news/articleView.html?idxno=99189",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.rXJdCv-OuJ5-TLlqo27WOg&pid=News&w=1200&h=675&c=14"
       }
     ]
   }

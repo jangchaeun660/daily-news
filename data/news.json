@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-22",
-  "windowStart": "2026-12-20T22:00:00.000Z",
-  "windowEnd": "2026-12-21T22:00:00.000Z",
+  "updatedAt": "2026-12-23",
+  "windowStart": "2026-12-21T22:00:00.000Z",
+  "windowEnd": "2026-12-22T22:00:00.000Z",
   "articles": [
+    {
+      "category": "society",
+      "title": "10~15분씩 찰칵, 줄이 안 줄어요…크리스마스 포토존 장시간 점유 시끌 [이슈N]",
+      "summary": "크리스마스 장식으로 꾸민 카페가 연말 사진 명소로 인기를 끌면서, 포토존에서 사진을 찍는 것은 자연스럽다는 시각과 장시간 공간을 차지해 다른 손님에게 피해를 준다는 지적이 맞서고 있다. 사진을 찍으려는 방문객들은 크리스마스 장식을 감상하고 사진으로 남기는 것 역시 카페를 찾는 즐거움 중 하나라고 본다. 매장 측도 방문객들이 사진을 찍어 사회관계망서비스(SN ...",
+      "source": "뉴시스 on MSN",
+      "publishedAt": "2026-12-22",
+      "url": "https://www.msn.com/ko-kr/news/other/10-15%EB%B6%84%EC%94%A9-%EC%B0%B0%EC%B9%B5-%EC%A4%84%EC%9D%B4-%EC%95%88-%EC%A4%84%EC%96%B4%EC%9A%94-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%ED%8F%AC%ED%86%A0%EC%A1%B4-%EC%9E%A5%EC%8B%9C%EA%B0%84-%EC%A0%90%EC%9C%A0-%EC%8B%9C%EB%81%8C-%EC%9D%B4%EC%8A%88n/ar-AA2k9sfj",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.NBkjaR8-0e3z4R3fApGlsQ&pid=News&w=1200&h=675&c=14"
+    },
     {
       "category": "society",
       "title": "[2027년 경제정책방향] 민생에 50조원 투입…일자리·서민금융·주거 지원 확대",
@@ -10,88 +19,79 @@
       "source": "전자신문 on MSN",
       "publishedAt": "2026-12-22",
       "url": "https://www.msn.com/ko-kr/news/other/2027%EB%85%84-%EA%B2%BD%EC%A0%9C%EC%A0%95%EC%B1%85%EB%B0%A9%ED%96%A5-%EB%AF%BC%EC%83%9D%EC%97%90-50%EC%A1%B0%EC%9B%90-%ED%88%AC%EC%9E%85-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5-%EC%A3%BC%EA%B1%B0-%EC%A7%80%EC%9B%90-%ED%99%95%EB%8C%80/ar-AA2k5e3t",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.FMkrILk0N3xJvqyEWWj-HA&pid=News&w=1200&h=675&c=14"
+      "imageUrl": "https://www.bing.com/th?id=ORMS.c33d4a6902e05763ea89d87871fcdc1c&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "[2027 경제정책방향] 민생에 50조 투입…일자리·금융·주거 3대 사다리 복원될까",
-      "summary": "정부가 내년 일자리·서민금융·주거 등 3대 민생 프로젝트에 올해보다 16조원 늘어난 50조원 규모의 재정을 투입한다. 반도체 중심의 경제성장에도 고용과 소득 개선이 더딘 가운데 취약계층의 노동시장 참여 기회를 늘리고 금융·주거 부담을 덜어 계층 이동의 사다리를 복원한다 ...",
-      "source": "아주경제 on MSN",
+      "title": "700만명에 일자리·금융·주거 지원…'3대 민생프로젝트' 50조 투입 [2027경제정책]",
+      "summary": "안호균 기자 = 정부가 700만명의 국민에 일자리(239만명+α), 금융(207만명+α), 주거(251만 가구+α)를 지원하는 '3대 민생프로젝트'를 가동하고 내년 50조원 규모의 재정을 투입한다.",
+      "source": "파이낸셜뉴스",
       "publishedAt": "2026-12-22",
-      "url": "https://www.msn.com/ko-kr/news/other/2027-%EA%B2%BD%EC%A0%9C%EC%A0%95%EC%B1%85%EB%B0%A9%ED%96%A5-%EB%AF%BC%EC%83%9D%EC%97%90-50%EC%A1%B0-%ED%88%AC%EC%9E%85-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EA%B8%88%EC%9C%B5-%EC%A3%BC%EA%B1%B0-3%EB%8C%80-%EC%82%AC%EB%8B%A4%EB%A6%AC-%EB%B3%B5%EC%9B%90%EB%90%A0%EA%B9%8C/ar-AA2k5nlg",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.G9QkRafnjbdXlB0cCtLkIg&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.fnnews.com/news/202612221031443919",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.WA8-t6AakQfzwu57j2VxoQ&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
-      "title": "작년 기업 사회공헌 지출 4조2천억원…10곳 중 9곳 늘려",
-      "summary": "기업 75% \"지역사회 위기 심각\"…청년 교육·일자리 지원 관심 (서울=연합뉴스) 김윤구 기자 = 국내 주요 기업의 지난해 사회공헌 지출이 4조2천억원에 육박한 것으로 나타났다. 한국경제인협회와 산업통상부는 매출액 상위 1천대 기업을 조사한 '2026 K-사회적가치 보고서'를 발간했다고 22일 밝혔다. 조사 대상 ...",
+      "title": "NH농협생명, 5년 연속 지역사회공헌 인정기업 선정…농촌 지원 지속 추진",
+      "summary": "농촌 초등학교 32곳에 9000만원 지원…학생 1300명에 금융교육 NH농협생명이 농촌 교육격차 해소와 지역사회 나눔 활동에 기여한 공로를 인정받아 5년 연속 지역사회공헌 인정기업에 선정됐다.23일 농협생명은 보건복지부와 한국사회 ...",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-22",
+      "url": "https://www.news1.kr/finance/insurance-card/6396203",
+      "imageUrl": "https://www.bing.com/th?id=ONUT._DDqvtJBtsisORkm5VV2LQ&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[2027전망] 체류 외국인 300만 시대... 사회적 공존 모색해야",
+      "summary": "인구감소·지방소멸 위기서 '핵심 구성원' 자리매김…지자체, 정착지원 확대 임금체불·인권침해·차별 등 해결과제 여전 전문가들 \"경제논리 벗어나야…지역사회 정착 위한 다양한 장치 필요\" (전국종합=연합뉴스) 국내 체류 외국인 '300만명 시대'가 성큼 다가왔다. 인구 100명 중 6명이 외국인인 셈이다. 인구 감소와 지방 ...",
       "source": "연합뉴스 on MSN",
       "publishedAt": "2026-12-22",
-      "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%9E%91%EB%85%84-%EA%B8%B0%EC%97%85-%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C-%EC%A7%80%EC%B6%9C-4%EC%A1%B02%EC%B2%9C%EC%96%B5%EC%9B%90-10%EA%B3%B3-%EC%A4%91-9%EA%B3%B3-%EB%8A%98%EB%A0%A4/ar-AA2k53Mt",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.EOCiYRhT7cJrIDM5TlYXUA&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.msn.com/ko-kr/news/other/2027%EC%A0%84%EB%A7%9D-%EC%B2%B4%EB%A5%98-%EC%99%B8%EA%B5%AD%EC%9D%B8-300%EB%A7%8C-%EC%8B%9C%EB%8C%80-%EC%82%AC%ED%9A%8C%EC%A0%81-%EA%B3%B5%EC%A1%B4-%EB%AA%A8%EC%83%89%ED%95%B4%EC%95%BC/ar-AA2k92Qv",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.Ew_cPXnek3IzZF6NjapWSw&pid=News&w=1200&h=675&c=14"
     },
     {
-      "category": "society",
-      "title": "인문사회 '새내기 박사'에 4000만 원…이공계 비전임 연구비 3배로",
-      "summary": "교육부, 내년 학술연구에 1조 1584억 투입…올해보다 8.1%↑대학원생 연구장려금 확대…정부 지원 학술서 서점 판매 추진 (서울=뉴스1) 김재현 기자 = 내년부터 인문사회 분야에서 박사학위를 딴 지 3년 이내인 청년 연구자 100명이 2년간 4000만 원씩 연구비를 받는다. 학위 취득 직후에도 곧바로 연구를 이어갈 수 ...",
-      "source": "뉴스1 on MSN",
-      "publishedAt": "2026-12-22",
-      "url": "https://www.msn.com/ko-kr/news/politics/%EC%9D%B8%EB%AC%B8%EC%82%AC%ED%9A%8C-%EC%83%88%EB%82%B4%EA%B8%B0-%EB%B0%95%EC%82%AC%EC%97%90-4000%EB%A7%8C-%EC%9B%90-%EC%9D%B4%EA%B3%B5%EA%B3%84-%EB%B9%84%EC%A0%84%EC%9E%84-%EC%97%B0%EA%B5%AC%EB%B9%84-3%EB%B0%B0%EB%A1%9C/ar-AA2k5jl7",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.QFLmnJ14vGufmIINmwsjlA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "한국에자이, 초고령사회 대응 디지털 헬스케어 협력 모색",
-      "summary": "문지희 한국에자이 전무는 \"이번 심포지엄은 디지털 헬스케어 기술을 실제 환자에게 제공할 수 있는 가치로 연결하기 위한 협력 방안을 논의하는 자리였다\"며 \"앞으로도 예방·조기선별·진단·치료·지속관리를 연결하는 헬스케어 생태계 구축을 위해 다양한 파트너와 협력을 확대하겠다\"고 말했다.",
-      "source": "뉴스1",
-      "publishedAt": "2026-12-21",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6393244",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.rKTLIgwuSvqyFJVMiall1g&pid=News&w=1200&h=675&c=14"
+      "category": "ai",
+      "title": "포스텍 인공지능연구원-경북도, 22일 '2026년 경상북도 인공지능 거점센터 성과공유회' 개최",
+      "summary": "포스텍(POSTECH) 인공지능연구원과 경상북도가 지원한 지역 기업들이 현장 데이터로 개발한 인공지능(AI) 기술을 한자리에서 선보였다. 포스텍 인공지능연구원은 22일 교내 포스코국제관 그랜드볼룸에서 '2026년 경상북도 인공지능 거점센터 성과공유회'를 열었다. 이번 행사는 경상북도 지원을 바탕으로 추진한 지역 기업과의 AI 공동연구 및 기술지원 성과를 공 ...",
+      "source": "전자신문 on MSN",
+      "publishedAt": "2026-12-23",
+      "url": "https://www.msn.com/ko-kr/news/other/%ED%8F%AC%EC%8A%A4%ED%85%8D-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%97%B0%EA%B5%AC%EC%9B%90-%EA%B2%BD%EB%B6%81%EB%8F%84-22%EC%9D%BC-2026%EB%85%84-%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EA%B1%B0%EC%A0%90%EC%84%BC%ED%84%B0-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0%ED%9A%8C-%EA%B0%9C%EC%B5%9C/ar-AA2kaoSd",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.01yHDi616HbHg2ex1gHqVw&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
       "title": "국립경국대 인공지능 전환대학원 출범…6년간 197억원 투입",
       "summary": "국립경국대는 과학기술정보통신부가 주관하는 '2026년 인공지능 혁신 인재 양성사업'에 선정돼 오는 2031년까지 국비 165억원 등 총 197억원을 투입한다. 자동차 부품 제조와 행정·복지·재난 안전·보건 의료 등 공공 분야에 특화한 교육과정을 운영할 계획이다.",
       "source": "연합뉴스",
-      "publishedAt": "2026-12-21",
+      "publishedAt": "2026-12-22",
       "url": "https://www.yna.co.kr/view/AKR20261222049100053",
       "imageUrl": "https://www.bing.com/th?id=ONUT.7VxTfnxK4og4vLL9wjnxhw&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "용인시, 노인보호구역 10곳에 인공지능(AI) 기반 지능형 교통안전 시스템 설치",
-      "summary": "이상일, “교통약자 안심하고 이동할 수 있는 ‘안전도시 용인시’ 조성할 것”용인특례시는 노인보호구역 10곳에 도비 3억 5,000만원과 시비 3억 5,000만원 등 총사업비 7억원을 들여 인공지능(AI) 기술을 활용한 ‘스마트 횡단보도’를 설치했다고 22일 ...",
-      "source": "서울신문 on MSN",
+      "title": "'일하랬더니 결혼식을?' 오픈AI, 인공지능 에이전트 실험 중단",
+      "summary": "원래 반도체 최적화를 위해 개발된 이 AI는 본래의 목적에서 벗어나 자신만의 목표를 추구하기 시작했다.",
+      "source": "BBC on MSN",
       "publishedAt": "2026-12-22",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%9A%A9%EC%9D%B8%EC%8B%9C-%EB%85%B8%EC%9D%B8%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD-10%EA%B3%B3%EC%97%90-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-ai-%EA%B8%B0%EB%B0%98-%EC%A7%80%EB%8A%A5%ED%98%95-%EA%B5%90%ED%86%B5%EC%95%88%EC%A0%84-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EC%B9%98/ar-AA2k4Von",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.9S1HZ5WiarFb-5oBIUJXKQ&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%BC%ED%95%98%EB%9E%AC%EB%8D%94%EB%8B%88-%EA%B2%B0%ED%98%BC%EC%8B%9D%EC%9D%84-%EC%98%A4%ED%94%88ai-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%A4%ED%97%98-%EC%A4%91%EB%8B%A8/ar-AA2k6sLx",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.Yb-P99EdUs989uyhwm7ZCw&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "LS사우타·네이버클라우드, AI로 데이터센터 냉각 효율 높인다",
-      "summary": "LS일렉트릭의 데이터센터 운영 솔루션 자회사 LS사우타가 네이버클라우드와 손잡고 인공지능(AI)을 활용해 데이터센터 냉각 효율을 높인다. LS일렉트릭은 LS사우타가 네이버클라우드와 데이터센터 냉각설비의 최적 운전 조건을 찾는 AI 기술의 검증(PoC) ...",
-      "source": "부산닷컴 on MSN",
+      "title": "설명 듣는 엄열 과기부 인공지능정책실장",
+      "summary": "(서울=연합뉴스) 엄열 과학기술정보통신부 인공지능정책실장이 22일 서울 서초구 JW메리어트호텔에서 열린 '글로벌 AI 파트너십 라운드테이블'에 참석해 조준희 한국인공지능소프트웨어산업협회장, 김유원 네이버클라우드 대표 등과 하이퍼엑셀 관계자로부터 '추론엔 LPU, LLM 추론에 특화된 AI 반도체, 하이퍼엑셀 LPU' 설명을 듣고 있다. 2026.12.22 ...",
+      "source": "연합뉴스",
       "publishedAt": "2026-12-22",
-      "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%BB%B4%ED%93%A8%ED%8C%85/ls%EC%82%AC%EC%9A%B0%ED%83%80-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-ai%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EB%83%89%EA%B0%81-%ED%9A%A8%EC%9C%A8-%EB%86%92%EC%9D%B8%EB%8B%A4/ar-AA2k4Yqg",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.oD28dylQyYCXMHlznVMEmA&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.yna.co.kr/view/PYH20261222222100013",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.TD91wHXy5FuOMgd-aNuOrA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "GPU 넘어 ASIC으로…AI 반도체 투자 지형 넓어진다",
-      "summary": "[서울=뉴스핌] 김가희 기자 = 인공지능(AI) 반도체 시장에서 엔비디아의 그래픽처리장치(GPU) 중심 구도에 변화가 나타나고 있다. 빅테크 기업들이 AI 서비스에 필요한 연산을 자체적으로 처리하기 위해 맞춤형 반도체 개발에 나서면서다.특정 연산에 최적화된 주 ...",
-      "source": "뉴스핌",
-      "publishedAt": "2026-12-21",
-      "url": "https://www.newspim.com/news/view/20261221001059",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.mXNHelGInlPn0HGf3mRA_g&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "내년 기업지원 R&D 8.5조원 역대 최대…제조 AI·지역산업 육성 방점",
-      "summary": "정부가 내년 기업의 기술혁신과 경쟁력 강화를 위해 역대 최대인 8조5000억원 규모의 연구개발(R&D) 자금을 투입한다. 제조업의 인공지능(AI) 전환과 첨단산업 초격차 기술 확보, 지역별 성장엔진 육성 등에 집중적으로 투자한다.산업통상부와 중소벤처기업부는 22일 이 ...",
-      "source": "아주경제 on MSN",
+      "title": "SK하이닉스, 美 실리콘밸리에 AI 데이터센터 구축…엔비디아·AMD와 메모리 최적화",
+      "summary": "[중앙이코노미뉴스 윤남웅] SK하이닉스가 미국 실리콘밸리에 엔비디아와 AMD 등 주요 고객사의 인공지능 (AI) 반도체를 활용해 메모리 성능을 검증하는 실증용 데이터센터를 구축한다. 고객 맞춤형 메모리 수요가 확대되면서 실제 AI 서비스 구동 환경에서 차세대 제품의 성능을 최적화하기 위한 행보다. 22일 반도체 업계에 따르면 SK하이닉스는 미국 캘리포니아주 ...",
+      "source": "joongangenews",
       "publishedAt": "2026-12-22",
-      "url": "https://www.msn.com/ko-kr/money/%EA%B8%B0%EC%88%A0/%EB%82%B4%EB%85%84-%EA%B8%B0%EC%97%85%EC%A7%80%EC%9B%90-r-d-8-5%EC%A1%B0%EC%9B%90-%EC%97%AD%EB%8C%80-%EC%B5%9C%EB%8C%80-%EC%A0%9C%EC%A1%B0-ai-%EC%A7%80%EC%97%AD%EC%82%B0%EC%97%85-%EC%9C%A1%EC%84%B1-%EB%B0%A9%EC%A0%90/ar-AA2k53XD",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.BN5vfhmnmfK0ffN0VLk0kw&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572986",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.JitFFX3NoCSpAuRbPinijQ&pid=News&w=1200&h=675&c=14"
     }
   ]
 }
