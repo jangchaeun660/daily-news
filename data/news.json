@@ -1,8 +1,35 @@
 {
-  "updatedAt": "2026-12-25",
-  "windowStart": "2026-12-23T22:00:00.000Z",
-  "windowEnd": "2026-12-24T22:00:00.000Z",
+  "updatedAt": "2026-12-26",
+  "windowStart": "2026-12-24T22:00:00.000Z",
+  "windowEnd": "2026-12-25T22:00:00.000Z",
   "articles": [
+    {
+      "category": "society",
+      "title": "\"기다림 없는 병원\" vs \"어르신 없는 병원\"…병원 예약 앱의 두 얼굴 [이슈N]",
+      "summary": "[서울=뉴시스]이준형 인턴 기자 = 병원 대기줄을 스마트폰으로 미리 예약하는 문화가 점차 퍼지는 가운데, '병원 예약 앱' 도입을 두고 찬반 의견이 팽팽하다. '진료 접근성과 시간 효율'을 앞세우는 입장과 '디지털 소외와 형평성 훼손'을 우려하는 입장이 정면으로 맞서는 모양새다. 앱 예약을 옹호하는 측은 현장에서 무작정 기다리는 사회적 비용을 줄이고, 디지 ...",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-25",
+      "url": "https://www.fnnews.com/news/202612260703199717",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.5bzV87QzW7cpGCU107DKgw&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "산학협동재단, '2026 사회 이슈 연구과제 결과발표회' 개최",
+      "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 사진제공=산학협동재단 산학협동재단(이사장 윤진식)은 오늘(17일) 서울 양재동 엘타워 1층 토파즈홀에서 ‘2026년도 사회 이슈 문제해결 및 성과공유 연구과제 결과발표회’를 개최했다. 이번 발표회는 초고령 사회 진입과 인공지능(AI) 기술 확산에 따른 사회 구조의 변화와 주요 사회문제의 원인을 ...",
+      "source": "한국경제",
+      "publishedAt": "2026-12-17",
+      "url": "https://www.hankyung.com/article/202612176876O",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.v3TjA1FMOhwvCqgPuLpcWg&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "[인터뷰①] '대리수능' 감독 \"AI 수능 이슈, 결국 불합리한 사회의 민낯\"",
+      "summary": "‘대리수능’을 연출한 김륜희 CP(왼쪽)와 박소연 감독. 티빙 제공 ‘대리수능’을 연출한 박소연 감독과 김륜희 CP가 최근 AI(인공지능)를 이용한 시험 부정행위에 대한 생각을 밝혔다. 박 감독과 김 CP는 23일 오전 서울 종로구 삼청동 한 카페에서 진행한 티빙 오리지널 시리즈 ‘대리수능’(극본 최수, 연출 박소연) 종영 기념 인터뷰에서 “최근 AI를 이 ...",
+      "source": "스포츠경향 on MSN",
+      "publishedAt": "2026-12-23",
+      "url": "https://www.msn.com/ko-kr/entertainment/news/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5-%EA%B0%90%EB%8F%85-ai-%EC%88%98%EB%8A%A5-%EC%9D%B4%EC%8A%88-%EA%B2%B0%EA%B5%AD-%EB%B6%88%ED%95%A9%EB%A6%AC%ED%95%9C-%EC%82%AC%ED%9A%8C%EC%9D%98-%EB%AF%BC%EB%82%AF/ar-AA2kafNh",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.jtczbTqeGM111wsH_AbbDQ&pid=News&w=1200&h=675&c=14"
+    },
     {
       "category": "society",
       "title": "‘현안 심층 조명’ 제주와미래 정책이슈 발간",
@@ -14,66 +41,39 @@
     },
     {
       "category": "society",
-      "title": "[바이오스냅] 한미사이언스·한미약품, 지역사회공헌 최고등급 획득",
-      "summary": "▲ 한미약품은 올해까지 8년 연속 지역사회공헌 인정기업으로 선정됐다. 이들 기업은 서울시와 함께 쪽방촌 주민 약 2천400명에게 매월 목욕 이용권을 제공하는 '동행목욕탕' 사업 등을 운영하고 있다. 한미그룹에 따르면 올해 그룹 임직원 1천479명이 총 147차례 나눔 활동에 참여했다.",
-      "source": "연합뉴스",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.yna.co.kr/view/AKR20261224106500017",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.IiN0pdWdNpaoEg6Cz8U5Vg&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "한국 대학생들, 왜 거리로 나왔나…외신도 주목",
-      "summary": "해외 언론들도 우리 대학생들의 사법부 수장 탄핵 반대 움직임에 많은 관심을 보이고 있습니다. 특히 일본 언론들은 청년들이 왜 거리로 나섰는지 다층적으로 분석했습니다.도쿄에서 문준모 특파원입니다.",
-      "source": "SBS 뉴스 on MSN",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B5%AD-%EB%8C%80%ED%95%99%EC%83%9D%EB%93%A4-%EC%99%9C-%EA%B1%B0%EB%A6%AC%EB%A1%9C-%EB%82%98%EC%99%94%EB%82%98-%EC%99%B8%EC%8B%A0%EB%8F%84-%EC%A3%BC%EB%AA%A9/ar-AA2khBUN",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.IY8cd5ZW5Jw_S78DxS5-dA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "한국앤컴퍼니그룹, 사회복지시설 15곳에 차량 15대 기증",
-      "summary": "차량나눔 1.0은 사회복지시설에 차량을 기증해 이용자의 이동 편의를 높이는 사업이다. 2.0은 이동 취약계층에 차량을 지원하고 차량 공유 플랫폼에 등록할 수 있도록 연계해 소득 창출과 경제적 자립을 돕는 사업이다.",
-      "source": "뉴스1",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.news1.kr/industry/auto-industry/6397482",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.QBFtQ16GpoOKlRLesK4DBg&pid=News&w=1200&h=675&c=14"
+      "title": "[2026 핫이슈! 병무 분야] 병역자원은 줄어드는데 병역특례는 그대로인가",
+      "summary": "[굿모닝충청 윤용 시민기자]지난 10월 아시안게임 일부 선수의 부적절한 언행과 유명 연예인의 사회복무 부실 문제가 잇따라 불거지면서 병역의 공정성이 다시 쟁점으로 떠올랐다. 1973년 도입된 예술·체육요원 제도 역시 반세기가 지난 지금, 근본적인 재검토의 기로에 서 있다.국위선양과 문 ...",
+      "source": "굿모닝충청",
+      "publishedAt": "2026-12-19",
+      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458028",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.hJrMYdRm_P3lNZohXod5JQ&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다",
-      "summary": "SK하이닉스가 미국 실리콘밸리에 AI 메모리 전용 시험 데이터센터를 설계, 맞춤형 HBM 경쟁력을 강화한다. 고객사와 협력해 성능 검증을 목표로 한다.",
-      "source": "위키트리 on MSN",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.msn.com/ko-kr/news/other/sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-660%EC%96%B5-%EC%9B%90-%EA%B1%B4%EB%AC%BC%EC%97%90-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-amd-%EC%B9%A9-%EB%8F%8C%EB%A0%A4%EB%B3%B4%EB%8A%94-ai-%EC%8B%9C%ED%97%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%A7%93%EB%8A%94%EB%8B%A4/ar-AA2khXQO",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.ZEKhKsrrwoiMXEh2tdKm1w&pid=News&w=1200&h=675&c=14"
+      "title": "인공지능 반도체 수출통제법 대중국 기술격차 2개월 늘릴 듯 - NYT",
+      "summary": "미국 의회가 거의 만장일치로 채택한 첨단 인공지능 반도체 등의 대중국 수출 통제법이 미국의 인공지능 기술 우위를 2개월 이상 늘려줄 것으로 전문가들이 보고 있다고 미 뉴욕타임스(NYT)가 25일(현지시각) 보도했다. NYT는 중국이 미국과 기술 격차를 빠르게 좁혀온 상황에서 새로운 규제가 미국의 격차를 다시 벌릴 수 있을 것으로 추정했다. 미국의 가장 앞선 ...",
+      "source": "뉴시스 on MSN",
+      "publishedAt": "2026-12-25",
+      "url": "https://www.msn.com/ko-kr/news/world/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95-%EB%8C%80%EC%A4%91%EA%B5%AD-%EA%B8%B0%EC%88%A0%EA%B2%A9%EC%B0%A8-2%EA%B0%9C%EC%9B%94-%EB%8A%98%EB%A6%B4-%EB%93%AF-nyt/ar-AA2kkORP",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.xQ7BcNhr7FAQVQtJx-Coxw&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
       "title": "LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
       "summary": "구글이 LG유플러스가 총 2조 8,588억원을 투입해 조성 중인 약 200MW 규모의 파주 AI 데이터센터를 임차한다. 구글은 AI 및 클라우드 사업의 연산 수요에 대응하기 위해 이번 임차를 결정했으며, 내년 6월 가동 예정인 50MW 규모의 첫 번째 전산동을 활용할 계획이다. 이번 협력으로 LG유플러스는 글로벌 AI 인프라 공급자로서 입지를 확대할 전망이 ...",
       "source": "딜사이트",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "url": "https://dealsite.co.kr/articles/175237",
       "imageUrl": "https://www.bing.com/th?id=ONUT.hEWHHeLDpOgH04uT7YcNmA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "[격변 2026] AI가 제조업 판 흔들고 주력산업 구조조정 본격화…산업 대전환 시험대",
-      "summary": "올해 우리나라 산업은 인공지능(AI)을 중심으로 한 제조업 대전환과 전통 주력산업의 구조조정이 동시에 진행된 한 해였다.글로벌 AI 경쟁이 반도체를 넘어 자동차·조선 등 제조 현장으로 확산하면서 산업 경쟁의 중심이 기술과 생산공정 혁신으로 이동했다.반면 석유화학과 철강 등 전통 제조업은 글로벌 공급과잉과 수익성 악화로 사업재편에 나섰다. 여기에 중동발 지정 ...",
-      "source": "데일리안 on MSN",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%A9%EB%B3%80-2026-ai%EA%B0%80-%EC%A0%9C%EC%A1%B0%EC%97%85-%ED%8C%90-%ED%9D%94%EB%93%A4%EA%B3%A0-%EC%A3%BC%EB%A0%A5%EC%82%B0%EC%97%85-%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%82%B0%EC%97%85-%EB%8C%80%EC%A0%84%ED%99%98-%EC%8B%9C%ED%97%98%EB%8C%80/ar-AA2kdV19",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.wBZqBLUYZblWPbhv0ZVRKQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
-      "summary": "(서울=연합뉴스) 조성흠 기자 = SK하이닉스가 내년 인공지능 (AI)·반도체 펀드에 100억달러 (약 13조4천억원)를 출자하며 중장기 산업 발전에 따른 투자 기회를 확보하고 자금 운용을 다각화한다.",
-      "source": "연합뉴스",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.yna.co.kr/view/AKR20261224018051003",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.0jVqPN3aO55NFiOebR8U7g&pid=News&w=1200&h=675&c=14"
+      "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
+      "summary": "한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장에서는 모델 성능보다 제조 현장에서 수십 년간 축적한 데이터와 전문성이 더 중요한 ...",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-25",
+      "url": "https://zdnet.co.kr/view/?no=20261224223949",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.uNehldZzq5dA4Ux560JwQw&pid=News&w=1200&h=675&c=14"
     }
   ]
 }
