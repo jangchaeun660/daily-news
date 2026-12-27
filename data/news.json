@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-26",
-  "windowStart": "2026-12-24T22:00:00.000Z",
-  "windowEnd": "2026-12-25T22:00:00.000Z",
+  "updatedAt": "2026-12-27",
+  "windowStart": "2026-12-25T22:00:00.000Z",
+  "windowEnd": "2026-12-26T22:00:00.000Z",
   "articles": [
+    {
+      "category": "society",
+      "title": "[박준규의 이슈언박싱] 대학생은 거리 나섰는데 교수들은 '조용'…2년 전 ‘시국선언 3천 명’은 어디로",
+      "summary": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 목소리가 캠퍼스를 넘어 거리로 번지고 있습니다. 학생총회에서는 90%를 훌쩍 넘는 찬성률로 규탄 결의안이 잇따라 통과됐고, 지난 23일에는 전국 대학생 수천 명이 신촌에서 국회까지 행진했습니다. 그런데 같은 캠퍼스에 있는 교수 사회는 법학 ...",
+      "source": "펜앤드마이크",
+      "publishedAt": "2026-12-26",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=135351",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.hsZzZ9m1Bszk_HhhyQP2dQ&pid=News&w=1200&h=675&c=14"
+    },
     {
       "category": "society",
       "title": "\"기다림 없는 병원\" vs \"어르신 없는 병원\"…병원 예약 앱의 두 얼굴 [이슈N]",
       "summary": "[서울=뉴시스]이준형 인턴 기자 = 병원 대기줄을 스마트폰으로 미리 예약하는 문화가 점차 퍼지는 가운데, '병원 예약 앱' 도입을 두고 찬반 의견이 팽팽하다. '진료 접근성과 시간 효율'을 앞세우는 입장과 '디지털 소외와 형평성 훼손'을 우려하는 입장이 정면으로 맞서는 모양새다. 앱 예약을 옹호하는 측은 현장에서 무작정 기다리는 사회적 비용을 줄이고, 디지 ...",
       "source": "파이낸셜뉴스",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-26",
       "url": "https://www.fnnews.com/news/202612260703199717",
       "imageUrl": "https://www.bing.com/th?id=ONUT.5bzV87QzW7cpGCU107DKgw&pid=News&w=1200&h=675&c=14"
     },
@@ -32,48 +41,39 @@
     },
     {
       "category": "society",
-      "title": "‘현안 심층 조명’ 제주와미래 정책이슈 발간",
-      "summary": "사단법인 제주와미래연구원 (원장 박찬식)이 한 해를 마무리하며 제주사회의 주요 현안과 역사적 정체성을 심층 조명한 ‘제주와미래 정책이슈’ 12월호 (통권 제8호)를 발간했다.",
-      "source": "제주의소리",
-      "publishedAt": "2026-12-24",
-      "url": "https://www.jejusori.net/news/articleView.html?idxno=509637",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.YnFG7c7lcq0DITJoZJ7KIA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "[2026 핫이슈! 병무 분야] 병역자원은 줄어드는데 병역특례는 그대로인가",
-      "summary": "[굿모닝충청 윤용 시민기자]지난 10월 아시안게임 일부 선수의 부적절한 언행과 유명 연예인의 사회복무 부실 문제가 잇따라 불거지면서 병역의 공정성이 다시 쟁점으로 떠올랐다. 1973년 도입된 예술·체육요원 제도 역시 반세기가 지난 지금, 근본적인 재검토의 기로에 서 있다.국위선양과 문 ...",
-      "source": "굿모닝충청",
-      "publishedAt": "2026-12-19",
-      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458028",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.hJrMYdRm_P3lNZohXod5JQ&pid=News&w=1200&h=675&c=14"
+      "title": "사냥꾼 자리 비우자 사망자 속출…러시아 곰 습격 급증",
+      "summary": "사냥꾼 우크라 전쟁 투입 영향 “우크라 참전 군인 투입” 주장도 러시아 곰.[연합뉴스] 러시아 사냥꾼들이 우크라이나 전쟁터로 떠난 사이 러시아에서 불곰의 습격으로 인한 인명 피해가 급증하고 있다. 25일 연합뉴스에 따르면 러시아에서 올해 들어 최소 35명이 곰의 습격으로 목숨을 잃었고 이는 통상적인 연간 사망자 수의 두 배에 달하는 수치라는 영국 일간 가디 ...",
+      "source": "매일경제 on MSN",
+      "publishedAt": "2026-12-26",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%EB%83%A5%EA%BE%BC-%EC%9E%90%EB%A6%AC-%EB%B9%84%EC%9A%B0%EC%9E%90-%EC%82%AC%EB%A7%9D%EC%9E%90-%EC%86%8D%EC%B6%9C-%EB%9F%AC%EC%8B%9C%EC%95%84-%EA%B3%B0-%EC%8A%B5%EA%B2%A9-%EA%B8%89%EC%A6%9D/ar-AA2klEO0",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.zhLqas1l4k0YRAtqGm-hsQ&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "인공지능 반도체 수출통제법 대중국 기술격차 2개월 늘릴 듯 - NYT",
-      "summary": "미국 의회가 거의 만장일치로 채택한 첨단 인공지능 반도체 등의 대중국 수출 통제법이 미국의 인공지능 기술 우위를 2개월 이상 늘려줄 것으로 전문가들이 보고 있다고 미 뉴욕타임스(NYT)가 25일(현지시각) 보도했다. NYT는 중국이 미국과 기술 격차를 빠르게 좁혀온 상황에서 새로운 규제가 미국의 격차를 다시 벌릴 수 있을 것으로 추정했다. 미국의 가장 앞선 ...",
-      "source": "뉴시스 on MSN",
-      "publishedAt": "2026-12-25",
-      "url": "https://www.msn.com/ko-kr/news/world/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95-%EB%8C%80%EC%A4%91%EA%B5%AD-%EA%B8%B0%EC%88%A0%EA%B2%A9%EC%B0%A8-2%EA%B0%9C%EC%9B%94-%EB%8A%98%EB%A6%B4-%EB%93%AF-nyt/ar-AA2kkORP",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.xQ7BcNhr7FAQVQtJx-Coxw&pid=News&w=1200&h=675&c=14"
+      "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”",
+      "summary": "이재명 대통령은 26일 인공지능 (AI) 시대를 맞아 국민 AI 역량 강화가 국가의 책무라고 강조했다. 국민을 대상으로 한 AI 교육 시스템 구축과 교육 일자리 창출, AI 학습 비용 지원 구상도 내놨다. 이 대통령은 이날 엑스 (X·옛 트위터)를 통해 “AI 활용을 못하면 생존조차 어려운 시대가 이미 도래했고, 국민들에게 최소 AI 역량을 부여하는 것은 ...",
+      "source": "전자신문",
+      "publishedAt": "2026-12-27",
+      "url": "https://www.etnews.com/",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.vUpJ-IWlvOhFQXc5nMxOEg&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
-      "summary": "구글이 LG유플러스가 총 2조 8,588억원을 투입해 조성 중인 약 200MW 규모의 파주 AI 데이터센터를 임차한다. 구글은 AI 및 클라우드 사업의 연산 수요에 대응하기 위해 이번 임차를 결정했으며, 내년 6월 가동 예정인 50MW 규모의 첫 번째 전산동을 활용할 계획이다. 이번 협력으로 LG유플러스는 글로벌 AI 인프라 공급자로서 입지를 확대할 전망이 ...",
-      "source": "딜사이트",
-      "publishedAt": "2026-12-25",
-      "url": "https://dealsite.co.kr/articles/175237",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.hEWHHeLDpOgH04uT7YcNmA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "ai",
-      "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
-      "summary": "한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장에서는 모델 성능보다 제조 현장에서 수십 년간 축적한 데이터와 전문성이 더 중요한 ...",
+      "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+      "summary": "인공지능(AI) 시대에도 한국은 반도체로 먹고살 수 있을까.글로벌 AI 개발 경쟁이 치열해지면서 한국 반도체 산업은 호황을 맞았다. AI 학습과 추론에 필요한 고대역폭메모리(HBM) 수요가 급증하면서 지난해 한국 전체 수출에서 반도체가 차지한 비중은 24.4%에 달했다.반도체가 수출을 ...",
       "source": "지디넷코리아",
-      "publishedAt": "2026-12-25",
-      "url": "https://zdnet.co.kr/view/?no=20261224223949",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.uNehldZzq5dA4Ux560JwQw&pid=News&w=1200&h=675&c=14"
+      "publishedAt": "2026-12-26",
+      "url": "https://zdnet.co.kr/view/?no=20261224225112",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.Kv3cgIm6jWdktu8IuZkOTw&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "ai",
+      "title": "[딥테크 스케일업, KST가 뛴다] 중>“AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+      "summary": "도로 위 포트홀을 탐지하는 인공지능(AI) 기술에서 출발해 세계 도로 인프라를 디지털화하는 데이터 플랫폼 기업으로 성장한 기업이 있다. 한국과학기술지주(KST) 출자기업 다리소프트다. 다리소프트(대표 정만식·노윤선)는 실시간 도로 위험정보 탐지 기술을 기반으로 도로 유지보수 시장의 디지털 전환을 주도하고 있다. 국내에서 검증한 기술력을 바탕으로 북미와 유럽 ...",
+      "source": "전자신문",
+      "publishedAt": "2026-12-26",
+      "url": "https://www.etnews.com/20261223000136",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.RSN2HNZZ0Ex9PWYf47WSDg&pid=News&w=1200&h=675&c=14"
     }
   ]
 }

@@ -1,5 +1,84 @@
 [
   {
+    "updatedAt": "2026-12-27",
+    "windowStart": "2026-12-25T22:00:00.000Z",
+    "windowEnd": "2026-12-26T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "[박준규의 이슈언박싱] 대학생은 거리 나섰는데 교수들은 '조용'…2년 전 ‘시국선언 3천 명’은 어디로",
+        "summary": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 목소리가 캠퍼스를 넘어 거리로 번지고 있습니다. 학생총회에서는 90%를 훌쩍 넘는 찬성률로 규탄 결의안이 잇따라 통과됐고, 지난 23일에는 전국 대학생 수천 명이 신촌에서 국회까지 행진했습니다. 그런데 같은 캠퍼스에 있는 교수 사회는 법학 ...",
+        "source": "펜앤드마이크",
+        "publishedAt": "2026-12-26",
+        "url": "https://www.pennmike.com/news/articleView.html?idxno=135351",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.hsZzZ9m1Bszk_HhhyQP2dQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "\"기다림 없는 병원\" vs \"어르신 없는 병원\"…병원 예약 앱의 두 얼굴 [이슈N]",
+        "summary": "[서울=뉴시스]이준형 인턴 기자 = 병원 대기줄을 스마트폰으로 미리 예약하는 문화가 점차 퍼지는 가운데, '병원 예약 앱' 도입을 두고 찬반 의견이 팽팽하다. '진료 접근성과 시간 효율'을 앞세우는 입장과 '디지털 소외와 형평성 훼손'을 우려하는 입장이 정면으로 맞서는 모양새다. 앱 예약을 옹호하는 측은 현장에서 무작정 기다리는 사회적 비용을 줄이고, 디지 ...",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-26",
+        "url": "https://www.fnnews.com/news/202612260703199717",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.5bzV87QzW7cpGCU107DKgw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "산학협동재단, '2026 사회 이슈 연구과제 결과발표회' 개최",
+        "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 사진제공=산학협동재단 산학협동재단(이사장 윤진식)은 오늘(17일) 서울 양재동 엘타워 1층 토파즈홀에서 ‘2026년도 사회 이슈 문제해결 및 성과공유 연구과제 결과발표회’를 개최했다. 이번 발표회는 초고령 사회 진입과 인공지능(AI) 기술 확산에 따른 사회 구조의 변화와 주요 사회문제의 원인을 ...",
+        "source": "한국경제",
+        "publishedAt": "2026-12-17",
+        "url": "https://www.hankyung.com/article/202612176876O",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.v3TjA1FMOhwvCqgPuLpcWg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[인터뷰①] '대리수능' 감독 \"AI 수능 이슈, 결국 불합리한 사회의 민낯\"",
+        "summary": "‘대리수능’을 연출한 김륜희 CP(왼쪽)와 박소연 감독. 티빙 제공 ‘대리수능’을 연출한 박소연 감독과 김륜희 CP가 최근 AI(인공지능)를 이용한 시험 부정행위에 대한 생각을 밝혔다. 박 감독과 김 CP는 23일 오전 서울 종로구 삼청동 한 카페에서 진행한 티빙 오리지널 시리즈 ‘대리수능’(극본 최수, 연출 박소연) 종영 기념 인터뷰에서 “최근 AI를 이 ...",
+        "source": "스포츠경향 on MSN",
+        "publishedAt": "2026-12-23",
+        "url": "https://www.msn.com/ko-kr/entertainment/news/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5-%EA%B0%90%EB%8F%85-ai-%EC%88%98%EB%8A%A5-%EC%9D%B4%EC%8A%88-%EA%B2%B0%EA%B5%AD-%EB%B6%88%ED%95%A9%EB%A6%AC%ED%95%9C-%EC%82%AC%ED%9A%8C%EC%9D%98-%EB%AF%BC%EB%82%AF/ar-AA2kafNh",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.jtczbTqeGM111wsH_AbbDQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "사냥꾼 자리 비우자 사망자 속출…러시아 곰 습격 급증",
+        "summary": "사냥꾼 우크라 전쟁 투입 영향 “우크라 참전 군인 투입” 주장도 러시아 곰.[연합뉴스] 러시아 사냥꾼들이 우크라이나 전쟁터로 떠난 사이 러시아에서 불곰의 습격으로 인한 인명 피해가 급증하고 있다. 25일 연합뉴스에 따르면 러시아에서 올해 들어 최소 35명이 곰의 습격으로 목숨을 잃었고 이는 통상적인 연간 사망자 수의 두 배에 달하는 수치라는 영국 일간 가디 ...",
+        "source": "매일경제 on MSN",
+        "publishedAt": "2026-12-26",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%EB%83%A5%EA%BE%BC-%EC%9E%90%EB%A6%AC-%EB%B9%84%EC%9A%B0%EC%9E%90-%EC%82%AC%EB%A7%9D%EC%9E%90-%EC%86%8D%EC%B6%9C-%EB%9F%AC%EC%8B%9C%EC%95%84-%EA%B3%B0-%EC%8A%B5%EA%B2%A9-%EA%B8%89%EC%A6%9D/ar-AA2klEO0",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.zhLqas1l4k0YRAtqGm-hsQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "李 대통령 “AI 활용 못하면 생존 어려워…국민 AI 역량 강화는 국가 책임”",
+        "summary": "이재명 대통령은 26일 인공지능 (AI) 시대를 맞아 국민 AI 역량 강화가 국가의 책무라고 강조했다. 국민을 대상으로 한 AI 교육 시스템 구축과 교육 일자리 창출, AI 학습 비용 지원 구상도 내놨다. 이 대통령은 이날 엑스 (X·옛 트위터)를 통해 “AI 활용을 못하면 생존조차 어려운 시대가 이미 도래했고, 국민들에게 최소 AI 역량을 부여하는 것은 ...",
+        "source": "전자신문",
+        "publishedAt": "2026-12-27",
+        "url": "https://www.etnews.com/",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.vUpJ-IWlvOhFQXc5nMxOEg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+        "summary": "인공지능(AI) 시대에도 한국은 반도체로 먹고살 수 있을까.글로벌 AI 개발 경쟁이 치열해지면서 한국 반도체 산업은 호황을 맞았다. AI 학습과 추론에 필요한 고대역폭메모리(HBM) 수요가 급증하면서 지난해 한국 전체 수출에서 반도체가 차지한 비중은 24.4%에 달했다.반도체가 수출을 ...",
+        "source": "지디넷코리아",
+        "publishedAt": "2026-12-26",
+        "url": "https://zdnet.co.kr/view/?no=20261224225112",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Kv3cgIm6jWdktu8IuZkOTw&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[딥테크 스케일업, KST가 뛴다] 중>“AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+        "summary": "도로 위 포트홀을 탐지하는 인공지능(AI) 기술에서 출발해 세계 도로 인프라를 디지털화하는 데이터 플랫폼 기업으로 성장한 기업이 있다. 한국과학기술지주(KST) 출자기업 다리소프트다. 다리소프트(대표 정만식·노윤선)는 실시간 도로 위험정보 탐지 기술을 기반으로 도로 유지보수 시장의 디지털 전환을 주도하고 있다. 국내에서 검증한 기술력을 바탕으로 북미와 유럽 ...",
+        "source": "전자신문",
+        "publishedAt": "2026-12-26",
+        "url": "https://www.etnews.com/20261223000136",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.RSN2HNZZ0Ex9PWYf47WSDg&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-26",
     "windowStart": "2026-12-24T22:00:00.000Z",
     "windowEnd": "2026-12-25T22:00:00.000Z",
@@ -533,103 +612,6 @@
         "publishedAt": "2026-12-21",
         "url": "https://www.joongang.co.kr/article/25489240",
         "imageUrl": "https://www.bing.com/th?id=ONUT.E8KovWieog3EDbHlUhBmSg&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-20",
-    "windowStart": "2026-12-18T22:00:00.000Z",
-    "windowEnd": "2026-12-19T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "[2026 핫이슈! 병무 분야] 병역자원은 줄어드는데 병역특례는 그대로인가",
-        "summary": "[굿모닝충청 윤용 시민기자]지난 10월 아시안게임 일부 선수의 부적절한 언행과 유명 연예인의 사회복무 부실 문제가 잇따라 불거지면서 병역의 공정성이 다시 쟁점으로 떠올랐다. 1973년 도입된 예술·체육요원 제도 역시 반세기가 지난 지금, 근본적인 재검토의 기로에 서 있다.국위선양과 문 ...",
-        "source": "굿모닝충청",
-        "publishedAt": "2026-12-19",
-        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458028",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.hJrMYdRm_P3lNZohXod5JQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "산학협동재단, '2026 사회 이슈 연구과제 결과발표회' 개최",
-        "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 사진제공=산학협동재단 산학협동재단(이사장 윤진식)은 오늘(17일) 서울 양재동 엘타워 1층 토파즈홀에서 ‘2026년도 사회 이슈 문제해결 및 성과공유 연구과제 결과발표회’를 개최했다. 이번 발표회는 초고령 사회 진입과 인공지능(AI) 기술 확산에 따른 사회 구조의 변화와 주요 사회문제의 원인을 ...",
-        "source": "한국경제",
-        "publishedAt": "2026-12-17",
-        "url": "https://www.hankyung.com/article/202612176876O",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.v3TjA1FMOhwvCqgPuLpcWg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "환불 불가·딸기값 오르면 추가금…크리스마스 케이크 사전예약 조건 논란 [이슈N]",
-        "summary": "크리스마스 케이크 사전예약이 한창인 가운데 원재료 가격에 따른 추가금부터 예약 직후 환불 제한까지 시즌 상품에 적용되는 별도의 판매 조건을 두고 소비자와 판매자 간 시각이 엇갈리고 있다. 13일 사회관계망서비스(SNS)에는 크리스마스 케이크를 사전예약했다가 딸기 가격에 따라 추가금을 내야 할 수도 있다는 안내를 받았다는 사연이 올라왔다. 작성자 A씨는 정가 ...",
-        "source": "뉴시스 on MSN",
-        "publishedAt": "2026-12-18",
-        "url": "https://www.msn.com/ko-kr/news/other/%ED%99%98%EB%B6%88-%EB%B6%88%EA%B0%80-%EB%94%B8%EA%B8%B0%EA%B0%92-%EC%98%A4%EB%A5%B4%EB%A9%B4-%EC%B6%94%EA%B0%80%EA%B8%88-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%BC%80%EC%9D%B4%ED%81%AC-%EC%82%AC%EC%A0%84%EC%98%88%EC%95%BD-%EC%A1%B0%EA%B1%B4-%EB%85%BC%EB%9E%80-%EC%9D%B4%EC%8A%88n/ar-AA2jTHMY",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.YzpeRowKl1yL_7ii-9SAZw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "상담 직원 보호를 안전경영 방침에…LH주거복지정보, 임직원 400명과 선포식",
-        "summary": "LH주거복지정보가 감정노동자 보호 정책과 교육을 안전보건 경영방침에 포함했다. LH 경기남부지역본부 대강당에서 열린 ‘2026년 안전경영선포식’에는 임직원 약 400명이 참석해 올해 안전보건 관리 성과와 현장 실행과제를 공유했다.",
-        "source": "뉴스탭",
-        "publishedAt": "2026-12-18",
-        "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340478",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.k2h-IAVVP7D8lDpNuW_5DQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "LH주거복지정보, 안전경영선포식 개최…감정노동자 보호 강화",
-        "summary": "[서울=글로벌뉴스통신] LH주거복지정보 (대표이사 임정미)는 지난 12월 16일 LH 경기남부지역본부 대강당에서 임직원 약 400명이 참석한 가운데 ‘2026년 안전경영선포식’을 개최했다고 17일 밝혔다.",
-        "source": "글로벌뉴스통신GNA",
-        "publishedAt": "2026-12-18",
-        "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=511915",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.AN1wG_umlhl92fSIBdnpyQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "인공지능을 움직이는 기술, 기술을 움직이는 권력",
-        "summary": "예측 수단, 새로운 권력의 탄생/맥시밀리안 카시/김초원 옮김/알레/2만2000원 인공지능(AI)은 인간의 노동을 줄이고 생산성을 높여 풍요로운 사회를 가져다줄 것인가. 아니면 일자리를 빼앗고 인간의 통제를 벗어나 인류를 위협할 것인가. AI의 미래를 둘러싼 논쟁은 대체로 이 두 가지 전망 사이를 오간다. 그러나 정작 AI의 발전 방향을 결정하는 것은 누구이 ...",
-        "source": "세계일보 on MSN",
-        "publishedAt": "2026-12-19",
-        "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%84-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94-%EA%B8%B0%EC%88%A0-%EA%B8%B0%EC%88%A0%EC%9D%84-%EC%9B%80%EC%A7%81%EC%9D%B4%EB%8A%94-%EA%B6%8C%EB%A0%A5/ar-AA2jTaHB",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.D45DEfYmPV5o6jOSTVcK0A&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "KTL, 한국AI·로봇산업협회, 로봇 제품 인증체계 고도화 ‘맞손’",
-        "summary": "국내 유일 공공 종합시험인증기관인 한국산업기술시험원(KTL)이 로봇산업계와 손을 잡고 로봇 제품 인증체계 고도화에 나선다. 복잡하고 까다로운 인증 절차를 간소화해 국내 로봇기업의 부담을 덜고, 제품 신뢰도를 높여 시장 경쟁력을 강화하기 위해서다. KTL은 한국AI·로봇산업협회(KAR)와 로봇 제품의 인증체계 구축 및 국내 로봇산업 경쟁력 강화를 위한 업무협 ...",
-        "source": "세계일보",
-        "publishedAt": "2026-12-19",
-        "url": "https://www.segye.com/newsView/20261218507189",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.0FExu5JK1aVzaw50rhafjw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "한전기술지주 직류 기반 인공지능 데이터센터 워크샵…함께 할 기업 오라",
-        "summary": "한전기술지주(대표 이종민)는 전남광주통합특별시 나주시에서 ‘직류기반 인공지능(AI) 데이터센터 기술사업화 워크샵’을 개최했다고 18일 밝혔다. 행사에는 이 부문의 관계 기업 14곳의 실무자 50여 명이 참석했다. 이들은 수전부터 서버 랙까지 직류로 전력을 공급하는 차세대 인공지능 데이터센터의 기술 실증과 사업화 협력 방안을 논의했다. 인공지능 데이터센터는 ...",
-        "source": "동아일보 on MSN",
-        "publishedAt": "2026-12-18",
-        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%ED%95%9C%EC%A0%84%EA%B8%B0%EC%88%A0%EC%A7%80%EC%A3%BC-%EC%A7%81%EB%A5%98-%EA%B8%B0%EB%B0%98-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%9B%8C%ED%81%AC%EC%83%B5-%ED%95%A8%EA%BB%98-%ED%95%A0-%EA%B8%B0%EC%97%85-%EC%98%A4%EB%9D%BC/ar-AA2jP0zi",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.qgTxF0WEYcZJc7-s-V3VUg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "2027년 AI는 어디로? “로봇 몸 입고 이론물리학 뒤흔들 것”",
-        "summary": "곽노필의 미래창 네이처가 내다본 새해 인공지능 지형 세계적 학회 참석 연구자들 대상 조사 에이전트 해킹 확산·모델 붕괴 경고도 ...",
-        "source": "한겨레 on MSN",
-        "publishedAt": "2026-12-16",
-        "url": "https://www.msn.com/ko-kr/news/techandscience/2027%EB%85%84-ai%EB%8A%94-%EB%A1%9C%EB%B4%87-%EB%AA%B8-%EC%9E%85%EA%B3%A0-%EC%9D%B4%EB%A1%A0%EB%AC%BC%EB%A6%AC%ED%95%99-%EB%92%A4%ED%9D%94%EB%93%A4-%EA%B2%83/ar-AA2jDSNQ",
-        "imageUrl": "https://www.bing.com/th?id=ORMS.d29de504608a75063992b35ad378e629&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[사이테크+] 사이언스誌 '올해의 혁신'은 수학 바꾸는 인공지능",
-        "summary": "\"AI, 리만 가설 등 수학 난제 증명 도전…인간의 이해·검증 역할도 중요\" (서울=연합뉴스) 이주영 기자 = 과학 저널 사이언스(Science)가 한 해 동안 과학계에서 가장 주목할 만한 성과를 선정하는 '올해의 혁신'(Breakthrough of the Year)에 인공지능(AI)이 가져온 수학의 변혁이 뽑혔다.",
-        "source": "연합뉴스 on MSN",
-        "publishedAt": "2026-12-18",
-        "url": "https://www.msn.com/ko-kr/%EA%B3%BC%ED%95%99/%EC%88%98%ED%95%99/%EC%82%AC%EC%9D%B4%ED%85%8C%ED%81%AC-%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4%E8%AA%8C-%EC%98%AC%ED%95%B4%EC%9D%98-%ED%98%81%EC%8B%A0-%EC%9D%80-%EC%88%98%ED%95%99-%EB%B0%94%EA%BE%B8%EB%8A%94-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/ar-AA2jOwik",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.xJxrpPoo3reRESo8-6iK8A&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
