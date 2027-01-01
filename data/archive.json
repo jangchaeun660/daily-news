@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2027-01-01",
+    "windowStart": "2026-12-30T22:00:00.000Z",
+    "windowEnd": "2026-12-31T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "세종시사회서비스원, 우수사업 15개 성과 공유…시민 중심 사회서비스 실현",
+        "summary": "세종시사회서비스원이 한 해 동안 추진한 주요 사업의 성과를 공유하고 시민 중심 사회서비스의 발전 방향을 모색했다. 세종시사회서비스원은 최근 보람종합복지센터 다목적강당에서 '2026년 성과교류회'를 개최하고 통합돌봄·민간협력·정책연구 등 15개 우수사업의 성과를 공유했다고 31일 밝혔다. '한 해의 성과를 나누고, 따뜻한 내일을 잇다'를 주제로 열린 이번 행 ...",
+        "source": "대전일보 on MSN",
+        "publishedAt": "2026-12-31",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B8%EC%A2%85%EC%8B%9C%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90-%EC%9A%B0%EC%88%98%EC%82%AC%EC%97%85-15%EA%B0%9C-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%EC%8B%9C%EB%AF%BC-%EC%A4%91%EC%8B%AC-%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A4%ED%98%84/ar-AA2kElTt",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.MhCZgyMqYEtYFd5uDAehUQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "세종시사회서비스원, 2026년 성과교류회 개최…통합돌봄·공공돌봄 등 15개 사업 공유",
+        "summary": "[세종·대전=위키트리 양완영 기자] 세종시사회서비스원 (원장 이기순)이 지난 28일 보람종합복지센터 다목적강당에서 '2026년 성과교류회'를 열고 통합돌봄, 민간협력, 정책연구, 공공돌봄 등 15개 우수사업의 추진 내용을 공유했다. 올해 사업을 정리하고 우수 사례를 확산하기 위한 자리로, 행사는 '한 해의 성과를 나누고, 따뜻한 내일을 잇다'를 주제로 ...",
+        "source": "위키트리",
+        "publishedAt": "2026-12-31",
+        "url": "https://www.wikitree.co.kr/articles/1188088",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.2jVyMZIt1SCkgBqW7gQAQA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[박준규의 이슈언박싱] 대학생은 거리 나섰는데 교수들은 '조용'…2년 전 ‘시국선언 3천 명’은 어디로",
+        "summary": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 목소리가 캠퍼스를 넘어 거리로 번지고 있습니다. 학생총회에서는 90%를 훌쩍 넘는 찬성률로 규탄 결의안이 잇따라 통과됐고, 지난 23일에는 전국 대학생 수천 명이 신촌에서 국회까지 행진했습니다. 그런데 같은 캠퍼스에 있는 교수 사회는 법학 ...",
+        "source": "펜앤드마이크",
+        "publishedAt": "2026-12-26",
+        "url": "https://www.pennmike.com/news/articleView.html?idxno=135351",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.hsZzZ9m1Bszk_HhhyQP2dQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국인데 일본어로 주문하라고?…\"운영 철학 존중\" vs \"소비자 불편\"[이슈N]",
+        "summary": "진민아 인턴 기자 = 국내 한 라멘집에서 한국어로 메뉴를 문의한 손님에게 직원이 일본어 사용을 요청하는 모습이 공개돼 논란이 일고 있다. 가게만의 운영 철학을 존중해야 한다는 의견과 소비자에게 특정 언어 사용까지 요구하는 것은 지나치다는 의견이 맞서고 있다.",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-29",
+        "url": "https://www.fnnews.com/news/202612290700533525",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.N51AUy_PxA93DiRadxBbVg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "따로 연락 없이 SNS로 결혼 발표…'깔끔한 배려' vs '성의 부족'[이슈N]",
+        "summary": "장인혜 인턴 기자 = 혼인신고가 집중되는 연말을 맞아 결혼 소식이 이어지는 가운데, 사회관계망서비스(SNS)에 결혼 소식을 공개하고 별도 연락 없이 청첩장을 대신하는 방식을 두고 네티즌 사이에서 의견이 엇갈리고 있다.",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-29",
+        "url": "https://www.fnnews.com/news/202612290701058143",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.yzuJi2aj4GglK0IdoVy_zA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인공지능의 질주, 차세대 비만치료제…올해의 과학 발견은?",
+        "summary": "네이처 ‘2027년 주목할 과학 발견’ ...",
+        "source": "한겨레 on MSN",
+        "publishedAt": "2027-01-01",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%98-%EC%A7%88%EC%A3%BC-%EC%B0%A8%EC%84%B8%EB%8C%80-%EB%B9%84%EB%A7%8C%EC%B9%98%EB%A3%8C%EC%A0%9C-%EC%98%AC%ED%95%B4%EC%9D%98-%EA%B3%BC%ED%95%99-%EB%B0%9C%EA%B2%AC%EC%9D%80/ar-AA2kInSI",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Y155QAaTBrYNyTLUOcV1-Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "AI가 대신 일하는 시대…내 실력은 '안녕'할까",
+        "summary": "인공지능(AI)을 활용해 업무를 빠르게 처리하더라도 개인 업무 역량까지 함께 향상되지는 않는다는 연구 결과가 나왔다.앤트로픽이 최근 공개한 연구 보고서에 따르면 AI를 활용해 새로운 기술을 습득한 이용자와 업무 처리 속도만 빨라진 이용자 비중이 비슷한 수준으로 나타났다.앤트로픽은 자사 ...",
+        "source": "지디넷코리아",
+        "publishedAt": "2026-12-31",
+        "url": "https://zdnet.co.kr/view/?no=20261231121549",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.yOflC_mKmZRsRUgSm0Rytg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "“AI와 공존 가능하지만⋯ 미래 창조는 인간만의 특전”",
+        "summary": "인공지능(AI)은 인류의 상상을 뛰어넘는 속도로 발전하며 일상적인 업무부터 창작과 연구, 정서적 위로를 건네는 영역까지 깊숙이 파고들고 있다. ‘인간이 설 자리가 사라지는 것 아니냐’는 불안이 커지면서 인간과 AI가 공존할 수 있을지 의구심도 짙어지고 있다. 국민일보는 ...",
+        "source": "국민일보",
+        "publishedAt": "2027-01-01",
+        "url": "https://www.kmib.co.kr/article/20261231501682",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.K3oqHpk0uZAfp-ehtGl6AQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "강서구, 인공지능 제설 로봇 시범 도입",
+        "summary": "(서울=연합뉴스) 최재구 기자 = 눈이 내린 31일 서울 강서구 마곡역 주변에서 강서구가 시범 도입한 인공지능 제설 로봇이 거리의 눈을 치우고 있다. 2026.12.31 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/PYH20261231107000013",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.nubEvGtmrui8T37HssbcLg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인도 위 눈 치우는 인공지능 제설 로봇",
+        "summary": "(서울=연합뉴스) 최재구 기자 = 눈이 내린 31일 서울 강서구 마곡역 주변에서 강서구가 시범 도입한 인공지능 제설 로봇이 거리의 눈을 치우고 있다. 2026.12.31 ...",
+        "source": "연합뉴스",
+        "publishedAt": "2026-12-31",
+        "url": "https://www.yna.co.kr/view/PYH20261231107500013",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.qkidLQ7gPmmASkrn3aaTyg&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2026-12-31",
     "windowStart": "2026-12-29T22:00:00.000Z",
     "windowEnd": "2026-12-30T22:00:00.000Z",
@@ -524,85 +621,6 @@
         "publishedAt": "2026-12-25",
         "url": "https://zdnet.co.kr/view/?no=20261224223949",
         "imageUrl": "https://www.bing.com/th?id=ONUT.uNehldZzq5dA4Ux560JwQw&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-25",
-    "windowStart": "2026-12-23T22:00:00.000Z",
-    "windowEnd": "2026-12-24T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "‘현안 심층 조명’ 제주와미래 정책이슈 발간",
-        "summary": "사단법인 제주와미래연구원 (원장 박찬식)이 한 해를 마무리하며 제주사회의 주요 현안과 역사적 정체성을 심층 조명한 ‘제주와미래 정책이슈’ 12월호 (통권 제8호)를 발간했다.",
-        "source": "제주의소리",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.jejusori.net/news/articleView.html?idxno=509637",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.YnFG7c7lcq0DITJoZJ7KIA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[바이오스냅] 한미사이언스·한미약품, 지역사회공헌 최고등급 획득",
-        "summary": "▲ 한미약품은 올해까지 8년 연속 지역사회공헌 인정기업으로 선정됐다. 이들 기업은 서울시와 함께 쪽방촌 주민 약 2천400명에게 매월 목욕 이용권을 제공하는 '동행목욕탕' 사업 등을 운영하고 있다. 한미그룹에 따르면 올해 그룹 임직원 1천479명이 총 147차례 나눔 활동에 참여했다.",
-        "source": "연합뉴스",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.yna.co.kr/view/AKR20261224106500017",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.IiN0pdWdNpaoEg6Cz8U5Vg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "한국 대학생들, 왜 거리로 나왔나…외신도 주목",
-        "summary": "해외 언론들도 우리 대학생들의 사법부 수장 탄핵 반대 움직임에 많은 관심을 보이고 있습니다. 특히 일본 언론들은 청년들이 왜 거리로 나섰는지 다층적으로 분석했습니다.도쿄에서 문준모 특파원입니다.",
-        "source": "SBS 뉴스 on MSN",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EA%B5%AD-%EB%8C%80%ED%95%99%EC%83%9D%EB%93%A4-%EC%99%9C-%EA%B1%B0%EB%A6%AC%EB%A1%9C-%EB%82%98%EC%99%94%EB%82%98-%EC%99%B8%EC%8B%A0%EB%8F%84-%EC%A3%BC%EB%AA%A9/ar-AA2khBUN",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.IY8cd5ZW5Jw_S78DxS5-dA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "한국앤컴퍼니그룹, 사회복지시설 15곳에 차량 15대 기증",
-        "summary": "차량나눔 1.0은 사회복지시설에 차량을 기증해 이용자의 이동 편의를 높이는 사업이다. 2.0은 이동 취약계층에 차량을 지원하고 차량 공유 플랫폼에 등록할 수 있도록 연계해 소득 창출과 경제적 자립을 돕는 사업이다.",
-        "source": "뉴스1",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.news1.kr/industry/auto-industry/6397482",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.QBFtQ16GpoOKlRLesK4DBg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터센터 짓는다",
-        "summary": "SK하이닉스가 미국 실리콘밸리에 AI 메모리 전용 시험 데이터센터를 설계, 맞춤형 HBM 경쟁력을 강화한다. 고객사와 협력해 성능 검증을 목표로 한다.",
-        "source": "위키트리 on MSN",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.msn.com/ko-kr/news/other/sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-660%EC%96%B5-%EC%9B%90-%EA%B1%B4%EB%AC%BC%EC%97%90-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-amd-%EC%B9%A9-%EB%8F%8C%EB%A0%A4%EB%B3%B4%EB%8A%94-ai-%EC%8B%9C%ED%97%98-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-%EC%A7%93%EB%8A%94%EB%8B%A4/ar-AA2khXQO",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.ZEKhKsrrwoiMXEh2tdKm1w&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
-        "summary": "구글이 LG유플러스가 총 2조 8,588억원을 투입해 조성 중인 약 200MW 규모의 파주 AI 데이터센터를 임차한다. 구글은 AI 및 클라우드 사업의 연산 수요에 대응하기 위해 이번 임차를 결정했으며, 내년 6월 가동 예정인 50MW 규모의 첫 번째 전산동을 활용할 계획이다. 이번 협력으로 LG유플러스는 글로벌 AI 인프라 공급자로서 입지를 확대할 전망이 ...",
-        "source": "딜사이트",
-        "publishedAt": "2026-12-24",
-        "url": "https://dealsite.co.kr/articles/175237",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.hEWHHeLDpOgH04uT7YcNmA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "[격변 2026] AI가 제조업 판 흔들고 주력산업 구조조정 본격화…산업 대전환 시험대",
-        "summary": "올해 우리나라 산업은 인공지능(AI)을 중심으로 한 제조업 대전환과 전통 주력산업의 구조조정이 동시에 진행된 한 해였다.글로벌 AI 경쟁이 반도체를 넘어 자동차·조선 등 제조 현장으로 확산하면서 산업 경쟁의 중심이 기술과 생산공정 혁신으로 이동했다.반면 석유화학과 철강 등 전통 제조업은 글로벌 공급과잉과 수익성 악화로 사업재편에 나섰다. 여기에 중동발 지정 ...",
-        "source": "데일리안 on MSN",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%A9%EB%B3%80-2026-ai%EA%B0%80-%EC%A0%9C%EC%A1%B0%EC%97%85-%ED%8C%90-%ED%9D%94%EB%93%A4%EA%B3%A0-%EC%A3%BC%EB%A0%A5%EC%82%B0%EC%97%85-%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95-%EB%B3%B8%EA%B2%A9%ED%99%94-%EC%82%B0%EC%97%85-%EB%8C%80%EC%A0%84%ED%99%98-%EC%8B%9C%ED%97%98%EB%8C%80/ar-AA2kdV19",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.wBZqBLUYZblWPbhv0ZVRKQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
-        "summary": "(서울=연합뉴스) 조성흠 기자 = SK하이닉스가 내년 인공지능 (AI)·반도체 펀드에 100억달러 (약 13조4천억원)를 출자하며 중장기 산업 발전에 따른 투자 기회를 확보하고 자금 운용을 다각화한다.",
-        "source": "연합뉴스",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.yna.co.kr/view/AKR20261224018051003",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.0jVqPN3aO55NFiOebR8U7g&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
