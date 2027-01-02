@@ -1,34 +1,16 @@
 {
-  "updatedAt": "2027-01-01",
-  "windowStart": "2026-12-30T22:00:00.000Z",
-  "windowEnd": "2026-12-31T22:00:00.000Z",
+  "updatedAt": "2027-01-02",
+  "windowStart": "2026-12-31T22:00:00.000Z",
+  "windowEnd": "2027-01-01T22:00:00.000Z",
   "articles": [
     {
       "category": "society",
-      "title": "세종시사회서비스원, 우수사업 15개 성과 공유…시민 중심 사회서비스 실현",
-      "summary": "세종시사회서비스원이 한 해 동안 추진한 주요 사업의 성과를 공유하고 시민 중심 사회서비스의 발전 방향을 모색했다. 세종시사회서비스원은 최근 보람종합복지센터 다목적강당에서 '2026년 성과교류회'를 개최하고 통합돌봄·민간협력·정책연구 등 15개 우수사업의 성과를 공유했다고 31일 밝혔다. '한 해의 성과를 나누고, 따뜻한 내일을 잇다'를 주제로 열린 이번 행 ...",
-      "source": "대전일보 on MSN",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B8%EC%A2%85%EC%8B%9C%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90-%EC%9A%B0%EC%88%98%EC%82%AC%EC%97%85-15%EA%B0%9C-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%EC%8B%9C%EB%AF%BC-%EC%A4%91%EC%8B%AC-%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A4%ED%98%84/ar-AA2kElTt",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.MhCZgyMqYEtYFd5uDAehUQ&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "세종시사회서비스원, 2026년 성과교류회 개최…통합돌봄·공공돌봄 등 15개 사업 공유",
-      "summary": "[세종·대전=위키트리 양완영 기자] 세종시사회서비스원 (원장 이기순)이 지난 28일 보람종합복지센터 다목적강당에서 '2026년 성과교류회'를 열고 통합돌봄, 민간협력, 정책연구, 공공돌봄 등 15개 우수사업의 추진 내용을 공유했다. 올해 사업을 정리하고 우수 사례를 확산하기 위한 자리로, 행사는 '한 해의 성과를 나누고, 따뜻한 내일을 잇다'를 주제로 ...",
-      "source": "위키트리",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.wikitree.co.kr/articles/1188088",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.2jVyMZIt1SCkgBqW7gQAQA&pid=News&w=1200&h=675&c=14"
-    },
-    {
-      "category": "society",
-      "title": "[박준규의 이슈언박싱] 대학생은 거리 나섰는데 교수들은 '조용'…2년 전 ‘시국선언 3천 명’은 어디로",
-      "summary": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 목소리가 캠퍼스를 넘어 거리로 번지고 있습니다. 학생총회에서는 90%를 훌쩍 넘는 찬성률로 규탄 결의안이 잇따라 통과됐고, 지난 23일에는 전국 대학생 수천 명이 신촌에서 국회까지 행진했습니다. 그런데 같은 캠퍼스에 있는 교수 사회는 법학 ...",
-      "source": "펜앤드마이크",
-      "publishedAt": "2026-12-26",
-      "url": "https://www.pennmike.com/news/articleView.html?idxno=135351",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.hsZzZ9m1Bszk_HhhyQP2dQ&pid=News&w=1200&h=675&c=14"
+      "title": "캄보디아 구속 경주시 공무원 석방…교민사회·정부·지자체 삼박자 맞았다",
+      "summary": "전·현직 한인회장·글로벌생명나눔 지부장, 현지 정·관계에 석방 호소김석기 의원 명의 신원보증서 전달…이철우 경북지사도 물밑 지원 (안동=뉴스1) 김대벽 최창호 기자 = 외국인 계절근로자를 인솔하러 캄보디아에 갔다가 인신매매 미수 등 혐의로 구속된 경북 경주시 공무원이 18일 만에 석방되기까지 현지 교민사회와 정부, ...",
+      "source": "뉴스1 on MSN",
+      "publishedAt": "2027-01-01",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84-%EA%B5%AC%EC%86%8D-%EA%B2%BD%EC%A3%BC%EC%8B%9C-%EA%B3%B5%EB%AC%B4%EC%9B%90-%EC%84%9D%EB%B0%A9-%EA%B5%90%EB%AF%BC%EC%82%AC%ED%9A%8C-%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9E%90%EC%B2%B4-%EC%82%BC%EB%B0%95%EC%9E%90-%EB%A7%9E%EC%95%98%EB%8B%A4/ar-AA2kHXj7",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.VQ1qcxI6MVDekyz3L4wShg&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "society",
@@ -49,6 +31,24 @@
       "imageUrl": "https://www.bing.com/th?id=ONUT.yzuJi2aj4GglK0IdoVy_zA&pid=News&w=1200&h=675&c=14"
     },
     {
+      "category": "society",
+      "title": "[박준규의 이슈언박싱] 대학생은 거리 나섰는데 교수들은 '조용'…2년 전 ‘시국선언 3천 명’은 어디로",
+      "summary": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 목소리가 캠퍼스를 넘어 거리로 번지고 있습니다. 학생총회에서는 90%를 훌쩍 넘는 찬성률로 규탄 결의안이 잇따라 통과됐고, 지난 23일에는 전국 대학생 수천 명이 신촌에서 국회까지 행진했습니다. 그런데 같은 캠퍼스에 있는 교수 사회는 법학 ...",
+      "source": "펜앤드마이크",
+      "publishedAt": "2026-12-26",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=135351",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.hsZzZ9m1Bszk_HhhyQP2dQ&pid=News&w=1200&h=675&c=14"
+    },
+    {
+      "category": "society",
+      "title": "세종시사회서비스원, 우수사업 15개 성과 공유…시민 중심 사회서비스 실현",
+      "summary": "세종시사회서비스원이 한 해 동안 추진한 주요 사업의 성과를 공유하고 시민 중심 사회서비스의 발전 방향을 모색했다. 세종시사회서비스원은 최근 보람종합복지센터 다목적강당에서 '2026년 성과교류회'를 개최하고 통합돌봄·민간협력·정책연구 등 15개 우수사업의 성과를 공유했다고 31일 밝혔다. '한 해의 성과를 나누고, 따뜻한 내일을 잇다'를 주제로 열린 이번 행 ...",
+      "source": "대전일보 on MSN",
+      "publishedAt": "2026-12-31",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B8%EC%A2%85%EC%8B%9C%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90-%EC%9A%B0%EC%88%98%EC%82%AC%EC%97%85-15%EA%B0%9C-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%EC%8B%9C%EB%AF%BC-%EC%A4%91%EC%8B%AC-%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A4%ED%98%84/ar-AA2kElTt",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.MhCZgyMqYEtYFd5uDAehUQ&pid=News&w=1200&h=675&c=14"
+    },
+    {
       "category": "ai",
       "title": "인공지능의 질주, 차세대 비만치료제…올해의 과학 발견은?",
       "summary": "네이처 ‘2027년 주목할 과학 발견’ ...",
@@ -59,39 +59,39 @@
     },
     {
       "category": "ai",
-      "title": "AI가 대신 일하는 시대…내 실력은 '안녕'할까",
-      "summary": "인공지능(AI)을 활용해 업무를 빠르게 처리하더라도 개인 업무 역량까지 함께 향상되지는 않는다는 연구 결과가 나왔다.앤트로픽이 최근 공개한 연구 보고서에 따르면 AI를 활용해 새로운 기술을 습득한 이용자와 업무 처리 속도만 빨라진 이용자 비중이 비슷한 수준으로 나타났다.앤트로픽은 자사 ...",
-      "source": "지디넷코리아",
-      "publishedAt": "2026-12-31",
-      "url": "https://zdnet.co.kr/view/?no=20261231121549",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.yOflC_mKmZRsRUgSm0Rytg&pid=News&w=1200&h=675&c=14"
+      "title": "‘AI의 대부’ 교양서부터 90대 경제학자 ‘인권의 힘’까지",
+      "summary": "인공지능(AI)의 위험성을 경고하는 ‘인공지능의 대부’, 구순을 훌쩍 넘긴 경제학자이자 사상가, 데뷔 50주년 밴드의 맏형인 싱어송라이터…. 모두 올해 신간을 통해 만날 수 있는 저자들이다. 우선 ‘AI 대부’ 제프리 힌턴의 『우리보다 똑똑한 기계』(가제, 김영사)는 1월 말 나올 예정. 인공신경망을 통한 기계학습 관련 연구로 2024년 노벨물리학상을 수상 ...",
+      "source": "중앙일보",
+      "publishedAt": "2027-01-02",
+      "url": "https://www.joongang.co.kr/article/25492729",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.sJq4Bx3hZl9MApFCa1oSVg&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "“AI와 공존 가능하지만⋯ 미래 창조는 인간만의 특전”",
-      "summary": "인공지능(AI)은 인류의 상상을 뛰어넘는 속도로 발전하며 일상적인 업무부터 창작과 연구, 정서적 위로를 건네는 영역까지 깊숙이 파고들고 있다. ‘인간이 설 자리가 사라지는 것 아니냐’는 불안이 커지면서 인간과 AI가 공존할 수 있을지 의구심도 짙어지고 있다. 국민일보는 ...",
-      "source": "국민일보",
+      "title": "[특집/2027년 산업별 전망 ① 반도체] AI 대전환에 반도체 산업 성장세 지속 전망…한국 경제 재도약 견인한다",
+      "summary": "KDI는 2027년 경제성장의 약 3분의 2를 반도체 산업이 기여할 것으로 추정했다. 컴퓨터·전자 부문의 성장률이 1%포인트 변동할 경우 전체 경제성장률도 0.2~0.3%포인트 움직일 것으로 분석했다. 삼정KPMG-2027년-경제-및-산업-전망.docx ...",
+      "source": "코리아포스트",
       "publishedAt": "2027-01-01",
-      "url": "https://www.kmib.co.kr/article/20261231501682",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.K3oqHpk0uZAfp-ehtGl6AQ&pid=News&w=1200&h=675&c=14"
+      "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90948",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.xdnOo5Qfb2JcfW2uhSQPgg&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "강서구, 인공지능 제설 로봇 시범 도입",
-      "summary": "(서울=연합뉴스) 최재구 기자 = 눈이 내린 31일 서울 강서구 마곡역 주변에서 강서구가 시범 도입한 인공지능 제설 로봇이 거리의 눈을 치우고 있다. 2026.12.31 ...",
-      "source": "연합뉴스",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.yna.co.kr/view/PYH20261231107000013",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.nubEvGtmrui8T37HssbcLg&pid=News&w=1200&h=675&c=14"
+      "title": "맞춤형 AI 반도체, 올해 GPU 출하량 첫 추월 전망…엔비디아 독주 흔들리나",
+      "summary": "[이데일리 김현아 기자] 올해 글로벌 고성능 클라우드용 인공지능(AI) 반도체 시장에서 맞춤형 반도체(ASIC)가 그래픽처리장치(GPU) 출하량을 사상 처음 추월할 전망이다. 대만 반도체 전문매체 디지타임스는 2026년 12월 28일 자체 분석을 토대로 이같이 전망했다. 빅테크의 자체 반도체 공급 확대가 범용 GPU 중심의 시장 구도를 흔들고 있지만 연산 ...",
+      "source": "이데일리 on MSN",
+      "publishedAt": "2027-01-02",
+      "url": "https://www.msn.com/ko-kr/news/other/%EB%A7%9E%EC%B6%A4%ED%98%95-ai-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%98%AC%ED%95%B4-gpu-%EC%B6%9C%ED%95%98%EB%9F%89-%EC%B2%AB-%EC%B6%94%EC%9B%94-%EC%A0%84%EB%A7%9D-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EB%8F%85%EC%A3%BC-%ED%9D%94%EB%93%A4%EB%A6%AC%EB%82%98/ar-AA2kMNpA",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.KwgSZh7eLrJryLA81jXINA&pid=News&w=1200&h=675&c=14"
     },
     {
       "category": "ai",
-      "title": "인도 위 눈 치우는 인공지능 제설 로봇",
-      "summary": "(서울=연합뉴스) 최재구 기자 = 눈이 내린 31일 서울 강서구 마곡역 주변에서 강서구가 시범 도입한 인공지능 제설 로봇이 거리의 눈을 치우고 있다. 2026.12.31 ...",
-      "source": "연합뉴스",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.yna.co.kr/view/PYH20261231107500013",
-      "imageUrl": "https://www.bing.com/th?id=ONUT.qkidLQ7gPmmASkrn3aaTyg&pid=News&w=1200&h=675&c=14"
+      "title": "[테크2027] 일상에서 공장까지…AI가 바꾸는 대한민국",
+      "summary": "3줄 요약ㆍ정부 AI 정책, 기술 개발·인프라 구축에서 활용 확대로 전환ㆍ대국민 AI 서비스 확대 및 제조 현장 AI·로봇 도입 지원ㆍAI 분야에 9조4000억원 투입…국산 AI 산업 육성 본격화올해 정부의 인공지능(AI) 정책이 기술 개발과 인프라 구축에서 국민 생활과 산업 현장의 AI 활용 확대로 무게중심을 옮긴다. 지난해 독자 AI 모델 개발과 컴퓨팅 ...",
+      "source": "IT 조선 on MSN",
+      "publishedAt": "2027-01-01",
+      "url": "https://www.msn.com/ko-kr/news/other/%ED%85%8C%ED%81%AC2027-%EC%9D%BC%EC%83%81%EC%97%90%EC%84%9C-%EA%B3%B5%EC%9E%A5%EA%B9%8C%EC%A7%80-ai%EA%B0%80-%EB%B0%94%EA%BE%B8%EB%8A%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD/ar-AA2kMscD",
+      "imageUrl": "https://www.bing.com/th?id=ONUT.4fUO_ezoIi8D9VK4eoljJQ&pid=News&w=1200&h=675&c=14"
     }
   ]
 }

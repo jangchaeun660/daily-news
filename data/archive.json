@@ -1,5 +1,102 @@
 [
   {
+    "updatedAt": "2027-01-02",
+    "windowStart": "2026-12-31T22:00:00.000Z",
+    "windowEnd": "2027-01-01T22:00:00.000Z",
+    "articles": [
+      {
+        "category": "society",
+        "title": "캄보디아 구속 경주시 공무원 석방…교민사회·정부·지자체 삼박자 맞았다",
+        "summary": "전·현직 한인회장·글로벌생명나눔 지부장, 현지 정·관계에 석방 호소김석기 의원 명의 신원보증서 전달…이철우 경북지사도 물밑 지원 (안동=뉴스1) 김대벽 최창호 기자 = 외국인 계절근로자를 인솔하러 캄보디아에 갔다가 인신매매 미수 등 혐의로 구속된 경북 경주시 공무원이 18일 만에 석방되기까지 현지 교민사회와 정부, ...",
+        "source": "뉴스1 on MSN",
+        "publishedAt": "2027-01-01",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84-%EA%B5%AC%EC%86%8D-%EA%B2%BD%EC%A3%BC%EC%8B%9C-%EA%B3%B5%EB%AC%B4%EC%9B%90-%EC%84%9D%EB%B0%A9-%EA%B5%90%EB%AF%BC%EC%82%AC%ED%9A%8C-%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9E%90%EC%B2%B4-%EC%82%BC%EB%B0%95%EC%9E%90-%EB%A7%9E%EC%95%98%EB%8B%A4/ar-AA2kHXj7",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.VQ1qcxI6MVDekyz3L4wShg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "한국인데 일본어로 주문하라고?…\"운영 철학 존중\" vs \"소비자 불편\"[이슈N]",
+        "summary": "진민아 인턴 기자 = 국내 한 라멘집에서 한국어로 메뉴를 문의한 손님에게 직원이 일본어 사용을 요청하는 모습이 공개돼 논란이 일고 있다. 가게만의 운영 철학을 존중해야 한다는 의견과 소비자에게 특정 언어 사용까지 요구하는 것은 지나치다는 의견이 맞서고 있다.",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-29",
+        "url": "https://www.fnnews.com/news/202612290700533525",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.N51AUy_PxA93DiRadxBbVg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "따로 연락 없이 SNS로 결혼 발표…'깔끔한 배려' vs '성의 부족'[이슈N]",
+        "summary": "장인혜 인턴 기자 = 혼인신고가 집중되는 연말을 맞아 결혼 소식이 이어지는 가운데, 사회관계망서비스(SNS)에 결혼 소식을 공개하고 별도 연락 없이 청첩장을 대신하는 방식을 두고 네티즌 사이에서 의견이 엇갈리고 있다.",
+        "source": "파이낸셜뉴스",
+        "publishedAt": "2026-12-29",
+        "url": "https://www.fnnews.com/news/202612290701058143",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.yzuJi2aj4GglK0IdoVy_zA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "[박준규의 이슈언박싱] 대학생은 거리 나섰는데 교수들은 '조용'…2년 전 ‘시국선언 3천 명’은 어디로",
+        "summary": "조희대 대법원장 탄핵소추에 반대하는 대학생들의 목소리가 캠퍼스를 넘어 거리로 번지고 있습니다. 학생총회에서는 90%를 훌쩍 넘는 찬성률로 규탄 결의안이 잇따라 통과됐고, 지난 23일에는 전국 대학생 수천 명이 신촌에서 국회까지 행진했습니다. 그런데 같은 캠퍼스에 있는 교수 사회는 법학 ...",
+        "source": "펜앤드마이크",
+        "publishedAt": "2026-12-26",
+        "url": "https://www.pennmike.com/news/articleView.html?idxno=135351",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.hsZzZ9m1Bszk_HhhyQP2dQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "society",
+        "title": "세종시사회서비스원, 우수사업 15개 성과 공유…시민 중심 사회서비스 실현",
+        "summary": "세종시사회서비스원이 한 해 동안 추진한 주요 사업의 성과를 공유하고 시민 중심 사회서비스의 발전 방향을 모색했다. 세종시사회서비스원은 최근 보람종합복지센터 다목적강당에서 '2026년 성과교류회'를 개최하고 통합돌봄·민간협력·정책연구 등 15개 우수사업의 성과를 공유했다고 31일 밝혔다. '한 해의 성과를 나누고, 따뜻한 내일을 잇다'를 주제로 열린 이번 행 ...",
+        "source": "대전일보 on MSN",
+        "publishedAt": "2026-12-31",
+        "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B8%EC%A2%85%EC%8B%9C%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9B%90-%EC%9A%B0%EC%88%98%EC%82%AC%EC%97%85-15%EA%B0%9C-%EC%84%B1%EA%B3%BC-%EA%B3%B5%EC%9C%A0-%EC%8B%9C%EB%AF%BC-%EC%A4%91%EC%8B%AC-%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%8B%A4%ED%98%84/ar-AA2kElTt",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.MhCZgyMqYEtYFd5uDAehUQ&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "인공지능의 질주, 차세대 비만치료제…올해의 과학 발견은?",
+        "summary": "네이처 ‘2027년 주목할 과학 발견’ ...",
+        "source": "한겨레 on MSN",
+        "publishedAt": "2027-01-01",
+        "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%98-%EC%A7%88%EC%A3%BC-%EC%B0%A8%EC%84%B8%EB%8C%80-%EB%B9%84%EB%A7%8C%EC%B9%98%EB%A3%8C%EC%A0%9C-%EC%98%AC%ED%95%B4%EC%9D%98-%EA%B3%BC%ED%95%99-%EB%B0%9C%EA%B2%AC%EC%9D%80/ar-AA2kInSI",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.Y155QAaTBrYNyTLUOcV1-Q&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "‘AI의 대부’ 교양서부터 90대 경제학자 ‘인권의 힘’까지",
+        "summary": "인공지능(AI)의 위험성을 경고하는 ‘인공지능의 대부’, 구순을 훌쩍 넘긴 경제학자이자 사상가, 데뷔 50주년 밴드의 맏형인 싱어송라이터…. 모두 올해 신간을 통해 만날 수 있는 저자들이다. 우선 ‘AI 대부’ 제프리 힌턴의 『우리보다 똑똑한 기계』(가제, 김영사)는 1월 말 나올 예정. 인공신경망을 통한 기계학습 관련 연구로 2024년 노벨물리학상을 수상 ...",
+        "source": "중앙일보",
+        "publishedAt": "2027-01-02",
+        "url": "https://www.joongang.co.kr/article/25492729",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.sJq4Bx3hZl9MApFCa1oSVg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[특집/2027년 산업별 전망 ① 반도체] AI 대전환에 반도체 산업 성장세 지속 전망…한국 경제 재도약 견인한다",
+        "summary": "KDI는 2027년 경제성장의 약 3분의 2를 반도체 산업이 기여할 것으로 추정했다. 컴퓨터·전자 부문의 성장률이 1%포인트 변동할 경우 전체 경제성장률도 0.2~0.3%포인트 움직일 것으로 분석했다. 삼정KPMG-2027년-경제-및-산업-전망.docx ...",
+        "source": "코리아포스트",
+        "publishedAt": "2027-01-01",
+        "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90948",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.xdnOo5Qfb2JcfW2uhSQPgg&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "맞춤형 AI 반도체, 올해 GPU 출하량 첫 추월 전망…엔비디아 독주 흔들리나",
+        "summary": "[이데일리 김현아 기자] 올해 글로벌 고성능 클라우드용 인공지능(AI) 반도체 시장에서 맞춤형 반도체(ASIC)가 그래픽처리장치(GPU) 출하량을 사상 처음 추월할 전망이다. 대만 반도체 전문매체 디지타임스는 2026년 12월 28일 자체 분석을 토대로 이같이 전망했다. 빅테크의 자체 반도체 공급 확대가 범용 GPU 중심의 시장 구도를 흔들고 있지만 연산 ...",
+        "source": "이데일리 on MSN",
+        "publishedAt": "2027-01-02",
+        "url": "https://www.msn.com/ko-kr/news/other/%EB%A7%9E%EC%B6%A4%ED%98%95-ai-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%98%AC%ED%95%B4-gpu-%EC%B6%9C%ED%95%98%EB%9F%89-%EC%B2%AB-%EC%B6%94%EC%9B%94-%EC%A0%84%EB%A7%9D-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EB%8F%85%EC%A3%BC-%ED%9D%94%EB%93%A4%EB%A6%AC%EB%82%98/ar-AA2kMNpA",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.KwgSZh7eLrJryLA81jXINA&pid=News&w=1200&h=675&c=14"
+      },
+      {
+        "category": "ai",
+        "title": "[테크2027] 일상에서 공장까지…AI가 바꾸는 대한민국",
+        "summary": "3줄 요약ㆍ정부 AI 정책, 기술 개발·인프라 구축에서 활용 확대로 전환ㆍ대국민 AI 서비스 확대 및 제조 현장 AI·로봇 도입 지원ㆍAI 분야에 9조4000억원 투입…국산 AI 산업 육성 본격화올해 정부의 인공지능(AI) 정책이 기술 개발과 인프라 구축에서 국민 생활과 산업 현장의 AI 활용 확대로 무게중심을 옮긴다. 지난해 독자 AI 모델 개발과 컴퓨팅 ...",
+        "source": "IT 조선 on MSN",
+        "publishedAt": "2027-01-01",
+        "url": "https://www.msn.com/ko-kr/news/other/%ED%85%8C%ED%81%AC2027-%EC%9D%BC%EC%83%81%EC%97%90%EC%84%9C-%EA%B3%B5%EC%9E%A5%EA%B9%8C%EC%A7%80-ai%EA%B0%80-%EB%B0%94%EA%BE%B8%EB%8A%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD/ar-AA2kMscD",
+        "imageUrl": "https://www.bing.com/th?id=ONUT.4fUO_ezoIi8D9VK4eoljJQ&pid=News&w=1200&h=675&c=14"
+      }
+    ]
+  },
+  {
     "updatedAt": "2027-01-01",
     "windowStart": "2026-12-30T22:00:00.000Z",
     "windowEnd": "2026-12-31T22:00:00.000Z",
@@ -542,85 +639,6 @@
         "publishedAt": "2026-12-26",
         "url": "https://www.etnews.com/20261223000136",
         "imageUrl": "https://www.bing.com/th?id=ONUT.RSN2HNZZ0Ex9PWYf47WSDg&pid=News&w=1200&h=675&c=14"
-      }
-    ]
-  },
-  {
-    "updatedAt": "2026-12-26",
-    "windowStart": "2026-12-24T22:00:00.000Z",
-    "windowEnd": "2026-12-25T22:00:00.000Z",
-    "articles": [
-      {
-        "category": "society",
-        "title": "\"기다림 없는 병원\" vs \"어르신 없는 병원\"…병원 예약 앱의 두 얼굴 [이슈N]",
-        "summary": "[서울=뉴시스]이준형 인턴 기자 = 병원 대기줄을 스마트폰으로 미리 예약하는 문화가 점차 퍼지는 가운데, '병원 예약 앱' 도입을 두고 찬반 의견이 팽팽하다. '진료 접근성과 시간 효율'을 앞세우는 입장과 '디지털 소외와 형평성 훼손'을 우려하는 입장이 정면으로 맞서는 모양새다. 앱 예약을 옹호하는 측은 현장에서 무작정 기다리는 사회적 비용을 줄이고, 디지 ...",
-        "source": "파이낸셜뉴스",
-        "publishedAt": "2026-12-25",
-        "url": "https://www.fnnews.com/news/202612260703199717",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.5bzV87QzW7cpGCU107DKgw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "산학협동재단, '2026 사회 이슈 연구과제 결과발표회' 개최",
-        "summary": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 사진제공=산학협동재단 산학협동재단(이사장 윤진식)은 오늘(17일) 서울 양재동 엘타워 1층 토파즈홀에서 ‘2026년도 사회 이슈 문제해결 및 성과공유 연구과제 결과발표회’를 개최했다. 이번 발표회는 초고령 사회 진입과 인공지능(AI) 기술 확산에 따른 사회 구조의 변화와 주요 사회문제의 원인을 ...",
-        "source": "한국경제",
-        "publishedAt": "2026-12-17",
-        "url": "https://www.hankyung.com/article/202612176876O",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.v3TjA1FMOhwvCqgPuLpcWg&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[인터뷰①] '대리수능' 감독 \"AI 수능 이슈, 결국 불합리한 사회의 민낯\"",
-        "summary": "‘대리수능’을 연출한 김륜희 CP(왼쪽)와 박소연 감독. 티빙 제공 ‘대리수능’을 연출한 박소연 감독과 김륜희 CP가 최근 AI(인공지능)를 이용한 시험 부정행위에 대한 생각을 밝혔다. 박 감독과 김 CP는 23일 오전 서울 종로구 삼청동 한 카페에서 진행한 티빙 오리지널 시리즈 ‘대리수능’(극본 최수, 연출 박소연) 종영 기념 인터뷰에서 “최근 AI를 이 ...",
-        "source": "스포츠경향 on MSN",
-        "publishedAt": "2026-12-23",
-        "url": "https://www.msn.com/ko-kr/entertainment/news/%EC%9D%B8%ED%84%B0%EB%B7%B0-%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5-%EA%B0%90%EB%8F%85-ai-%EC%88%98%EB%8A%A5-%EC%9D%B4%EC%8A%88-%EA%B2%B0%EA%B5%AD-%EB%B6%88%ED%95%A9%EB%A6%AC%ED%95%9C-%EC%82%AC%ED%9A%8C%EC%9D%98-%EB%AF%BC%EB%82%AF/ar-AA2kafNh",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.jtczbTqeGM111wsH_AbbDQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "‘현안 심층 조명’ 제주와미래 정책이슈 발간",
-        "summary": "사단법인 제주와미래연구원 (원장 박찬식)이 한 해를 마무리하며 제주사회의 주요 현안과 역사적 정체성을 심층 조명한 ‘제주와미래 정책이슈’ 12월호 (통권 제8호)를 발간했다.",
-        "source": "제주의소리",
-        "publishedAt": "2026-12-24",
-        "url": "https://www.jejusori.net/news/articleView.html?idxno=509637",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.YnFG7c7lcq0DITJoZJ7KIA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "society",
-        "title": "[2026 핫이슈! 병무 분야] 병역자원은 줄어드는데 병역특례는 그대로인가",
-        "summary": "[굿모닝충청 윤용 시민기자]지난 10월 아시안게임 일부 선수의 부적절한 언행과 유명 연예인의 사회복무 부실 문제가 잇따라 불거지면서 병역의 공정성이 다시 쟁점으로 떠올랐다. 1973년 도입된 예술·체육요원 제도 역시 반세기가 지난 지금, 근본적인 재검토의 기로에 서 있다.국위선양과 문 ...",
-        "source": "굿모닝충청",
-        "publishedAt": "2026-12-19",
-        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458028",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.hJrMYdRm_P3lNZohXod5JQ&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "인공지능 반도체 수출통제법 대중국 기술격차 2개월 늘릴 듯 - NYT",
-        "summary": "미국 의회가 거의 만장일치로 채택한 첨단 인공지능 반도체 등의 대중국 수출 통제법이 미국의 인공지능 기술 우위를 2개월 이상 늘려줄 것으로 전문가들이 보고 있다고 미 뉴욕타임스(NYT)가 25일(현지시각) 보도했다. NYT는 중국이 미국과 기술 격차를 빠르게 좁혀온 상황에서 새로운 규제가 미국의 격차를 다시 벌릴 수 있을 것으로 추정했다. 미국의 가장 앞선 ...",
-        "source": "뉴시스 on MSN",
-        "publishedAt": "2026-12-25",
-        "url": "https://www.msn.com/ko-kr/news/world/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95-%EB%8C%80%EC%A4%91%EA%B5%AD-%EA%B8%B0%EC%88%A0%EA%B2%A9%EC%B0%A8-2%EA%B0%9C%EC%9B%94-%EB%8A%98%EB%A6%B4-%EB%93%AF-nyt/ar-AA2kkORP",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.xQ7BcNhr7FAQVQtJx-Coxw&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
-        "summary": "구글이 LG유플러스가 총 2조 8,588억원을 투입해 조성 중인 약 200MW 규모의 파주 AI 데이터센터를 임차한다. 구글은 AI 및 클라우드 사업의 연산 수요에 대응하기 위해 이번 임차를 결정했으며, 내년 6월 가동 예정인 50MW 규모의 첫 번째 전산동을 활용할 계획이다. 이번 협력으로 LG유플러스는 글로벌 AI 인프라 공급자로서 입지를 확대할 전망이 ...",
-        "source": "딜사이트",
-        "publishedAt": "2026-12-25",
-        "url": "https://dealsite.co.kr/articles/175237",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.hEWHHeLDpOgH04uT7YcNmA&pid=News&w=1200&h=675&c=14"
-      },
-      {
-        "category": "ai",
-        "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
-        "summary": "한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장에서는 모델 성능보다 제조 현장에서 수십 년간 축적한 데이터와 전문성이 더 중요한 ...",
-        "source": "지디넷코리아",
-        "publishedAt": "2026-12-25",
-        "url": "https://zdnet.co.kr/view/?no=20261224223949",
-        "imageUrl": "https://www.bing.com/th?id=ONUT.uNehldZzq5dA4Ux560JwQw&pid=News&w=1200&h=675&c=14"
       }
     ]
   }
